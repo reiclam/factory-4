@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>損得計算ツール｜住宅ローン借り換えの損得計算室</title><meta name="description" content="シナリオボタンを押すだけで、利息削減額から諸費用を引いた借り換えの損得を表示。残高1,500万円・残10年・金利差0.3％では約31万円の諸費用負けと正直に出します。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/loan-karikae/tool/">
+<meta property="og:title" content="損得計算ツール｜住宅ローン借り換えの損得計算室"><meta property="og:description" content="シナリオボタンを押すだけで、利息削減額から諸費用を引いた借り換えの損得を表示。残高1,500万円・残10年・金利差0.3％では約31万円の諸費用負けと正直に出します。"><meta property="og:type" content="website"><meta property="og:url" content="https://reiclam.github.io/factory-4/loan-karikae/tool/">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-XXXXXXXXXX");</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "住宅ローン借り換え損得計算", "url": "https://reiclam.github.io/factory-4/loan-karikae/tool/", "applicationCategory": "FinanceApplication", "operatingSystem": "Web"}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">住宅ローン借り換えの損得計算室</a><nav><a href="../tool/">損得計算</a><a href="../q1/">よくある質問</a><a href="../about/">運営者情報</a></nav></div></header><main class="wrap">
+<h1>損得計算：利息の削減 − 諸費用</h1>
+<p class="lead">ボタンを押すだけです。入力は要りません。初期表示は代表シナリオの計算済み結果です。</p>
+<div class="btns">
+<button class="sc active" data-s="a">残高3,000万円・残25年・金利差0.7％</button>
+<button class="sc" data-s="b">残高1,500万円・残10年・金利差0.3％</button>
+<button class="sc" data-s="c">変動→固定に切り替え（残高2,500万円・残20年）</button>
+<button class="sc" data-s="d">残高4,000万円・残30年・金利差1.0％</button>
+</div>
+<div class="verdict" id="result"></div>
+<h2>計算式と前提</h2>
+<p>元利均等返済・ボーナス返済なし・借り換え後も残期間は同じ、という概算です。</p>
+<p>月返済額 ＝ 残高 × 月利 × (1＋月利)<sup>返済回数</sup> ÷ ((1＋月利)<sup>返済回数</sup> − 1)　（月利 ＝ 年利 ÷ 12、返済回数 ＝ 残年数 × 12）<br>
+総利息 ＝ 月返済額 × 返済回数 − 残高<br>
+利息削減額 ＝ 借り換え前の総利息 − 借り換え後の総利息<br>
+損得 ＝ 利息削減額 − 諸費用の合計</p>
+<p>諸費用の目安モデル：事務手数料＝残高×2.2％（定率型）／抵当権設定の登録免許税＝残高×0.4％／司法書士報酬 80,000円／印紙税は借入額の区分による（1,000万円超5,000万円以下は20,000円）／全額繰上返済手数料 33,000円／抵当権抹消 22,000円。保証料が不要な商品を前提にしています。定額型手数料の銀行では諸費用は大きく下がります。</p>
+<details><summary>自分の条件で計算する（任意）</summary>
+<p class="note">数字はお使いのブラウザの中だけで計算され、外部に送信されません。</p>
+<label>ローン残高（円）<input id="inP" type="number" value="30000000"></label>
+<label>残りの返済年数（年）<input id="inY" type="number" value="25"></label>
+<label>今の金利（年％）<input id="inOld" type="number" step="0.01" value="1.5"></label>
+<label>借り換え後の金利（年％）<input id="inNew" type="number" step="0.01" value="0.8"></label>
+<button class="sc" id="calcBtn" type="button">計算する</button>
+<div id="freeResult" style="margin-top:16px"></div>
+</details>
+<h2>手続きの流れと、最後の確認</h2>
+<p>申込 → 審査 → 契約 → 借り換え実行（今のローンを一括返済し、新しいローンが始まる）、が一般的な流れです。実行の前に、借り換え先から諸費用の見積書をもらい、このページの目安と比べてください。見積書の合計が利息削減額を超えているなら、借り換えない、が正解です。</p>
+<div class="src"><p>出典（2026-11-29確認）：<br>
+・みずほ銀行「住宅ローンの借換手数料の相場は？コストを抑えるためのポイント」 <a href="https://www.mizuhobank.co.jp/loan_housing/faq/loanguide/refinancing/article08/index.html">https://www.mizuhobank.co.jp/loan_housing/faq/loanguide/refinancing/article08/index.html</a>（事務手数料は定額型3万〜10万円程度・定率型は借換金額の2.2％程度、保証料は借換金額の0％〜2％程度、抵当権設定の登録免許税は借換金額の0.4％、司法書士報酬6万〜10万円程度、印紙税は1,000万円超5,000万円以下で2万円、全額繰上返済手数料は5万円までが一般的）<br>
+・西日本シティ銀行「住宅ローン借り換えの手数料・諸費用」 <a href="https://www.ncbank.co.jp/loan/housing/column/refinance-fee/">https://www.ncbank.co.jp/loan/housing/column/refinance-fee/</a>（借入額3,000万円の場合で諸費用30万〜80万円程度が目安）<br>
+・西日本シティ銀行「住宅ローンの借り換えとは？ 得する条件・費用・手順」 <a href="https://www.ncbank.co.jp/loan/housing/column/refinance/">https://www.ncbank.co.jp/loan/housing/column/refinance/</a>（得する目安として金利差1％以上・残期間10年以上・残高1,000万円以上が紹介されている）</p></div>
+<script>
+function interest(P,annual,years){var r=annual/100/12,n=years*12;if(r===0)return{pay:Math.round(P/n),total:0};var pay=P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);return{pay:pay,total:pay*n-P};}
+function fees(P){var trans=P*0.022,reg=P*0.004,scriv=80000,stamp=(P>50000000?60000:(P>10000000?20000:(P>5000000?10000:2000))),prepay=33000,cancel=22000;return{trans:trans,reg:reg,scriv:scriv,stamp:stamp,prepay:prepay,cancel:cancel,total:trans+reg+scriv+stamp+prepay+cancel};}
+function yen(x){return Math.round(x).toLocaleString("ja-JP")+"円";}
+function man(x){return "約"+Math.round(x/10000).toLocaleString("ja-JP")+"万円";}
+var S={
+a:{P:30000000,Y:25,old:1.5,neu:0.8,label:"残高3,000万円・残25年・金利1.5％ → 0.8％"},
+b:{P:15000000,Y:10,old:1.0,neu:0.7,label:"残高1,500万円・残10年・金利1.0％ → 0.7％"},
+c:{P:25000000,Y:20,old:0.6,neu:1.3,label:"残高2,500万円・残20年・変動0.6％ → 固定1.3％"},
+d:{P:40000000,Y:30,old:2.0,neu:1.0,label:"残高4,000万円・残30年・金利2.0％ → 1.0％"}
+};
+function render(key){
+ var s=S[key],o=interest(s.P,s.old,s.Y),n=interest(s.P,s.neu,s.Y),f=fees(s.P),save=o.total-n.total,net=save-f.total,verdict,cls="";
+ if(key==="c"){verdict="結論：損得だけなら、借り換えない方がいい。利息は "+man(-save)+" 増え、諸費用 "+man(f.total)+" もかかります。固定化は損得ではなく、将来の金利上昇に備える「安心料 "+man(-net)+"」と理解して選ぶ話です。";}
+ else if(net>=0){verdict="結論：借り換える価値があります。諸費用を引いても "+man(net)+" 得です。";}
+ else{verdict="結論：借り換えない方がいい。利息削減 "+man(save)+" に対して諸費用 "+man(f.total)+" が大きく、"+man(-net)+" の諸費用負けです。";}
+ document.getElementById("result").innerHTML="<p>"+s.label+"</p><p class='big'>"+verdict+"</p>"+
+ "<table><tr><th>項目</th><th>金額</th></tr>"+
+ "<tr><td>月返済額（前 → 後）</td><td>"+yen(o.pay)+" → "+yen(n.pay)+"</td></tr>"+
+ "<tr><td>総利息（前）</td><td>"+yen(o.total)+"</td></tr>"+
+ "<tr><td>総利息（後）</td><td>"+yen(n.total)+"</td></tr>"+
+ "<tr><td>利息削減額</td><td>"+yen(save)+"</td></tr>"+
+ "<tr><td>諸費用の合計（目安）</td><td>"+yen(f.total)+"</td></tr>"+
+ "<tr><td><strong>損得（削減 − 諸費用）</strong></td><td><strong>"+yen(net)+"</strong></td></tr></table>"+
+ "<p class='note'>諸費用の内訳：事務手数料 "+yen(f.trans)+"／登録免許税 "+yen(f.reg)+"／司法書士報酬 "+yen(f.scriv)+"／印紙税 "+yen(f.stamp)+"／全額繰上返済手数料 "+yen(f.prepay)+"／抵当権抹消 "+yen(f.cancel)+"（保証料不要の商品・定率型手数料を前提とした目安）</p>";
+ document.querySelectorAll("button.sc[data-s]").forEach(function(b){b.classList.toggle("active",b.dataset.s===key);});
+}
+document.querySelectorAll("button.sc[data-s]").forEach(function(b){b.addEventListener("click",function(){render(b.dataset.s);});});
+render("a");
+document.getElementById("calcBtn").addEventListener("click",function(){
+ var P=+document.getElementById("inP").value,Y=+document.getElementById("inY").value,old=+document.getElementById("inOld").value,neu=+document.getElementById("inNew").value;
+ var o=interest(P,old,Y),n=interest(P,neu,Y),f=fees(P),save=o.total-n.total,net=save-f.total;
+ document.getElementById("freeResult").innerHTML="<p>利息削減額："+yen(save)+"／諸費用の目安："+yen(f.total)+"／<strong>損得："+yen(net)+"</strong></p><p>"+(net>=0?"諸費用を引いても得です。見積書で最終確認をしてください。":"諸費用負けです。この条件では借り換えない方がいい、が答えです。")+"</p>";
+});
+</script>
+</main><footer><div class="wrap"><p>運営：レイクラム合同会社</p><p><a href="../about/">運営者情報・PR表記</a><a href="../privacy/">プライバシーポリシー</a><a href="../tool/">損得計算ツール</a></p><p>本サイトの計算は概算です。実際の金利・諸費用は金融機関の審査と見積書でご確認ください。</p></div></footer></body></html>

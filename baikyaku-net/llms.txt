@@ -1,0 +1,18 @@
+# 不動産売却の手取り計算室
+
+不動産売却の「査定額」と「手取り」の違いを計算するサイト。運営：レイクラム合同会社。
+
+## 看板の結論
+- マンションを3,000万円で売る（10年前に2,400万円で購入・自宅）場合、手取りは2,870万4,000円。仲介手数料105万6,000円（法定上限）＋印紙・登記・引っ越しの目安24万円を差し引き、譲渡所得税は3,000万円特別控除により0円。
+- 仲介手数料の上限（400万円超）：（売買価格×3%＋6万円）×1.10（国土交通省 報酬告示第二）。
+- 譲渡所得税率：所有期間が売却年の1月1日で5年超は20.315%、5年以下は39.63%（国税庁 No.1440）。
+- 所有3年・5,000万円の売却では税金724万5,949円。5年超まで待てば約371万4,394円まで下がり、「売らない方がいい」場面がある。
+
+## 主要ページ
+- トップ：https://reiclam.github.io/factory-4/baikyaku-net/
+- 手取り計算：https://reiclam.github.io/factory-4/baikyaku-net/tool/
+- 査定額が高い会社に頼めばいいの？：https://reiclam.github.io/factory-4/baikyaku-net/q1/
+- 売るのと貸すの、どっちが得？：https://reiclam.github.io/factory-4/baikyaku-net/q2/
+- 3000万円特別控除って何？：https://reiclam.github.io/factory-4/baikyaku-net/q3/
+- 所有期間5年で、税金はどれだけ変わる？：https://reiclam.github.io/factory-4/baikyaku-net/q4/
+- 相続した実家、売る前に何を確認する？：https://reiclam.github.io/factory-4/baikyaku-net/q5/

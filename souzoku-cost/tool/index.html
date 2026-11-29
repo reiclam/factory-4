@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>相続の費用の振り分け｜条件別・費用総額の目安</title>
+<meta name="description" content="相続の家の条件（不動産・相続税・借金・預貯金のみ・家族の話し合い）ごとに、自分でできる手続きと頼む専門家、費用総額の目安を振り分けます。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/souzoku-cost/tool/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="相続の費用の振り分け｜条件別・費用総額の目安">
+<meta property="og:description" content="相続の家の条件（不動産・相続税・借金・預貯金のみ・家族の話し合い）ごとに、自分でできる手続きと頼む専門家、費用総額の目安を振り分けます。">
+<meta property="og:url" content="https://reiclam.github.io/factory-4/souzoku-cost/tool/">
+<meta property="og:site_name" content="相続の手続きと費用の相談室">
+<link rel="stylesheet" href="../style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"相続の手続きと費用の振り分け","url":"https://reiclam.github.io/factory-4/souzoku-cost/tool/","applicationCategory":"FinanceApplication","operatingSystem":"Web","publisher":{"@type":"Organization","name":"レイクラム合同会社"}}
+</script>
+</head>
+<body>
+<header class="site-header">
+<a class="site-name" href="https://reiclam.github.io/factory-4/souzoku-cost/">相続の手続きと費用の相談室</a>
+<nav>
+<a href="https://reiclam.github.io/factory-4/souzoku-cost/tool/">費用の振り分け</a>
+<a href="https://reiclam.github.io/factory-4/souzoku-cost/q3/">何から始めるか</a>
+<a href="https://reiclam.github.io/factory-4/souzoku-cost/about/">運営者情報</a>
+</nav>
+</header>
+<main>
+
+<h1>条件で振り分ける。<br>費用の総額まで。</h1>
+<p class="lead">家の条件に近いボタンを押してください。「自分でできる手続き」「頼む専門家」「費用総額の目安」をその場で表示します。初期表示は、いちばん多い代表例です。</p>
+
+<div class="scenario-btns" role="group" aria-label="シナリオ選択">
+<button type="button" data-s="a" class="active">不動産あり・相続税はかからない</button>
+<button type="button" data-s="b">相続税がかかりそう</button>
+<button type="button" data-s="c">借金が多い</button>
+<button type="button" data-s="d">預貯金だけ・不動産なし</button>
+<button type="button" data-s="e">家族で話がまとまらない</button>
+</div>
+
+<div class="result" id="result" aria-live="polite"></div>
+
+<h2>費用の見方</h2>
+<ul>
+<li><strong>登録免許税</strong>は公式の計算式があります。不動産の固定資産税評価額×0.4％（1000分の4）です。自分で登記しても、司法書士に頼んでも、この税金は同じだけかかります。</li>
+<li><strong>書類の実費</strong>（戸籍謄本・住民票・固定資産評価証明書など）は、部数によって数千円〜2万円ほどが目安です（相場の目安（出典なし・要確認））。</li>
+<li><strong>専門家の報酬</strong>は事務所ごとに異なり、公式の統一料金はありません。このサイトの金額はすべて「相場の目安（出典なし・要確認）」です。依頼前に見積もりを取ってください。</li>
+</ul>
+
+<details>
+<summary>自分の条件で計算する（任意）</summary>
+<p>財産の合計と相続人の数から、相続税の申告が要るかの目安と、登録免許税を計算します。入力はブラウザの中だけで処理し、送信しません。</p>
+<label for="estate">財産の合計（万円）</label>
+<input type="number" id="estate" min="0" placeholder="例：3500">
+<label for="heirs">法定相続人の数（人）</label>
+<input type="number" id="heirs" min="1" placeholder="例：3">
+<label for="prop">不動産の固定資産税評価額（万円、不動産がある場合）</label>
+<input type="number" id="prop" min="0" placeholder="例：2000">
+<br><button type="button" class="calc" id="calcBtn">計算する</button>
+<div class="result" id="calcResult" style="display:none"></div>
+<p class="note">※ 相続税の要否は目安です。借金などの債務や、小規模宅地等の特例・配偶者の税額軽減などは計算に入っていません。特例を使う場合は、税額が0円でも申告が必要なことがあります。</p>
+</details>
+
+<h2>相談先の例</h2>
+<p>手続きの窓口は公的機関が基本です。相続登記は法務局、相続税は税務署、相続放棄は家庭裁判所に、それぞれ相談窓口があります。専門家を探す場合は、各地の司法書士会・税理士会・弁護士会の相談窓口が入口になります。</p>
+
+<div class="src">
+<p>出典（2026-11-29確認）</p>
+<ul>
+<li>法務省「相続登記の申請義務化について」 https://www.moj.go.jp/MINJI/minji05_00599.html</li>
+<li>国税庁パンフレット「相続税の申告」 https://www.nta.go.jp/publication/pamph/sozoku/shikata-sozoku2023/pdf/E04.pdf</li>
+<li>法務省「相続放棄等の熟慮期間について」（相続放棄・限定承認は、自分のために相続が始まったことを知った時から3か月以内に家庭裁判所へ申述） https://www.moj.go.jp/MINJI/minji07_00025.html</li>
+<li>法務局「相続による所有権移転登記に必要な書類と登録免許税」 https://houmukyoku.moj.go.jp/tsu/content/000135753.pdf</li>
+</ul>
+</div>
+
+<script>
+var scenarios = {
+a:{title:"不動産あり・相続税はかからない家（相続人3人・財産3,500万円の例）",
+judge:"結論：登記まで自分でできます。専門家は必須ではありません。",
+body:"<p>基礎控除は3,000万円＋600万円×3人＝4,800万円。財産3,500万円はこれ以下なので、相続税はかからず申告も不要です。</p><p><span class='tag'>自分で</span>戸籍の収集／遺産分割協議書の作成／相続登記／預貯金の手続き</p><p><span class='tag'>頼むなら</span>司法書士に相続登記だけ（報酬は相場の目安（出典なし・要確認）で約8万〜15万円）</p>",
+total:"費用総額の目安：自分でやれば約9万5,000円（登録免許税8万円＝評価額2,000万円×0.4％ ＋ 書類の実費 約1万5,000円）。司法書士に登記を頼むと、合計で約18万〜25万円が目安です（報酬分は相場の目安（出典なし・要確認））。"},
+b:{title:"相続税がかかりそうな家（相続人3人・財産9,000万円の例）",
+judge:"結論：税理士に頼むのが現実的です。期限は10か月です。",
+body:"<p>基礎控除4,800万円を超えるため、相続税の申告と納税が必要です（相続の開始を知った日の翌日から10か月以内）。特例の使い方で税額が大きく変わるため、申告書の作成は税理士の仕事です。</p><p><span class='tag'>自分で</span>財産の目録づくり／戸籍の収集／預貯金の手続き</p><p><span class='tag'>頼む</span>税理士（相続税の申告）／必要なら司法書士（相続登記）</p>",
+total:"費用総額の目安：約60万〜115万円。内訳は税理士報酬 約45万〜90万円（財産総額の0.5〜1％程度が相場の目安（出典なし・要確認））、登記関係の税金と実費 約15万〜25万円、司法書士に登記も頼む場合はその報酬が加わります。相続税そのものは別途かかります。"},
+c:{title:"借金が多い家（借金800万円・財産200万円の例）",
+judge:"結論：財産に手をつける前に、相続放棄を検討してください。期限は3か月です。",
+body:"<p>相続放棄をすると、借金も財産も引き継ぎません。申述は、自分のために相続が始まったことを知った時から3か月以内に、家庭裁判所へ。期限を過ぎると原則として借金ごと相続したことになります。財産の一部を処分すると放棄できなくなることがあるので、期限までは財産に手をつけないのが安全です。</p><p><span class='tag'>自分で</span>相続放棄の申述（家庭裁判所）</p><p><span class='tag'>頼むなら</span>司法書士（申述書の作成支援）／弁護士（債権者との争いがある場合）</p>",
+total:"費用総額の目安：自分で申述すれば実費のみ（収入印紙800円／人＋郵便切手・戸籍などの実費で、数千円程度）。専門家に頼む場合は1人あたり約3万〜5万円が相場の目安（出典なし・要確認）です。"},
+d:{title:"預貯金だけ・不動産がない家（相続人2人・預貯金800万円の例）",
+judge:"結論：専門家に頼まなくていいケースです。",
+body:"<p>基礎控除は3,000万円＋600万円×2人＝4,200万円。預貯金800万円はこれ以下なので相続税はかかりません。不動産がないので相続登記もありません。残る手続きは銀行での解約・名義変更で、戸籍などの書類をそろえれば自分で進められます。</p><p><span class='tag'>自分で</span>戸籍の収集／金融機関の相続手続き</p><p><span class='tag'>頼む</span>なし（基本不要）</p>",
+total:"費用総額の目安：書類の実費のみ、約数千円〜1万円程度（相場の目安（出典なし・要確認））。"},
+e:{title:"家族で話がまとまらない家",
+judge:"結論：弁護士の出番です。登記や税金の手続きより先に、分け方の話し合いを整えます。",
+body:"<p>遺産分割の話し合いがまとまらないままでは、相続登記も預貯金の解約も進みません。話し合いで折り合えなければ、家庭裁判所の遺産分割調停を使う道もあります。なお相続登記の期限（3年）は進み続けるので、争いが長引く場合は「相続人申告登記」で義務を果たしておく方法もあります（法務省の案内をご確認ください）。</p><p><span class='tag'>自分で</span>財産の目録づくり／戸籍の収集</p><p><span class='tag'>頼む</span>弁護士（交渉・調停の代理）</p>",
+total:"費用総額の目安：相談料は1時間あたり約5,000円〜1万円、着手金・報酬金は案件の内容と金額によって大きく変わります（いずれも相場の目安（出典なし・要確認））。最初に見積もりと費用の説明を受けてから依頼してください。"}
+};
+function show(key){
+  var s=scenarios[key];
+  document.getElementById('result').innerHTML='<h3>'+s.title+'</h3><p><strong>'+s.judge+'</strong></p>'+s.body+'<p class="total">'+s.total+'</p>';
+  var btns=document.querySelectorAll('.scenario-btns button');
+  for(var i=0;i<btns.length;i++){btns[i].classList.toggle('active',btns[i].getAttribute('data-s')===key);}
+}
+var btns=document.querySelectorAll('.scenario-btns button');
+for(var i=0;i<btns.length;i++){btns[i].addEventListener('click',function(){show(this.getAttribute('data-s'));});}
+show('a');
+document.getElementById('calcBtn').addEventListener('click',function(){
+  var estate=parseFloat(document.getElementById('estate').value)||0;
+  var heirs=parseInt(document.getElementById('heirs').value)||0;
+  var prop=parseFloat(document.getElementById('prop').value)||0;
+  if(heirs<1){alert('法定相続人の数を入れてください');return;}
+  var deduction=3000+600*heirs;
+  var tax = estate>deduction ? '財産 '+estate.toLocaleString()+'万円 ＞ 基礎控除 '+deduction.toLocaleString()+'万円 のため、相続税の申告が必要な可能性があります。税理士への相談を検討してください（申告期限は10か月以内）。' : '財産 '+estate.toLocaleString()+'万円 ≦ 基礎控除 '+deduction.toLocaleString()+'万円 のため、原則として相続税はかからず、申告も不要です。';
+  var reg = prop>0 ? '登録免許税の目安：'+Math.floor(prop*10000*0.004/100)*100 .toLocaleString()+'円（評価額 '+prop.toLocaleString()+'万円 × 0.4％、100円未満切り捨て）' : '不動産の評価額が入っていないため、登録免許税は計算していません。';
+  var box=document.getElementById('calcResult');box.style.display='block';
+  box.innerHTML='<p><strong>基礎控除：'+deduction.toLocaleString()+'万円</strong>（3,000万円＋600万円×'+heirs+'人）</p><p>'+tax+'</p><p>'+reg+'</p>';
+});
+</script>
+
+</main>
+<footer class="site-footer">
+<p>運営：レイクラム合同会社</p>
+<p><a href="https://reiclam.github.io/factory-4/souzoku-cost/about/">運営者情報・PR表記</a> ／ <a href="https://reiclam.github.io/factory-4/souzoku-cost/privacy/">プライバシーポリシー</a></p>
+<p class="small">このサイトは一般的な情報の案内です。個別の事情による判断は、税務署・法務局などの公的窓口や専門家にご確認ください。</p>
+</footer>
+</body>
+</html>

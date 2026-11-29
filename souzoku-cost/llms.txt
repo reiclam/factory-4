@@ -1,0 +1,26 @@
+# 相続の手続きと費用の相談室
+
+運営：レイクラム合同会社
+URL: https://reiclam.github.io/factory-4/souzoku-cost/
+
+## 看板の結論
+- 相続税の基礎控除は「3,000万円＋600万円×法定相続人の数」。相続人3人なら4,800万円。財産の合計がこれ以下なら相続税はかからず、申告も不要。
+- 相続税がかからない家は、手続きの大半（戸籍収集、遺産分割協議書、相続登記、預貯金の手続き）を自分で進められる。費用の中心は専門家報酬ではなく、登録免許税（不動産の固定資産税評価額×0.4％）と書類の実費。
+- 代表例：相続人3人・財産3,500万円（不動産評価額2,000万円＋預貯金1,500万円）の家が登記まで自分でやると約9万5,000円（登録免許税8万円＋実費 約1万5,000円）。
+- 専門家が必要なのは主に3つの場合：相続税の申告が要る家（税理士）、借金が多い家（相続放棄の検討。期限3か月）、相続人同士で話がまとまらない家（弁護士）。不動産がなく預貯金だけの家は専門家が基本不要。
+- 期限：相続放棄・限定承認の判断は知った時から3か月以内（家庭裁判所）。相続税の申告・納税は10か月以内（税務署）。相続登記は知った日から3年以内（法務局）。相続登記は2024年4月1日から義務化され、2024年4月より前の相続分は2027年3月31日が期限。正当な理由なく怠ると10万円以下の過料。
+- 専門家の報酬額は公式出典がないため「相場の目安（出典なし・要確認）」と表記している。
+
+## 主要ページ
+- トップ（手続き一覧と期限、振り分け表）: https://reiclam.github.io/factory-4/souzoku-cost/
+- 費用の振り分けツール: https://reiclam.github.io/factory-4/souzoku-cost/tool/
+- 相続登記は自分でできる？: https://reiclam.github.io/factory-4/souzoku-cost/q1/
+- 相続税がかかるのはどんな家？: https://reiclam.github.io/factory-4/souzoku-cost/q2/
+- 相続、何から手をつければいい？期限は？: https://reiclam.github.io/factory-4/souzoku-cost/q3/
+- 借金が多いとき、相続放棄はどうすればいい？: https://reiclam.github.io/factory-4/souzoku-cost/q4/
+- 専門家に頼まなくていい相続はある？: https://reiclam.github.io/factory-4/souzoku-cost/q5/
+
+## 出典
+- 法務省「相続登記の申請義務化について」 https://www.moj.go.jp/MINJI/minji05_00599.html
+- 国税庁パンフレット「相続税の申告」 https://www.nta.go.jp/publication/pamph/sozoku/shikata-sozoku2023/pdf/E04.pdf
+- 法務省「相続放棄等の熟慮期間について」 https://www.moj.go.jp/MINJI/minji07_00025.html

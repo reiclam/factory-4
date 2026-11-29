@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>太陽光・蓄電池の回収計算室｜その太陽光、本当に元が取れますか？</title>
+<meta name="description" content="太陽光発電と蓄電池は本当に元が取れるのか。導入費から補助金・電気代削減・売電収入を引いて、回収年数を条件別に計算済みで置くサイト。載せない方がいい条件も正直に出します。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/solar-payback/">
+<meta property="og:title" content="太陽光・蓄電池の回収計算室">
+<meta property="og:description" content="その太陽光、本当に元が取れますか？ 補助金と売電を全部入れて、回収年数を先に計算しました。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reiclam.github.io/factory-4/solar-payback/">
+<link rel="stylesheet" href="style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"太陽光・蓄電池の回収計算室","url":"https://reiclam.github.io/factory-4/solar-payback/","publisher":{"@type":"Organization","name":"レイクラム合同会社"}}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="./">太陽光・蓄電池の回収計算室</a>
+<nav class="main"><a href="tool/">回収計算</a><a href="q1/">よくある疑問</a><a href="about/">運営者情報</a></nav>
+</div></header>
+<main class="wrap">
+<h1>その太陽光、本当に元が取れますか？</h1>
+<p class="lead">答えは、屋根と電気代と補助金で変わります。売る側が言いにくい「元が取れない条件」も含めて、条件ごとの回収年数を先に計算して置きました。</p>
+
+<div class="verdict" id="verdict">
+<div class="v-label">まず結論 ― 典型的なケース（東京都・既存戸建て、太陽光4kW、電気代 月1.5万円）</div>
+<div class="v-main">実質負担 64万円 ／ 回収は約7.7年</div>
+<p class="v-sub">導入費112万円 − 東京都の補助金48万円 ＝ 実質64万円。電気代の削減と売電で、約7.7年で回収できる計算です。ただし日当たりが弱い屋根では、30年かけても回収できません（下のシナリオC）。</p>
+</div>
+
+<h2>条件を変えて見る（タップで切替）</h2>
+<div class="scenarios" id="scenBtns">
+<button data-s="a" class="active">シナリオA：戸建て・電気代 月1.5万円<small>太陽光4kWのみ／東京都・既存住宅</small></button>
+<button data-s="b">シナリオB：電気代 月2.5万円・蓄電池あり<small>太陽光5kW＋蓄電池10kWh／東京都</small></button>
+<button data-s="c">シナリオC：日当たりが弱い屋根<small>太陽光4kW／補助金なし・発電量6割</small></button>
+</div>
+<div class="table-scroll"><table>
+<tr><th>項目</th><th class="num">金額・数値</th></tr>
+<tr><td>導入費（太陽光＋蓄電池）</td><td class="num" id="rCost">―</td></tr>
+<tr><td>補助金（東京都）</td><td class="num" id="rSub">―</td></tr>
+<tr><td><strong>実質負担</strong></td><td class="num" id="rNet">―</td></tr>
+<tr><td>年間発電量（目安）</td><td class="num" id="rGen">―</td></tr>
+<tr><td>1〜4年目の年間メリット（電気代削減＋売電）</td><td class="num" id="rBen14">―</td></tr>
+<tr><td>5〜10年目の年間メリット（売電単価が下がる）</td><td class="num" id="rBen510">―</td></tr>
+<tr><td><strong>回収年数</strong>（パワコン交換費 約20万円を12年目に計上）</td><td class="num" id="rPay">―</td></tr>
+<tr><td>15年時点の収支</td><td class="num" id="r15">―</td></tr>
+</table></div>
+<p id="rJudge" style="font-weight:700"></p>
+<p><a class="btn" href="tool/">計算の前提と、自分の条件で計算する</a></p>
+
+<h2>このサイトの約束</h2>
+<ul>
+<li><strong>「載せない方がいい」を出します。</strong>日当たり・補助金・電気代の条件が合わない家では、回収できないと先に言います。</li>
+<li><strong>売電価格は公式の数字で計算します。</strong>2026年度の買取価格は1〜4年目24円/kWh、5〜10年目8.3円/kWh（経済産業省）。「ずっと24円」の計算はしません。</li>
+<li><strong>補助金は契約前に申請するもの。</strong>東京都の補助は、契約の前に事前申込が必要です。契約後では受け取れない場合があります。</li>
+<li><strong>後からかかるお金も入れます。</strong>パワコンの交換費（約20万円・目安）を12年目に計上して回収年数を出しています。</li>
+</ul>
+
+<h2>よくある疑問</h2>
+<ul class="qlist">
+<li><a href="q1/">太陽光は元が取れないって本当？</a><p>取れる家と、取れない家があります。分かれ目は3つです。</p></li>
+<li><a href="q2/">蓄電池だけ後付けした方がいい？</a><p>補助金の単価が変わります。先に太陽光だけ載せる場合の注意点。</p></li>
+<li><a href="q3/">卒FIT後はどうする？</a><p>買取期間が終わった後の選択肢と、それぞれの損得。</p></li>
+<li><a href="q4/">補助金は契約前に申請しないと損する？</a><p>東京都は事前申込が原則。順番を間違えると受け取れません。</p></li>
+<li><a href="q5/">日当たりが悪い屋根でも載せていい？</a><p>正直な答え：多くの場合、載せない方がいいです。境目の数字を示します。</p></li>
+</ul>
+
+<h2>相談先の例</h2>
+<p>見積もりを取る場合は、補助金の事前申込に対応しているか、発電量の見込みの根拠（屋根の向き・影の影響）を示してくれるかを確かめてください。一括見積もりサービス（タイナビ等）のほか、東京都の相談窓口「クール・ネット東京」では制度の確認ができます。当サイトは特定の販売店・施工店とは関係がありません。</p>
+
+<div class="src">
+<p><strong>数字の出典（確認日：2026-11-29）</strong></p>
+<p>・売電価格（2026年度・住宅用10kW未満）：1〜4年目 24円/kWh、5〜10年目 8.3円/kWh ― 経済産業省「再生可能エネルギーのFIT制度・FIP制度における2026年度以降の買取価格等と2026年度の賦課金単価を設定します」（2026年3月19日）<br><a href="https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html">https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html</a></p>
+<p>・東京都の蓄電池補助：10万円/kWh、上限120万円/戸（DR実証に参加しない場合）― クール・ネット東京「令和8年度 家庭における蓄電池導入促進事業」<br><a href="https://www.tokyo-co2down.jp/subsidy/family_tikudenchi/r8/">https://www.tokyo-co2down.jp/subsidy/family_tikudenchi/r8/</a></p>
+<p>・東京都の太陽光補助（既存住宅）：3.75kW以下は15万円/kW（上限45万円）、3.75kW超は12万円/kW ― クール・ネット東京「家庭における太陽光発電導入促進事業」（令和8年度）</p>
+<p>・設置費（太陽光 約28万円/kW、蓄電池 約15万円/kWh）、発電量（1kWあたり年間約1,000kWh）、買電単価（31円/kWh）、パワコン交換費（約20万円）は、いずれも<strong>相場の目安（出典なし・要確認）</strong>です。実際の金額は見積もりと各家庭の契約内容で確かめてください。</p>
+</div>
+</main>
+<footer class="site"><div class="wrap">
+<p>運営：レイクラム合同会社 ｜ <a href="about/">運営者情報・PR表記</a> ｜ <a href="privacy/">プライバシーポリシー</a></p>
+<p>本サイトの試算は前提を置いた計算例であり、発電量・収入・回収を保証するものではありません。</p>
+</div></footer>
+<script>
+var GEN=1000,BUY=31,PCS_Y=12,PCS_C=200000;
+var SC={
+a:{kw:4,bat:0,cost:1120000,sub:480000,f:1.0,self:0.30,judge:"条件が合う家の代表例です。補助金のある地域で、日当たりの良い屋根なら、10年以内に回収できる計算になります。"},
+b:{kw:5,bat:10,cost:2900000,sub:1600000,f:1.0,self:0.60,judge:"蓄電池を付けると実質負担は増えますが、東京都の補助（蓄電池10万円/kWh）が大きいため回収は約10.7年。停電に備えたい家には、回収以外の価値もあります。"},
+c:{kw:4,bat:0,cost:1120000,sub:0,f:0.6,self:0.30,judge:"結論：この条件では載せない方がいいです。発電量が6割・補助金なしでは、設備の寿命（30年で計算）でも元が取れません。営業に勧められても、この数字を見せて断ってください。"}
+};
+function yen(n){return Math.round(n).toLocaleString("ja-JP")+"円";}
+function calc(s){
+ var gen=s.kw*GEN*s.f,selfK=gen*s.self,surK=gen-selfK;
+ function ben(y){var p=y<=4?24:(y<=10?8.3:8.5);return selfK*BUY+surK*p;}
+ var net=s.cost-s.sub,cum=0,pay=null;
+ for(var y=1;y<=30;y++){var b=ben(y);var prev=cum;cum+=b;if(y===PCS_Y)cum-=PCS_C;
+  if(pay===null&&cum>=net){pay=(y-1)+(net-prev)/b;}}
+ var cum15=0;for(var y2=1;y2<=15;y2++){cum15+=ben(y2);}cum15-=PCS_C;
+ return{gen:gen,net:net,b14:ben(1),b510:ben(5),pay:pay,b15:cum15-net};
+}
+function show(k){
+ var s=SC[k],r=calc(s);
+ document.getElementById("rCost").textContent=yen(s.cost);
+ document.getElementById("rSub").textContent="−"+yen(s.sub);
+ document.getElementById("rNet").textContent=yen(r.net);
+ document.getElementById("rGen").textContent=Math.round(r.gen).toLocaleString("ja-JP")+"kWh";
+ document.getElementById("rBen14").textContent="約"+yen(r.b14);
+ document.getElementById("rBen510").textContent="約"+yen(r.b510);
+ document.getElementById("rPay").textContent=r.pay?("約"+r.pay.toFixed(1)+"年"):("30年でも回収できない");
+ document.getElementById("r15").textContent=(r.b15>=0?"+":"−")+yen(Math.abs(r.b15)).replace("円","")+"円";
+ document.getElementById("rJudge").textContent=s.judge;
+ var bs=document.querySelectorAll("#scenBtns button");
+ for(var i=0;i<bs.length;i++){bs[i].classList.toggle("active",bs[i].getAttribute("data-s")===k);}
+ if(k==="a"){document.querySelector("#verdict .v-main").textContent="実質負担 64万円 ／ 回収は約7.7年";}
+}
+var btns=document.querySelectorAll("#scenBtns button");
+for(var i=0;i<btns.length;i++){btns[i].addEventListener("click",function(){show(this.getAttribute("data-s"));});}
+show("a");
+</script>
+</body>
+</html>

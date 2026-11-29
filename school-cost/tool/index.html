@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>実質総額を計算する｜プログラミングスクールの実質総額計算室</title><meta name="description" content="シナリオボタンをタップするだけで、受講料70万円に対する補助・給付と実質負担を表示。在職・リスキリング／専門実践／特定一般／一般／対象外の5条件。専門実践は50％→70％→80％の段階制。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/school-cost/tool/"><meta property="og:title" content="実質総額を計算する｜プログラミングスクールの実質総額計算室"><meta property="og:description" content="シナリオボタンをタップするだけで、受講料70万円に対する補助・給付と実質負担を表示。在職・リスキリング／専門実践／特定一般／一般／対象外の5条件。専門実践は50％→70％→80％の段階制。"><meta property="og:type" content="website"><meta property="og:url" content="https://reiclam.github.io/factory-4/school-cost/tool/">
+<link rel="stylesheet" href="../style.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-XXXXXXXXXX");</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"プログラミングスクール実質総額計算","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://reiclam.github.io/factory-4/school-cost/tool/"}</script></head><body><header class="site"><a class="brand" href="../">プログラミングスクールの実質総額計算室</a><nav><a href="../tool/">計算する</a><a href="../q1/">期限</a><a href="../q2/">独学との違い</a><a href="../about/">運営者情報</a></nav></header><main>
+<h1>実質総額を計算する</h1>
+<p class="lead">ボタンを1回タップすると答えが変わります。初期表示は最も典型的なケースです。</p>
+<div class="scenarios" role="group" aria-label="条件を選ぶ">
+<button data-s="reskill" class="on">在職中・リスキリング補助70％対象</button>
+<button data-s="senmon">在職中・専門実践教育訓練給付</button>
+<button data-s="tokutei">在職中・特定一般教育訓練給付</button>
+<button data-s="ippan">在職中・一般教育訓練給付のみ</button>
+<button data-s="none">離職中・対象外</button></div>
+<div class="answer" id="out"></div>
+<p class="note">計算の前提：受講料70万円（相場の目安・出典なし・要確認）。補助・給付は受講費用への割合で単純計算し、上限で頭打ちにしています。実際は税抜価格が基準になる場合や、講座ごとに対象可否が分かれるため、金額は目安です。</p>
+<details><summary>自分の条件で計算する（任意）</summary>
+<div class="calc"><label>受講料（円） <input type="number" id="fee" value="700000" step="10000" min="0"></label>
+<label>制度 <select id="sys"><option value="reskill">リスキリング補助（最大70％・上限56万円）</option><option value="senmon">専門実践教育訓練給付（50％・年間上限40万円／条件で70％・同56万円／賃金5％以上上昇で80％・同64万円）</option><option value="tokutei">特定一般教育訓練給付（40％・上限20万円／条件で50％・上限25万円）</option><option value="ippan">一般教育訓練給付（20％・上限10万円）</option><option value="none">使える制度なし</option></select></label>
+<button id="go" type="button">計算する</button><p id="free"></p></div></details>
+<h2>数字の読み方</h2>
+<p>給付は段階制で、修了しただけでは最大の割合には届きません。リスキリング補助は修了で50％（上限40万円）、転職して1年続けて初めて追加20％（上限16万円）で合計70％です。専門実践は受講中に50％（年間上限40万円）、資格取得等と修了後1年以内の雇用で70％（年間上限56万円）、さらに修了後の賃金が受講開始前より5％以上上昇すれば80％（年間上限64万円・令和6年10月以降開講分）になります。特定一般は修了後40％（上限20万円）、資格取得等と雇用で50％（上限25万円・令和6年10月以降開講分）です。一般は20％（上限10万円）です。途中で条件が外れれば、実質負担はその分増えます。なお専門実践の上限は「年間」上限のため、受講が複数年にまたがる場合は年ごとに判定されます。</p>
+<section class="src"><h2>出典</h2><ul>
+<li>厚生労働省「教育訓練給付金」：専門実践は受講中50％（年間上限40万円）、資格取得等＋修了後1年以内に雇用で70％（年間上限56万円）、さらに修了後の賃金が受講開始前より5％以上上昇で80％（年間上限64万円・令和6年10月以降開講分）。特定一般は修了後40％（上限20万円）、資格取得等＋雇用で50％（上限25万円・令和6年10月以降開講分）。一般は20％（上限10万円）。<br><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html</a>（確認日：2026-11-29）</li>
+<li>経済産業省「リスキリングを通じたキャリアアップ支援事業」公式FAQ：修了で受講費用の1/2相当額（上限40万円）、転職して1年継続就業で追加1/5相当額（上限16万円）。対象は登録時・初回面談時に在職し、雇用主の変更を伴う転職を目指す方。<br><a href="https://careerup.reskilling.go.jp/assets/files/worker/faq_w.pdf">https://careerup.reskilling.go.jp/assets/files/worker/faq_w.pdf</a>（確認日：2026-11-29）</li>
+<li>経済産業省「リスキリングを通じたキャリアアップ支援事業」公式サイト：標準の事業期間は2027年3月末までです。2026年10月26日に事業期間の1年間の延長が公表されており、要件を満たす事業者では支援が続きます。申込期限は事業者ごとに異なるため、公式サイトと利用する事業者で確認が必要です。<br><a href="https://careerup.reskilling.go.jp/">https://careerup.reskilling.go.jp/</a>（確認日：2026-11-29）</li>
+<li>スクール受講料70万円は「相場の目安（出典なし・要確認）」です。実際の受講料はスクール・コース・税込／税抜で大きく変わります。</li>
+</ul></section></main><footer><p>運営：レイクラム合同会社</p><p><a href="../about/">運営者情報・PR表記</a> ｜ <a href="../privacy/">プライバシー</a> ｜ <a href="../">トップ</a> ｜ <a href="../tool/">実質総額を計算する</a></p><p class="small">補助金・給付金の条件は制度と講座ごとに変わります。申込前に各スクールとハローワーク、事業公式サイトで必ず確認してください。</p></footer></body></html>
+<script>
+const S={
+reskill:{t:"在職中・リスキリング補助70％対象",backText:"最大49万円（修了後35万円＋転職1年後14万円）",netText:"21万円（修了だけなら実質35万円）",verdict:"修了後に35万円（50％）、転職して1年続けた後に14万円（20％）と、2回に分かれて戻ります。修了だけでは実質35万円です。",detail:"対象は、登録時と初回面談時に在職し、雇用主の変更を伴う転職を目指す方です。標準の事業期間は2027年3月末までですが、延長対象の事業者もあり、申込期限は事業者ごとに異なります。利用する事業者に確認してください。"},
+senmon:{t:"在職中・専門実践教育訓練給付",backText:"35万円（50％）→ 49万円（70％）→ 56万円（80％）",netText:"35万円 → 21万円 → 14万円（段階制）",verdict:"基本は受講中に35万円（50％・6か月ごと支給）が戻り実質35万円。資格取得等＋修了後1年以内に雇用されれば合計49万円が戻り実質21万円（70％）。さらに修了後の賃金が受講開始前より5％以上上昇すれば合計56万円が戻り実質14万円（80％）になります。",detail:"厚生労働大臣の指定講座だけが対象です。受講開始日の14日前までにハローワークで受給資格の確認と、訓練前キャリアコンサルティングが必要です。80％の段階は令和6年10月以降開講分が対象です。"},
+tokutei:{t:"在職中・特定一般教育訓練給付",backText:"20万円（40％・上限で頭打ち）→ 条件を満たせば25万円（50％）",netText:"50万円 → 条件を満たせば45万円",verdict:"実質50万円。40％計算では28万円ですが、上限20万円で頭打ちになります。資格取得等をして雇用されれば合計25万円（50％・上限25万円）が戻り、実質45万円になります。",detail:"厚生労働大臣の指定講座だけが対象です。50％の段階は令和6年10月以降開講分が対象です。申込む前に、その講座が特定一般の指定を受けているかを確認してください。"},
+ippan:{t:"在職中・一般教育訓練給付のみ",backText:"10万円",netText:"60万円",verdict:"実質60万円。20％計算では14万円ですが、上限10万円で頭打ちになります。",detail:"「70％戻る」広告の講座や、専門実践・特定一般の講座と混同しやすい落とし穴です。申込む前に、その講座がどの区分の指定を受けているかを必ず確認してください。"},
+none:{t:"離職中・対象外",backText:"0円",netText:"70万円",verdict:"実質70万円のままです。この条件なら、高いスクールに入る前に独学・無料スクールで十分なことが多いです。",detail:"まず無料の学習サービスや無料体験で「続けられるか・楽しいか」を確かめてください。それでも壁にぶつかったときに、スクール代の意味が出ます。"}
+};
+const out=document.getElementById('out');
+function show(k){const s=S[k];out.innerHTML='<p class="label">'+s.t+' ― 受講料70万円の場合</p><p class="big">実質負担 <strong>'+s.netText+'</strong></p><p>戻る額：'+s.backText+'</p><p><strong>'+s.verdict+'</strong></p><p>'+s.detail+'</p>';document.querySelectorAll('.scenarios button').forEach(b=>b.classList.toggle('on',b.dataset.s===k));}
+document.querySelectorAll('.scenarios button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.s)));show('reskill');
+document.getElementById('go').addEventListener('click',()=>{const f=Math.max(0,+document.getElementById('fee').value||0);const v=document.getElementById('sys').value;const yen=n=>n.toLocaleString()+'円';let msg='';if(v==='reskill'){const b1=Math.min(Math.round(f*0.5),400000);const b2=Math.min(Math.round(f*0.7),560000);msg='修了時点：戻る額 '+yen(b1)+' ／ 実質 '+yen(f-b1)+'。転職して1年継続後（最大）：戻る額 '+yen(b2)+' ／ 実質 '+yen(f-b2);}else if(v==='senmon'){const b50=Math.min(Math.round(f*0.5),400000);const b70=Math.min(Math.round(f*0.7),560000);const b80=Math.min(Math.round(f*0.8),640000);msg='50％段階：戻る額 '+yen(b50)+' ／ 実質 '+yen(f-b50)+'。70％段階（資格取得等＋雇用）：戻る額 '+yen(b70)+' ／ 実質 '+yen(f-b70)+'。80％段階（さらに賃金5％以上上昇）：戻る額 '+yen(b80)+' ／ 実質 '+yen(f-b80)+'。※上限は年間上限です。';}else if(v==='tokutei'){const b40=Math.min(Math.round(f*0.4),200000);const b50=Math.min(Math.round(f*0.5),250000);msg='40％段階：戻る額 '+yen(b40)+' ／ 実質 '+yen(f-b40)+'。50％段階（資格取得等＋雇用）：戻る額 '+yen(b50)+' ／ 実質 '+yen(f-b50)+'.';}else if(v==='ippan'){const b=Math.min(Math.round(f*0.2),100000);msg='戻る額の目安：'+yen(b)+' ／ 実質負担の目安：'+yen(f-b);}else{msg='戻る額の目安：0円 ／ 実質負担の目安：'+yen(f);}document.getElementById('free').textContent=msg;});
+</script>

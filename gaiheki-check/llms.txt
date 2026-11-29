@@ -1,0 +1,8 @@
+# 外壁塗装の見積もり判定室
+URL: https://reiclam.github.io/factory-4/gaiheki-check/
+運営: レイクラム合同会社
+概要: 外壁塗装の見積もり金額の妥当性と、塗る時期かどうかを、延べ面積×塗料グレードの計算と劣化症状チェックで判定する第三者サイト。工事の販売はしない。
+看板の結論: 30坪・シリコン塗料の適正帯は約71万〜90万円（適正中心784,080円、相場の目安・出典なし・要確認）。見積もり120万円は上限より約30万円高い。訪問販売で即決を迫られたらその場で契約しない。築8年・目立つ劣化なしならまだ早い。
+計算前提: 塗装面積=延べ面積(坪×3.3㎡)×1.2／塗装単価 ウレタン2,200・シリコン2,900・ラジカル3,300・フッ素4,300・無機5,000円/㎡／その他費用3,700円/㎡／適正帯=中心×0.9〜1.15
+出典: 国民生活センター「訪問販売によるリフォーム工事・点検商法」点検商法相談2024年度19,215件（2025年5月31日までの登録分） https://www.kokusen.go.jp/soudan_topics/data/reformtenken.html
+主要ページ: https://reiclam.github.io/factory-4/gaiheki-check/ / https://reiclam.github.io/factory-4/gaiheki-check/tool/ / https://reiclam.github.io/factory-4/gaiheki-check/q1/ / https://reiclam.github.io/factory-4/gaiheki-check/q2/ / https://reiclam.github.io/factory-4/gaiheki-check/q3/ / https://reiclam.github.io/factory-4/gaiheki-check/q4/ / https://reiclam.github.io/factory-4/gaiheki-check/q5/

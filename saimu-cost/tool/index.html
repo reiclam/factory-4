@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>費用と振り分け｜状況を選ぶと、手続きと費用総額が出ます｜債務整理の費用と振り分け相談室</title>
+<meta name="description" content="借入200万円・収入あり／借入600万円・持ち家あり／収入なし／借入80万円、の4つの状況から、現実的な手続きの目安と費用総額（内訳つき・相場の目安）を表示します。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/saimu-cost/tool/">
+<meta property="og:title" content="費用と振り分け｜状況を選ぶと、手続きと費用総額が出ます｜債務整理の費用と振り分け相談室">
+<meta property="og:description" content="借入200万円・収入あり／借入600万円・持ち家あり／収入なし／借入80万円、の4つの状況から、現実的な手続きの目安と費用総額（内訳つき・相場の目安）を表示します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reiclam.github.io/factory-4/saimu-cost/tool/">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "債務整理の費用と振り分け（状況チェック）", "url": "https://reiclam.github.io/factory-4/saimu-cost/tool/", "applicationCategory": "FinanceApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><div class="name"><a href="https://reiclam.github.io/factory-4/saimu-cost/">債務整理の費用と振り分け相談室</a></div>
+<nav class="main"><a href="https://reiclam.github.io/factory-4/saimu-cost/tool/">費用と振り分け</a><a href="https://reiclam.github.io/factory-4/saimu-cost/q1/">任意整理と自己破産の違い</a><a href="https://reiclam.github.io/factory-4/saimu-cost/q3/">費用が払えないとき</a><a href="https://reiclam.github.io/factory-4/saimu-cost/about/">運営者情報</a></nav></div></header>
+<main class="wrap">
+
+<h1>状況を選ぶと、手続きと費用総額が出ます。</h1>
+<p class="lead">近い状況を1つ選んでください。手続きの目安と、専門家に頼んだ場合の費用総額（内訳つき）を表示します。これは一般的な振り分けの目安で、個別の事情に対する法的助言ではありません。</p>
+<div class="scn">
+<button data-k="a" class="on" onclick="show('a')">借入200万円<br>安定収入あり</button>
+<button data-k="b" onclick="show('b')">借入600万円<br>持ち家あり・収入あり</button>
+<button data-k="c" onclick="show('c')">収入がない<br>返済に回せるお金がない</button>
+<button data-k="d" onclick="show('d')">借入80万円<br>月3万円は返せる</button>
+</div>
+<div class="result" id="res"></div>
+
+<details>
+<summary>自分の条件で計算する（任意）</summary>
+<p>債権者（借入先）の数と手続きを選ぶと、上と同じ単価で費用総額の目安を計算します。</p>
+<label for="cr">債権者の数（社）</label>
+<input type="number" id="cr" value="3" min="1" max="30">
+<label for="pr">手続き</label>
+<select id="pr"><option value="nin">任意整理</option><option value="sai">個人再生</option><option value="ha">自己破産</option></select>
+<button class="calcbtn" onclick="calc()">計算する</button>
+<div id="cout" style="margin-top:14px"></div>
+</details>
+
+<h2>費用が払えない場合は、順番を変えます</h2>
+<p>手続きの費用が用意できないときは、無理に借りて払うのではなく、<strong>法テラスの立替制度</strong>を先に検討します。収入・資産の基準と審査がありますが、立て替えた費用は無利息で分割返済できます。詳しくは <a href="../q3/">「費用が払えないときはどうする？」</a> をご覧ください。</p>
+<p>関連：<a href="../q1/">任意整理と自己破産は何が違う？</a>／<a href="../q5/">持ち家がある場合、個人再生と自己破産で何が違う？</a></p>
+<script>
+const S={
+a:{t:"任意整理が現実的な目安です",body:"借入200万円・債権者3社・安定した収入がある場合、債権者と交渉して将来の利息を止め、元本を分割で返す任意整理が現実的な目安です。元本200万円を60回で返すと月約33,333円です。",rows:[["相談料","0円（目安）"],["着手金","99,000円（1社33,000円×3社）"],["報酬金","66,000円（1社22,000円×3社）"],["減額報酬","0円想定（事務所により減額分の11%程度）"],["実費","5,000円"]],total:"約170,000円",next:"まずは法テラスや弁護士会の無料相談で、自分の収入で元本を返し切れるか確認してください。"},
+b:{t:"個人再生を検討する目安です",body:"借入600万円・持ち家あり・安定した収入がある場合、裁判所の手続きで債務を大きく減らし、住宅ローン特則が使えれば家を残せる個人再生が検討の目安です。600万円は原則として120万円程度まで圧縮され、3年（36回）で月約33,333円を返す計算です。",rows:[["相談料","0円（目安）"],["着手金","440,000円"],["報酬金","0円想定（着手金に含む事務所が多い）"],["減額報酬","なし"],["実費・裁判所費用","約180,000円"]],total:"約620,000円",next:"住宅ローン特則が使えるかは条件によります。専門家に持ち家とローンの状況を見せて確認してください。"},
+c:{t:"自己破産が選択肢になる目安です",body:"収入がなく、返済に回せるお金がない場合、無理に分割返済の手続きを選んでも続きません。裁判所に申し立てて返済義務の免除（免責）を目指す自己破産が選択肢になる目安です。下記は同時廃止の場合の目安で、管財事件では予納金20万円以上が加わることがあります。",rows:[["相談料","0円（目安）"],["着手金","275,000円"],["報酬金","0円想定"],["減額報酬","なし"],["実費・裁判所費用","約30,000円"]],total:"約305,000円",next:"費用が用意できない場合は、先に法テラスの立替制度（無利息・分割、資力基準と審査あり）を検討してください。"},
+d:{t:"手続きをしない、が総額では安い目安です",body:"借入80万円で月3万円返せるなら、80万円÷3万円で約27か月の自力返済が視野に入ります。任意整理を専門家に頼むと債権者3社で約170,000円の費用がかかるため、手続き費用を払うより自力返済の総額が安くなることがあります。",rows:[["専門家費用","0円（依頼しない場合）"],["返す元本","800,000円を約27か月で返済"],["利息","返済が進むほど減ります。現在の金利と残高は各社明細で確認を"]],total:"0円（手続き費用）",next:"判断に迷う場合は、費用のかからない法テラス・財務局の無料窓口で「整理すべきか」を先に聞くのが確実です。"}
+};
+function show(k){document.querySelectorAll('.scn button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+const s=S[k];let h='<h3>'+s.t+'</h3><p>'+s.body+'</p><div class="tblwrap"><table><tr><th>内訳</th><th>金額（相場の目安・出典なし・要確認）</th></tr>';
+s.rows.forEach(r=>{h+='<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'});
+h+='</table></div><p>費用の総額（目安）：<strong class="total">'+s.total+'</strong></p><p>'+s.next+'</p>';
+document.getElementById('res').innerHTML=h;}
+function calc(){const n=Math.max(1,parseInt(document.getElementById('cr').value)||1);const p=document.getElementById('pr').value;let total,txt;
+if(p==='nin'){total=33000*n+22000*n+5000;txt='任意整理：着手金33,000円×'+n+'社＋報酬金22,000円×'+n+'社＋実費5,000円';}
+else if(p==='sai'){total=620000;txt='個人再生：着手金440,000円＋実費・裁判所費用 約180,000円（債権者数では大きく変わりません）';}
+else{total=305000;txt='自己破産（同時廃止）：着手金275,000円＋裁判所費用 約30,000円（管財事件では予納金20万円以上が加わる場合あり）';}
+document.getElementById('cout').innerHTML='<p>'+txt+'</p><p>費用の総額（目安）：<strong class="total">約'+total.toLocaleString()+'円</strong></p><p class="note">相場の目安（出典なし・要確認）です。事務所ごとに異なるため、相談先で見積もりを確認してください。</p>';}
+show('a');</script>
+<div class="src"><p>出典（確認日：2026-11-29）</p>
+<ul class="tight">
+<li>最高裁判所「令和6年司法統計年報 1 民事・行政編」：個人の自己破産申立件数 2024年 76,309件 ― <a href="https://www.gov-online.go.jp/data_room/publication/202507/saikosai-10868.html">政府広報オンライン（令和6年司法統計年報の掲載案内）</a></li>
+<li>日本司法支援センター（法テラス）「弁護士・司法書士費用等の立替制度」 ― <a href="https://www.houterasu.or.jp/site/soudan-tatekae/goriyou.html">法テラス公式サイト</a></li>
+<li>金融庁「多重債務相談窓口」 ― <a href="https://www.fsa.go.jp/soudan/index.html">金融庁公式サイト</a></li>
+</ul>
+<p>弁護士・司法書士の費用は事務所ごとに大きく異なるため、本サイトでは「相場の目安（出典なし・要確認）」として表示しています。実際の金額は、相談先で見積もりを確認してください。</p>
+<p>本サイトの内容は一般的な情報であり、個別の事情に対する法的助言ではありません。判断に迷う場合は、弁護士・司法書士や、法テラス・財務局などの公的窓口にご相談ください。</p></div>
+</main>
+<footer class="site"><div class="wrap"><p>運営：レイクラム合同会社</p><p><a href="https://reiclam.github.io/factory-4/saimu-cost/about/">運営者情報・PR表記</a><a href="https://reiclam.github.io/factory-4/saimu-cost/privacy/">プライバシーポリシー</a><a href="https://reiclam.github.io/factory-4/saimu-cost/tool/">費用と振り分け</a></p></div></footer>
+</body></html>

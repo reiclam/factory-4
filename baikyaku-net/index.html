@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不動産売却の手取り計算室｜査定額と、手取りは違います。</title>
+<meta name="description" content="不動産売却の手取りを先に計算。仲介手数料（法定上限）・譲渡所得税・登記・引っ越しを引いた額をシナリオで表示。売る・貸す・住み続けるの判定つき。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/baikyaku-net/">
+<meta property="og:title" content="不動産売却の手取り計算室｜査定額と、手取りは違います。">
+<meta property="og:description" content="不動産売却の手取りを先に計算。仲介手数料（法定上限）・譲渡所得税・登記・引っ越しを引いた額をシナリオで表示。売る・貸す・住み続けるの判定つき。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reiclam.github.io/factory-4/baikyaku-net/">
+<link rel="stylesheet" href="https://reiclam.github.io/factory-4/baikyaku-net/style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "不動産売却の手取り計算室", "url": "https://reiclam.github.io/factory-4/baikyaku-net/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社"}}</script>
+</head><body>
+<header class="site"><a href="https://reiclam.github.io/factory-4/baikyaku-net/">不動産売却の手取り計算室</a><nav><a href="https://reiclam.github.io/factory-4/baikyaku-net/tool/">手取り計算</a><a href="https://reiclam.github.io/factory-4/baikyaku-net/q1/">よくある質問</a><a href="https://reiclam.github.io/factory-4/baikyaku-net/about/">運営者情報</a></nav></header>
+<main>
+<h1>査定額と、手取りは違います。</h1>
+<p class="lead">マンションを3,000万円で売ると、手元に残るのは<strong>2,870万4,000円</strong>です。仲介手数料・税金・登記・引っ越しを引いた「手取り」を、査定の前に計算します。</p>
+<div class="scn" role="group" aria-label="シナリオを選ぶ">
+<button data-k="a" onclick="show('a')">マンション3,000万円・所有10年</button>
+<button data-k="b" onclick="show('b')">マンション5,000万円・所有3年</button>
+<button data-k="c" onclick="show('c')">相続した実家 800万円</button>
+<button data-k="d" onclick="show('d')">値下がりしたマンション</button>
+</div>
+<div class="result">
+<p class="rlabel" id="r-label">マンション 3,000万円・所有10年（自宅）</p>
+<p class="net">手取り <strong id="r-net">28,704,000円</strong></p>
+<table>
+<tr><th>売却価格（査定額の目安）</th><td id="r-price">30,000,000円</td></tr>
+<tr><th>仲介手数料（法定上限）</th><td id="r-br">1,056,000円</td></tr>
+<tr><th>印紙税・登記・引っ越し（相場の目安・出典なし・要確認）</th><td id="r-other">240,000円</td></tr>
+<tr><th>譲渡益（売却価格−取得費−仲介手数料）</th><td id="r-profit">4,944,000円</td></tr>
+<tr><th>特別控除</th><td id="r-ded">30,000,000円</td></tr>
+<tr><th>譲渡所得税</th><td id="r-tax">0円（長期 20.315%）</td></tr>
+</table>
+<p class="verdict" id="r-verdict">手取りは2,870万4,000円。譲渡益494万4,000円は3,000万円特別控除の範囲内なので、譲渡所得税は0円です。査定額比べの前に、この手取りを起点に考えてください。</p>
+<p class="note">住宅ローンが残っている場合は、手取りから残債を返済します。仲介手数料は上限で計算しています（実際の額は会社との合意で決まります）。</p>
+</div>
+<details class="custom"><summary>自分の条件で計算する（任意）</summary>
+<p>売却価格（円）<br><input type="number" id="c-price" value="30000000" step="100000"></p>
+<p>買った値段＝取得費（円）<br><input type="number" id="c-acq" value="24000000" step="100000"></p>
+<p>所有期間（売却する年の1月1日時点で）<br><select id="c-yrs"><option value="long" selected>5年を超えている（長期譲渡 20.315%）</option><option value="short">5年以下（短期譲渡 39.63%）</option></select></p>
+<p><label><input type="checkbox" id="c-ded" checked> 自宅の売却で3,000万円特別控除を使う</label></p>
+<p><button type="button" onclick="customCalc()">計算する</button></p>
+<p id="c-out"></p>
+<p class="note">印紙・登記・引っ越しは一律24万円の目安で計算しています。正確な税額は取得費の書類や特例の要件で変わります。</p>
+</details>
+<h2>なぜ手取りで考えるのか</h2>
+<p>一括査定は「いくらで売り出せるか」の競争です。でも、実際に手元に残るお金は、そこから仲介手数料（3,000万円の売却なら上限105万6,000円）、譲渡所得税、登記費用、引っ越し費用を引いた額です。首都圏の中古マンションの平均成約価格は5,200万円（2025年、東日本不動産流通機構の集計）まで上がりました。「高く売れるうちに」という言葉を聞く場面ほど、売る・貸す・住み続けるを手取りで並べて比べることが大切です。</p>
+<h2>売る、貸す、住み続ける。どれが合っているか</h2>
+<ul>
+<li><strong>売る</strong>：手取りがはっきりし、次の住まいや資金計画に進める。ただし所有期間5年以下は税率39.63%と重い。</li>
+<li><strong>貸す</strong>：家賃収入が続く一方、管理・修繕・空室の手間と費用がかかる。詳しくは<a href="https://reiclam.github.io/factory-4/baikyaku-net/q2/">売るのと貸すの、どっちが得？</a></li>
+<li><strong>住み続ける</strong>：売却費用がかからず、買い替え先の高騰も受けない。値下がり局面では有力な選択肢（上のシナリオ4）。</li>
+</ul>
+<p><a class="cta" href="https://reiclam.github.io/factory-4/baikyaku-net/tool/">手取り計算のページへ</a></p>
+<h2>よくある質問</h2>
+<ul>
+<li><a href="https://reiclam.github.io/factory-4/baikyaku-net/q1/">査定額が高い会社に頼めばいいの？</a></li>
+<li><a href="https://reiclam.github.io/factory-4/baikyaku-net/q2/">売るのと貸すの、どっちが得？</a></li>
+<li><a href="https://reiclam.github.io/factory-4/baikyaku-net/q3/">3000万円特別控除って何？</a></li>
+<li><a href="https://reiclam.github.io/factory-4/baikyaku-net/q4/">所有期間5年で、税金はどれだけ変わる？</a></li>
+<li><a href="https://reiclam.github.io/factory-4/baikyaku-net/q5/">相続した実家、売る前に何を確認する？</a></li>
+</ul>
+<section class="src"><h2>出典</h2><ul>
+<li>仲介手数料の上限：国土交通省 報酬告示（昭和45年建設省告示第1552号、最終改正 令和6年国土交通省告示第949号）第二 — <a href="https://www.htk.or.jp/wp-content/uploads/2024/07/5162de923ba41572f920cf4f92c26a7a.pdf">告示全文（PDF）</a>（確認日：2026-11-29）</li>
+<li>譲渡所得の計算・税率区分：国税庁 No.1440「譲渡所得（土地や建物を譲渡したとき）」 — <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1440.htm">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1440.htm</a>（確認日：2026-11-29）</li>
+<li>3,000万円特別控除：国税庁 No.3302「マイホームを売ったときの特例」 — <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3302.htm">https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3302.htm</a>（確認日：2026-11-29）</li>
+<li>首都圏中古マンション平均成約価格5,200万円（2025年）：東日本不動産流通機構の年次集計をもとにした整理 — <a href="https://www.lvn.co.jp/estate/510/">出典ページ</a>（確認日：2026-11-29）</li>
+<li>印紙税・登記費用・引っ越し費用は「相場の目安（出典なし・要確認）」として表示しています。</li>
+</ul></section>
+</main>
+<footer>
+<p>運営：レイクラム合同会社</p>
+<p><a href="https://reiclam.github.io/factory-4/baikyaku-net/about/">運営者情報・PR表記</a> ｜ <a href="https://reiclam.github.io/factory-4/baikyaku-net/privacy/">プライバシーポリシー</a> ｜ <a href="https://reiclam.github.io/factory-4/baikyaku-net/">トップ</a> ｜ <a href="https://reiclam.github.io/factory-4/baikyaku-net/tool/">手取り計算</a></p>
+<p>このサイトの計算は目安です。税金・特例の適用は個別の事情で変わります。申告や契約の前に、税務署・税理士・不動産会社で確認してください。</p>
+</footer>
+<script>
+var S={
+a:{label:"マンション 3,000万円・所有10年（自宅）",price:30000000,acq:24000000,ded:30000000,rate:0.20315,rateName:"長期 20.315%",stamp:10000,reg:30000,moving:200000,verdict:"手取りは2,870万4,000円。譲渡益494万4,000円は3,000万円特別控除の範囲内なので、譲渡所得税は0円です。査定額比べの前に、この手取りを起点に考えてください。"},
+b:{label:"マンション 5,000万円・所有3年（賃貸中）",price:50000000,acq:30000000,ded:0,rate:0.3963,rateName:"短期 39.63%",stamp:10000,reg:30000,moving:0,verdict:"今売ると税金は724万5,949円。所有期間が5年を超えると税率は20.315%になり、同じ譲渡益なら税金は約371万4,394円まで下がります（差額 約353万円）。急ぐ理由がなければ、売らないで待つ方がいい場面です。"},
+c:{label:"相続した実家 800万円",price:8000000,acq:400000,ded:0,rate:0.20315,rateName:"長期 20.315%（被相続人の所有期間を通算）",stamp:5000,reg:150000,moving:300000,verdict:"手取りは査定額の約72%です。取得費が分からないため概算取得費（売却価格の5%＝40万円）で計算しています。被相続人の居住用財産（空き家）の特例が使えれば税金が大きく変わるので、売る前に適用できるか確認してください。"},
+d:{label:"マンション 2,000万円・買った値段より下がった",price:20000000,acq:26000000,ded:30000000,rate:0.20315,rateName:"長期 20.315%",stamp:10000,reg:30000,moving:200000,verdict:"売却損が出るので税金は0円ですが、費用96万6,000円を払って手放すことになります。住み替え先の価格も上がっている時期は、住み続ける方がいい場面です。急いで売る理由があるかから考えてください。"}
+};
+function yen(n){return n.toLocaleString("ja-JP")+"円";}
+function show(k){
+ var s=S[k];
+ var br=Math.floor((s.price*0.03+60000)*1.1);
+ var profit=s.price-s.acq-br;
+ var taxable=Math.max(0,profit-s.ded);
+ var tax=Math.floor(taxable*s.rate);
+ var other=s.stamp+s.reg+s.moving;
+ var net=s.price-br-other-tax;
+ document.getElementById("r-label").textContent=s.label;
+ document.getElementById("r-net").textContent=yen(net);
+ document.getElementById("r-price").textContent=yen(s.price);
+ document.getElementById("r-br").textContent=yen(br);
+ document.getElementById("r-other").textContent=yen(other);
+ document.getElementById("r-profit").textContent=yen(profit);
+ document.getElementById("r-ded").textContent=yen(s.ded);
+ document.getElementById("r-tax").textContent=yen(tax)+"（"+s.rateName+"）";
+ document.getElementById("r-verdict").textContent=s.verdict;
+ var btns=document.querySelectorAll(".scn button");
+ for(var i=0;i<btns.length;i++){btns[i].classList.toggle("on",btns[i].dataset.k===k);}
+}
+document.addEventListener("DOMContentLoaded",function(){show("a");});
+function customCalc(){
+ var p=parseFloat(document.getElementById("c-price").value)||0;
+ var a=parseFloat(document.getElementById("c-acq").value)||0;
+ var ded=document.getElementById("c-ded").checked?30000000:0;
+ var rate=document.getElementById("c-yrs").value==="long"?0.20315:0.3963;
+ var brBase=p<=2000000?p*0.05:(p<=4000000?p*0.04+20000:p*0.03+60000);
+ var br=Math.floor(brBase*1.1);
+ var profit=p-a-br; var taxable=Math.max(0,profit-ded); var tax=Math.floor(taxable*rate);
+ var other=40000+200000;
+ var net=p-br-other-tax;
+ document.getElementById("c-out").textContent="手取りの目安："+yen(net)+"（仲介手数料 "+yen(br)+"／譲渡所得税 "+yen(tax)+"／印紙・登記・引っ越しの目安 "+yen(other)+" を差し引き）";
+}
+</script></body></html>

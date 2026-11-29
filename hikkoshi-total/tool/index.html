@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>総額計算｜時期をずらすといくら下がるか</title><meta name="description" content="シナリオボタンで引っ越し総額と時期ずらしの差額を即時表示。オプションの要否判定つき。全て相場の目安（出典なし・要確認）。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/hikkoshi-total/tool/"><meta property="og:title" content="総額計算｜時期をずらすといくら下がるか"><meta property="og:description" content="シナリオボタンで引っ越し総額と時期ずらしの差額を即時表示。オプションの要否判定つき。全て相場の目安（出典なし・要確認）。"><meta property="og:type" content="website"><meta property="og:url" content="https://reiclam.github.io/factory-4/hikkoshi-total/tool/">
+<link rel="stylesheet" href="../style.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-XXXXXXXXXX");</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"引っ越し総額計算","applicationCategory":"UtilitiesApplication","operatingSystem":"Web"}</script></head><body>
+<header><a href="https://reiclam.github.io/factory-4/hikkoshi-total/">引っ越しの総額計算室</a><nav><a href="https://reiclam.github.io/factory-4/hikkoshi-total/tool/">総額計算</a><a href="https://reiclam.github.io/factory-4/hikkoshi-total/q1/">質問と答え</a><a href="https://reiclam.github.io/factory-4/hikkoshi-total/about/">運営者情報</a></nav></header><main>
+<h1>総額と、ずらした場合の差額。</h1>
+<p>条件を選ぶと、その場で総額の目安が出ます。初期表示は「家族3人・同一市内・3月末の土日」です。</p>
+<div class="btns">
+<button data-s="a" class="on">家族3人・同一市内・3月末（土日）</button>
+<button data-s="b">家族3人・同一市内・5月平日</button>
+<button data-s="c">家族3人・同一市内・3月末 平日午後フリー</button>
+<button data-s="d">家族3人・約200km・通常期平日</button>
+<button data-s="e">単身・荷物少なめ・通常期平日</button>
+</div>
+<div class="box" id="out"></div>
+<h2>オプションの要否判定</h2>
+<div class="tbl"><table><tr><th>オプション</th><th>目安</th><th>判定</th></tr>
+<tr><td>エアコン移設（1台）</td><td>25,000円</td><td>新居にエアコンが既にある／買い替えるなら<strong>不要</strong>。移す方が安い場合だけ必要</td></tr>
+<tr><td>荷造りおまかせ（家族）</td><td>30,000円</td><td>自分で1〜2日かけられるなら<strong>不要</strong>。仕事で時間が取れない場合のみ</td></tr>
+<tr><td>不用品処分</td><td>15,000円</td><td>自治体の粗大ごみ（数千円）で出せるなら<strong>不要</strong>。当日までに間に合わない場合のみ</td></tr>
+<tr><td>ピアノ・金庫など特殊品</td><td>別途見積り</td><td>ある場合だけ必要。見積書に含まれているか必ず確認</td></tr></table></div>
+<p class="note">オプションは「全部付けると安心」ではなく、1つずつ要るかどうかで判断してください。付けた分だけ総額が上がります。</p>
+<details><summary>自分の条件で計算する（任意）</summary>
+<label>基本の目安（円）<input id="base" type="number" value="90000"></label>
+<label>時期係数<select id="coef"><option value="1.55">3月末ピーク（土日）×1.55</option><option value="1.35">3月末・平日午後フリー ×1.35</option><option value="1" selected>通常期・平日 ×1.00</option><option value="1.1">通常期・土日 ×1.10</option></select></label>
+<label>オプション合計（円）<input id="opt" type="number" value="0"></label>
+<p>総額の目安：<span class="big" id="calc">90,000円</span></p>
+<p class="note">計算式：基本の目安 × 時期係数 ＋ オプション合計。全て相場の目安（出典なし・要確認）です。</p></details>
+<p><a href="https://reiclam.github.io/factory-4/hikkoshi-total/q1/">→ 繁忙期をずらすと本当に安くなる？</a> ／ <a href="https://reiclam.github.io/factory-4/hikkoshi-total/q3/">→ オプションはどれが要らない？</a></p>
+<script>
+const S={
+a:{t:"家族3人・同一市内（約15km）・3月末の土日",total:139500,b:"基本90,000円 × 時期係数1.55 ＝ 139,500円",c:"いちばん高い組み合わせです。日程を動かせるなら、まず時期の見直しが一番効きます。"},
+b:{t:"家族3人・同一市内（約15km）・5月の平日",total:90000,b:"基本90,000円 × 時期係数1.00 ＝ 90,000円",c:"3月末の土日と比べて 49,500円 下がる計算です。荷物も距離も同じで、時期だけの差です。"},
+c:{t:"家族3人・同一市内（約15km）・3月末の平日午後フリー",total:121500,b:"基本90,000円 × 時期係数1.35 ＝ 121,500円",c:"月をずらせなくても、平日＋時間指定なしで 18,000円 下がる計算です。"},
+d:{t:"家族3人・約200km・通常期の平日",total:160000,b:"距離が長い場合の基本の目安160,000円 × 時期係数1.00 ＝ 160,000円",c:"長距離は時期より距離が効きます。混載便や帰り便が使えるか見積書で確認してください。"},
+e:{t:"単身・荷物少なめ・通常期の平日",total:40000,b:"業者プランの目安 40,000円",c:"結論：荷物が段ボール10箱程度＋小型家具だけなら、自力プラン（宅配便6箱13,200円＋レンタカー軽バン8,000円＝21,200円目安）の方が安い場面があります。重い家具がある・2階以上で階段のみ、なら業者に頼む方が安全です。"}};
+const out=document.getElementById("out");
+function show(k){const s=S[k];out.innerHTML="<p>"+s.t+"</p><p>総額の目安：<span class=\"big\">"+s.total.toLocaleString()+"円</span></p><p>"+s.b+"</p><p>"+s.c+"</p><p class=\"note\">相場の目安（出典なし・要確認）</p>";
+document.querySelectorAll("button[data-s]").forEach(x=>x.classList.toggle("on",x.dataset.s===k));}
+document.querySelectorAll("button[data-s]").forEach(x=>x.onclick=()=>show(x.dataset.s));show("a");
+function calc(){const v=Math.round(document.getElementById("base").value*document.getElementById("coef").value)+Number(document.getElementById("opt").value||0);document.getElementById("calc").textContent=v.toLocaleString()+"円";}
+["base","coef","opt"].forEach(id=>document.getElementById(id).addEventListener("input",calc));calc();
+</script>
+</main><footer><p>運営：レイクラム合同会社</p><p><a href="https://reiclam.github.io/factory-4/hikkoshi-total/about/">運営者情報・PR表記</a> ／ <a href="https://reiclam.github.io/factory-4/hikkoshi-total/privacy/">プライバシー</a></p>
+<p>本サイトの金額は相場の目安（出典なし・要確認）です。実際の料金は見積書でご確認ください。</p></footer></body></html>

@@ -1,0 +1,26 @@
+# 債務整理の費用と振り分け相談室
+URL: https://reiclam.github.io/factory-4/saimu-cost/
+運営: レイクラム合同会社
+
+借入額・収入・持ち家の有無から、任意整理・個人再生・自己破産のどれが現実的かの目安と、手続き別の費用総額（内訳つき）を先に示すサイト。一般的な情報であり、法的助言ではない。
+
+## 看板の結論
+- 借入200万円・安定収入あり → 任意整理が現実的。費用総額 約170,000円（債権者3社、相場の目安）
+- 借入600万円・持ち家あり・安定収入あり → 個人再生を検討。費用総額 約620,000円（相場の目安）
+- 収入がなく返済原資なし → 自己破産が選択肢。費用総額 約305,000円（同時廃止、相場の目安）。払えない場合は法テラスの立替制度（無利息・分割、資力基準あり）
+- 借入80万円・月3万円返せる → 手続きせず自力返済の方が総額が安いことがある。まず無料の公的窓口へ
+
+## 主要ページ
+- トップ: https://reiclam.github.io/factory-4/saimu-cost/
+- 費用と振り分け（状況チェック）: https://reiclam.github.io/factory-4/saimu-cost/tool/
+- 任意整理と自己破産は何が違う？: https://reiclam.github.io/factory-4/saimu-cost/q1/
+- 会社や家族に知られる？: https://reiclam.github.io/factory-4/saimu-cost/q2/
+- 費用が払えないときはどうする？: https://reiclam.github.io/factory-4/saimu-cost/q3/
+- クレジットカードやローンはどうなる？: https://reiclam.github.io/factory-4/saimu-cost/q4/
+- 持ち家がある場合、個人再生と自己破産で何が違う？: https://reiclam.github.io/factory-4/saimu-cost/q5/
+
+## 出典
+- 最高裁判所 司法統計年報：個人の自己破産申立 2024年 76,309件
+- 法テラス 立替制度: https://www.houterasu.or.jp/site/soudan-tatekae/goriyou.html
+- 金融庁 多重債務相談窓口: https://www.fsa.go.jp/soudan/index.html
+- 弁護士・司法書士費用は「相場の目安（出典なし・要確認）」と明記

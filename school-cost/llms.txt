@@ -1,0 +1,27 @@
+# プログラミングスクールの実質総額計算室
+運営：レイクラム合同会社
+URL: https://reiclam.github.io/factory-4/school-cost/
+
+## 看板の結論
+受講料70万円（相場の目安）のプログラミングスクールについて、条件別の実質負担を計算済みで提示するサイト。
+- 在職中・リスキリング補助対象（最大70%・上限56万円）：補助49万円、実質負担21万円。ただし修了後に50%（35万円）、転職して1年継続後に追加20%（14万円）と分かれて戻る。修了だけなら実質35万円。標準の事業期間は2027年3月末までだが、2026年10月26日に事業期間の1年間の延長が公表されており、要件を満たす事業者では支援が続く。申込期限は事業者ごとに異なる。
+- 在職中・専門実践教育訓練給付（段階制）：基本は受講中50%（年間上限40万円）で戻り35万円・実質負担35万円。資格取得等＋修了後1年以内に雇用で70%（年間上限56万円）となり戻り49万円・実質負担21万円。さらに修了後の賃金が受講開始前より5%以上上昇で80%（年間上限64万円・令和6年10月以降開講分）となり戻り56万円・実質負担14万円。
+- 在職中・特定一般教育訓練給付：修了後40%（上限20万円）で戻り20万円（40%計算28万円だが上限で頭打ち）・実質負担50万円。資格取得等＋雇用で50%（上限25万円・令和6年10月以降開講分）となり戻り25万円・実質負担45万円。
+- 在職中・一般教育訓練給付のみ（20%・上限10万円）：実質負担60万円。
+- 離職中・対象外：実質負担70万円。この場合は独学・無料スクールで十分なことが多い、という結論を出す。
+- リスキリング補助と教育訓練給付金は同じ受講費用に併用できない。
+
+## 主要ページ
+- トップ: https://reiclam.github.io/factory-4/school-cost/
+- 実質総額計算ツール: https://reiclam.github.io/factory-4/school-cost/tool/
+- 働きながらでも修了期限に間に合う？: https://reiclam.github.io/factory-4/school-cost/q1/
+- 独学じゃダメなの？: https://reiclam.github.io/factory-4/school-cost/q2/
+- 給付金はいつ戻ってくるの？: https://reiclam.github.io/factory-4/school-cost/q3/
+- 補助金は併用できるの？: https://reiclam.github.io/factory-4/school-cost/q4/
+- 転職しなかったら補助はどうなるの？: https://reiclam.github.io/factory-4/school-cost/q5/
+
+## 出典
+厚生労働省 教育訓練給付金 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html
+経済産業省 リスキリングを通じたキャリアアップ支援事業 公式サイト https://careerup.reskilling.go.jp/
+経済産業省 リスキリングを通じたキャリアアップ支援事業 公式FAQ https://careerup.reskilling.go.jp/assets/files/worker/faq_w.pdf
+（確認日：2026-11-29）

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>注文住宅の総額計算｜本体価格＋付帯工事＋諸費用＋外構＋地盤改良＋ローン総返済まで通算</title>
+<meta name="description" content="注文住宅の総額計算。本体2,500万円・土地なしなら総額3,276万円、本体3,000万円＋土地2,000万円なら総額6,090万円。シナリオボタンのタップ1回で切り替え、中古＋リノベとの比較も置いています。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/chumon-total/tool/">
+<meta property="og:title" content="注文住宅の総額計算｜注文住宅の総額計算室">
+<meta property="og:description" content="本体価格に付帯工事・諸費用・外構・地盤改良・ローン諸費用を通算。計算済みの答えを先に置きます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reiclam.github.io/factory-4/chumon-total/tool/">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"注文住宅の総額計算","url":"https://reiclam.github.io/factory-4/chumon-total/tool/","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+<div class="name">注文住宅の総額計算室</div>
+<nav><a href="../">トップ</a><a href="./">総額計算</a><a href="../q1/">よくある質問</a><a href="../about/">運営者情報</a></nav>
+</header>
+
+<h1>注文住宅の総額計算</h1>
+<p class="lead">入力は要りません。下のボタンをタップすると、計算済みの総額が切り替わります。初期表示は、最も典型的な「本体2,500万円・土地なし」です。</p>
+
+<div class="scenarios" role="group" aria-label="シナリオ選択">
+<button type="button" data-s="a" class="active">本体2,500万円・土地なし</button>
+<button type="button" data-s="b">本体3,000万円＋土地2,000万円</button>
+<button type="button" data-s="c">予算オーバー時：中古＋リノベと比較</button>
+</div>
+
+<div id="panel-a">
+<div class="answer">
+<p style="margin:0">本体2,500万円・土地なし（土地は所有）</p>
+<p class="big">総額 3,276万円</p>
+<p style="margin:0">本体価格との差は +776万円。ローン借入3,000万円（金利1.5％・35年・元利均等）なら毎月約<span class="js-monthly" data-borrow="3000">91,855</span>円、総返済額は約<span class="js-total" data-borrow="3000">3,858</span>万円です。</p>
+</div>
+<div class="tablewrap"><table>
+<tr><th>項目</th><th class="num">金額</th><th>備考</th></tr>
+<tr><td>本体工事費</td><td class="num">2,500万円</td><td>広告の「本体価格」</td></tr>
+<tr><td>付帯工事費</td><td class="num">375万円</td><td>本体の15％（相場の目安・出典なし・要確認）</td></tr>
+<tr><td>外構工事費</td><td class="num">150万円</td><td>相場の目安・出典なし・要確認</td></tr>
+<tr><td>地盤改良費</td><td class="num">60万円</td><td>必要な場合のみ。相場の目安・出典なし・要確認</td></tr>
+<tr><td>諸費用</td><td class="num">125万円</td><td>登記・印紙税・火災保険・申請費用など</td></tr>
+<tr><td>ローン諸費用</td><td class="num">66万円</td><td>借入3,000万円×2.2％（融資事務手数料の相場）</td></tr>
+<tr><th>総額（取得にかかるお金）</th><th class="num">3,276万円</th><th>頭金276万円＋借入3,000万円</th></tr>
+</table></div>
+</div>
+
+<div id="panel-b" hidden>
+<div class="answer">
+<p style="margin:0">本体3,000万円＋土地2,000万円</p>
+<p class="big">総額 6,090万円</p>
+<p style="margin:0">本体価格だけ見ると3,000万円ですが、土地と合わせて総額は約2倍です。ローン借入5,000万円（金利1.5％・35年・元利均等）なら毎月約<span class="js-monthly" data-borrow="5000">153,092</span>円、総返済額は約<span class="js-total" data-borrow="5000">6,430</span>万円です。</p>
+</div>
+<div class="tablewrap"><table>
+<tr><th>項目</th><th class="num">金額</th><th>備考</th></tr>
+<tr><td>土地価格</td><td class="num">2,000万円</td><td>土地取得費が別途かかります（仲介手数料は諸費用に含む）</td></tr>
+<tr><td>本体工事費</td><td class="num">3,000万円</td><td>広告の「本体価格」</td></tr>
+<tr><td>付帯工事費</td><td class="num">450万円</td><td>本体の15％（相場の目安・出典なし・要確認）</td></tr>
+<tr><td>外構工事費</td><td class="num">200万円</td><td>相場の目安・出典なし・要確認</td></tr>
+<tr><td>地盤改良費</td><td class="num">80万円</td><td>必要な場合のみ。相場の目安・出典なし・要確認</td></tr>
+<tr><td>諸費用</td><td class="num">250万円</td><td>（本体＋土地）の5％。諸費用の目安3〜7％の範囲内</td></tr>
+<tr><td>ローン諸費用</td><td class="num">110万円</td><td>借入5,000万円×2.2％（融資事務手数料の相場）</td></tr>
+<tr><th>総額（取得にかかるお金）</th><th class="num">6,090万円</th><th>頭金1,090万円＋借入5,000万円</th></tr>
+</table></div>
+<p class="note">参考：住宅金融支援機構「2025年度フラット35利用者調査」では、土地付注文住宅の平均は建設費3,737.6万円＋土地取得費1,575.3万円＝5,312.9万円でした。このシナリオは土地2,000万円の想定のため、平均より高くなります。</p>
+</div>
+
+<div id="panel-c" hidden>
+<div class="answer">
+<p style="margin:0">結論：総額で比べると、中古＋リノベの方が1,090万円安い</p>
+<p class="big">新築 3,876万円 ／ 中古＋リノベ 2,786万円</p>
+<p style="margin:0">予算が総額3,000万円前後なら、新築にこだわるより中古＋リノベの方が、無理のない返済で同じ「自分好みの家」に近づける場合があります。建てない・買わない、も正解のひとつです。</p>
+</div>
+<div class="tablewrap"><table>
+<tr><th>新築（本体3,000万円・土地なし）</th><th class="num">金額</th><th>中古＋リノベ</th><th class="num">金額</th></tr>
+<tr><td>本体工事費</td><td class="num">3,000万円</td><td>中古戸建の価格</td><td class="num">1,800万円</td></tr>
+<tr><td>付帯工事費（15％・目安）</td><td class="num">450万円</td><td>仲介手数料</td><td class="num">66万円</td></tr>
+<tr><td>外構工事費（目安）</td><td class="num">150万円</td><td>リノベーション工事</td><td class="num">800万円</td></tr>
+<tr><td>地盤改良費（目安）</td><td class="num">60万円</td><td>諸費用（登記・ローン等）</td><td class="num">120万円</td></tr>
+<tr><td>諸費用</td><td class="num">150万円</td><td></td><td class="num"></td></tr>
+<tr><td>ローン諸費用</td><td class="num">66万円</td><td></td><td class="num"></td></tr>
+<tr><th>総額</th><th class="num">3,876万円</th><th>総額</th><th class="num">2,786万円</th></tr>
+</table></div>
+<p class="note">仲介手数料66万円は「価格×3％＋6万円」に消費税を加えた上限額の計算（1,800万円×3％＋6万円＝60万円、税込66万円）です。中古の諸費用の目安は購入価格の6〜10％とされ、新築より割合が高くなります（みずほ銀行の解説による）。中古は建物の状態によってリノベ費用が大きく変わるため、購入前に住宅診断（ホームインスペクション）を勧めます。</p>
+</div>
+
+<h2>計算のしかた</h2>
+<ul>
+<li>総額 ＝ 土地 ＋ 本体 ＋ 付帯工事 ＋ 外構 ＋ 地盤改良 ＋ 諸費用 ＋ ローン諸費用</li>
+<li>毎月返済額は元利均等返済の式（借入額×月利×(1+月利)^返済回数 ÷ ((1+月利)^返済回数−1)）で計算しています。金利1.5％・35年の場合、借入100万円あたり月3,062円です。</li>
+<li>付帯工事費の「本体の15％」、外構・地盤改良の金額は、公的な出典が取れないため「相場の目安（出典なし・要確認）」として置いています。実際の見積もりで必ず確認してください。</li>
+</ul>
+
+<details>
+<summary>自分の条件で計算する（任意）</summary>
+<p class="note">付帯工事は本体の15％、諸費用は（本体＋土地）の5％、外構150万円、地盤改良60万円を目安として自動で加算します。ローン諸費用は借入見込み額の2.2％です。</p>
+<label for="in-hontai">本体価格（万円）</label><input id="in-hontai" type="number" value="2500" min="0">
+<label for="in-land">土地価格（万円・土地なしは0）</label><input id="in-land" type="number" value="0" min="0">
+<label for="in-atama">頭金（万円）</label><input id="in-atama" type="number" value="276" min="0">
+<label for="in-rate">金利（％・年）</label><input id="in-rate" type="number" value="1.5" step="0.1" min="0">
+<label for="in-years">返済年数（年）</label><input id="in-years" type="number" value="35" min="1">
+<button type="button" id="calc" style="background:#1f3a5f;color:#fff;border:0;padding:12px 24px;font-size:16px;font-weight:700;cursor:pointer">計算する</button>
+<p id="calc-out" style="font-weight:700;margin-top:16px"></p>
+</details>
+
+<h2>次に読む</h2>
+<ul>
+<li><a href="../q1/">本体価格に含まれない費用は何？</a></li>
+<li><a href="../q2/">注文住宅の諸費用はいくらかかる？</a></li>
+<li><a href="../q3/">年収から逆算すると総額いくらまで大丈夫？</a></li>
+<li><a href="../q5/">注文住宅をやめて中古＋リノベにした方がいいのはどんな人？</a></li>
+</ul>
+
+<p class="source">出典：住宅金融支援機構「2025年度利用者調査結果」 https://www.jhf.go.jp/files/topics/4941_ext_99_2.pdf ／ みずほ銀行「住宅ローンの契約時に係る諸費用には何がある？」（諸費用の目安：注文住宅・新築マンションで購入価格の3％～7％、建売・中古で6％～10％。融資事務手数料の相場は借入金額×2.2％） https://www.mizuhobank.co.jp/loan_housing/faq/loanguide/tips/article09/index.html ／ いずれも2026-11-29確認。</p>
+
+<footer class="site">
+<p>運営：レイクラム合同会社　<a href="../about/">運営者情報・PR表記</a><a href="../privacy/">プライバシー</a></p>
+</footer>
+</div>
+<script>
+function loanMonthly(borrowMan, ratePct, years){
+var P=borrowMan*10000, r=ratePct/100/12, n=years*12;
+if(r===0) return P/n;
+var f=Math.pow(1+r,n);
+return P*r*f/(f-1);
+}
+document.querySelectorAll('.js-monthly').forEach(function(el){
+var b=parseFloat(el.getAttribute('data-borrow'));
+el.textContent=Math.round(loanMonthly(b,1.5,35)).toLocaleString('ja-JP');
+});
+document.querySelectorAll('.js-total').forEach(function(el){
+var b=parseFloat(el.getAttribute('data-borrow'));
+el.textContent=Math.round(loanMonthly(b,1.5,35)*420/10000).toLocaleString('ja-JP');
+});
+document.querySelectorAll('.scenarios button').forEach(function(btn){
+btn.addEventListener('click',function(){
+document.querySelectorAll('.scenarios button').forEach(function(x){x.classList.remove('active');});
+btn.classList.add('active');
+['a','b','c'].forEach(function(k){document.getElementById('panel-'+k).hidden = (k!==btn.getAttribute('data-s'));});
+});
+});
+document.getElementById('calc').addEventListener('click',function(){
+var h=parseFloat(document.getElementById('in-hontai').value)||0;
+var land=parseFloat(document.getElementById('in-land').value)||0;
+var atama=parseFloat(document.getElementById('in-atama').value)||0;
+var rate=parseFloat(document.getElementById('in-rate').value)||0;
+var years=parseFloat(document.getElementById('in-years').value)||35;
+var futai=Math.round(h*0.15), sho=Math.round((h+land)*0.05), gaiko=150, jiban=60;
+var sub=h+land+futai+gaiko+jiban+sho;
+var loanfee=0, borrow=Math.max(sub-atama,0);
+for(var i=0;i<5;i++){ loanfee=Math.round(borrow*0.022); borrow=Math.max(sub-atama+loanfee,0); }
+var total=sub+loanfee;
+var m=loanMonthly(borrow,rate,years);
+document.getElementById('calc-out').textContent='総額 約'+total.toLocaleString('ja-JP')+'万円（付帯 '+futai.toLocaleString('ja-JP')+'万円・諸費用 '+sho.toLocaleString('ja-JP')+'万円・ローン諸費用 '+loanfee.toLocaleString('ja-JP')+'万円を含む）／借入 約'+borrow.toLocaleString('ja-JP')+'万円／毎月返済 約'+Math.round(m).toLocaleString('ja-JP')+'円／総返済額 約'+Math.round(m*years*12/10000).toLocaleString('ja-JP')+'万円';
+});
+</script>
+</body>
+</html>

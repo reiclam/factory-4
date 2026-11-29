@@ -1,0 +1,25 @@
+# 太陽光・蓄電池の回収計算室
+
+太陽光発電と蓄電池について、「導入費 − 補助金 − 電気代削減 − 売電収入」で回収年数を条件別に計算し、答えを先に置くサイト。運営はレイクラム合同会社。売る側が言いにくい「元が取れない条件」「載せない方がいい屋根」も正直に出す。
+
+## 看板の結論
+- 典型的なケース（東京都・既存戸建て、太陽光4kW、電気代 月1.5万円）：導入費112万円 − 東京都の補助金48万円 ＝ 実質負担64万円、回収は約7.7年。
+- 太陽光5kW＋蓄電池10kWh（東京都、電気代 月2.5万円）：導入費290万円 − 補助金160万円 ＝ 実質負担130万円、回収は約10.7年。
+- 日当たりが弱い屋根（発電量6割）・補助金なし：30年でも回収できない。載せない方がいい。
+
+## 計算に使う公式の数字（確認日：2026-11-29）
+- 売電価格（2026年度・住宅用10kW未満）：1〜4年目 24円/kWh、5〜10年目 8.3円/kWh（経済産業省）。出典：https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html
+- 東京都の蓄電池補助：10万円/kWh、上限120万円/戸（クール・ネット東京「令和8年度 家庭における蓄電池導入促進事業」）。契約前の事前申込が原則。出典：https://www.tokyo-co2down.jp/subsidy/family_tikudenchi/r8/
+- 東京都の太陽光補助（既存住宅）：3.75kW以下 15万円/kW（上限45万円）、3.75kW超 12万円/kW（クール・ネット東京「家庭における太陽光発電導入促進事業」）。
+- 設置費・発電量・買電単価などは「相場の目安（出典なし・要確認）」として明記している。
+
+## 主要ページ
+- トップ：https://reiclam.github.io/factory-4/solar-payback/
+- 回収計算ツール：https://reiclam.github.io/factory-4/solar-payback/tool/
+- 太陽光は元が取れないって本当？：https://reiclam.github.io/factory-4/solar-payback/q1/
+- 蓄電池だけ後付けした方がいい？：https://reiclam.github.io/factory-4/solar-payback/q2/
+- 卒FIT後はどうする？：https://reiclam.github.io/factory-4/solar-payback/q3/
+- 補助金は契約前に申請しないと損する？：https://reiclam.github.io/factory-4/solar-payback/q4/
+- 日当たりが悪い屋根でも載せていい？：https://reiclam.github.io/factory-4/solar-payback/q5/
+- 運営者情報・PR表記：https://reiclam.github.io/factory-4/solar-payback/about/
+- プライバシーポリシー：https://reiclam.github.io/factory-4/solar-payback/privacy/

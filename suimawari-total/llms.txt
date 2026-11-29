@@ -1,0 +1,28 @@
+# 水回りリフォームの総額と選び方相談室
+運営：レイクラム合同会社
+URL: https://reiclam.github.io/factory-4/suimawari-total/
+
+キッチン・システムバス・給湯器のリフォーム総額（機器代＋工事費＋オプション）を計算済みで先に置くサイト。金額は相場の目安（出典なし・要確認）。
+
+## 入口は3つ（運営者本人の実体験から）
+- 起点：最初はわけが分からないままショールームに行き、説明を聞いて大変だった。何を聞けばいいか分からない状態を最重要の入口とする
+- 一番大変だったのは「もの選び」と「相見積もりの比べ方」の2つ
+
+## 看板の結論
+- キッチンのみ交換：100万円（機器60万円＋工事30万円＋オプション10万円）
+- 風呂＋給湯器：143万円（システムバス115万円＋給湯器28万円）
+- 3点全部：243万円
+- 給湯器だけ先に：28万円。キッチンと風呂が使えるなら215万円は今出さない、という切り分け結論を出す
+- オプションはキッチン10万円＋システムバス15万円＋給湯器2万円＝3点で合計27万円。積み上がりで総額が膨らむ
+- 給湯器の設計上の標準使用期間は10年（リンナイ公式）。キッチン・システムバスは20〜30年程度使えることが多い（SUUMO）
+
+## 主要ページ
+- トップ: https://reiclam.github.io/factory-4/suimawari-total/
+- ショールームに行く前に（言葉と仕組み・聞くべき質問・注意）: https://reiclam.github.io/factory-4/suimawari-total/showroom/
+- 総額計算・もの選び判定: https://reiclam.github.io/factory-4/suimawari-total/tool/
+- 見積もり書の比べ方（6項目に揃える物差し）: https://reiclam.github.io/factory-4/suimawari-total/mitsumori/
+- ショールームでは何を見ればいい？: https://reiclam.github.io/factory-4/suimawari-total/q1/
+- 相見積もりは何社まで取るべき？: https://reiclam.github.io/factory-4/suimawari-total/q2/
+- キッチンのメーカーで何が違うの？: https://reiclam.github.io/factory-4/suimawari-total/q3/
+- 給湯器だけ先に替えるのはあり？: https://reiclam.github.io/factory-4/suimawari-total/q4/
+- 発注先の違い: https://reiclam.github.io/factory-4/suimawari-total/q5/

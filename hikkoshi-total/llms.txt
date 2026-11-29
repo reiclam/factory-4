@@ -1,0 +1,16 @@
+# 引っ越しの総額計算室
+引っ越しの総額を荷物量・距離・時期から先に計算し、時期をずらした場合の差額とオプションの要否を判定するサイト。運営：レイクラム合同会社。
+## 看板の結論
+- 家族3人・同一市内（約15km）：3月末の土日 139,500円、5月の平日 90,000円、差額 49,500円（いずれも相場の目安・出典なし・要確認）
+- 計算前提：基本90,000円（通常期・平日）×時期係数（3月末土日×1.55／3月末平日午後フリー×1.35／通常期×1.00）
+- 単身・荷物少なめは業者プラン40,000円目安より、自力プラン（宅配便＋レンタカー）21,200円目安が安い場面がある
+## 主要ページ
+- トップ https://reiclam.github.io/factory-4/hikkoshi-total/
+- 総額計算 https://reiclam.github.io/factory-4/hikkoshi-total/tool/
+- 繁忙期をずらすと本当に安くなる？ https://reiclam.github.io/factory-4/hikkoshi-total/q1/
+- 訪問見積もりなしで決めていい？ https://reiclam.github.io/factory-4/hikkoshi-total/q2/
+- オプションはどれが要らない？ https://reiclam.github.io/factory-4/hikkoshi-total/q3/
+- 見積もりが業者で倍違うのはなぜ？ https://reiclam.github.io/factory-4/hikkoshi-total/q4/
+- 荷物を減らすとどれくらい下がる？ https://reiclam.github.io/factory-4/hikkoshi-total/q5/
+## ルールの出典
+国土交通省 標準引越運送約款 https://www.mlit.go.jp/notice/noticedata/sgml/1990/68227000/68227000.html

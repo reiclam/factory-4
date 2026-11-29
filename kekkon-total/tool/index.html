@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>総額計算ツール｜結婚相談所の総額計算室</title><meta name="description" content="活動期間別の結婚相談所総額をシナリオボタンで即表示。大手12か月成婚649,000円、オンライン型6か月89,000円（いずれも相場の目安）。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/kekkon-total/tool/"><meta property="og:title" content="総額計算ツール｜結婚相談所の総額計算室"><meta property="og:description" content="活動期間別の結婚相談所総額をシナリオボタンで即表示。大手12か月成婚649,000円、オンライン型6か月89,000円（いずれも相場の目安）。"><meta property="og:type" content="website"><meta property="og:url" content="https://reiclam.github.io/factory-4/kekkon-total/tool/">
+<link rel="stylesheet" href="../style.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"結婚相談所 総額計算","applicationCategory":"FinanceApplication","operatingSystem":"Web"}</script></head><body><header><span class="site"><a href="../">結婚相談所の総額計算室</a></span></header><main>
+<h1>活動期間別の総額を、先に置きます。</h1><p class="lead">初期表示は最も典型的な「大手・活動12か月で成婚」＝649,000円です。ボタンを押すと内訳が切り替わります。</p>
+<div class="scenarios">
+<button data-k="A" onclick="show('A')">大手・12か月で成婚</button>
+<button data-k="B" onclick="show('B')">オンライン型・6か月</button>
+<button data-k="C" onclick="show('C')">大手・6か月で成婚</button>
+<button data-k="D" onclick="show('D')">地域型・9か月で退会</button>
+<button data-k="E" onclick="show('E')">アプリで十分・まだ早い</button></div>
+<div class="box"><p id="r-label">大手・活動12か月で成婚</p><p>総額 <span class="big" id="r-total">649,000円</span></p>
+<div class="tablewrap"><table><tr><th>項目</th><th>金額</th></tr>
+<tr><td>入会金</td><td id="r-join">110,000円</td></tr><tr><td>初期費用</td><td id="r-init">55,000円</td></tr>
+<tr><td>月会費</td><td id="r-monthly">16,500円 × 12か月 ＝ 198,000円</td></tr>
+<tr><td>お見合い料</td><td id="r-omiai">11,000円 × 6回 ＝ 66,000円</td></tr>
+<tr><td>成婚料</td><td id="r-seikon">220,000円</td></tr></table></div>
+<p id="r-verdict">大手・仲人型の典型です。成婚料まで含めた総額で判断してください。</p>
+<p class="note">※料金は相場の目安（出典なし・要確認）です。特定事業者の料金ではありません。</p></div>
+<h2>適合判定の目安</h2><div class="tablewrap"><table><tr><th>あなたの状態</th><th>まずの選択</th></tr>
+<tr><td>自分でメッセージや日程調整ができる／期限は急がない</td><td>アプリで十分なことが多い（6か月29,400円が目安）</td></tr>
+<tr><td>紹介・面談・背中を押すサポートが要る／1〜2年で決めたい</td><td>相談所が向く。総額649,000円前後を予算に置く</td></tr>
+<tr><td>費用を抑えたいが独力は不安</td><td>オンライン型（6か月89,000円が目安）から検討</td></tr></table></div>
+<details><summary>自分の条件で計算する（任意）</summary>
+<label>入会金（円）<input id="c-join" type="number" value="110000"></label>
+<label>初期費用（円）<input id="c-init" type="number" value="55000"></label>
+<label>月会費（円）<input id="c-monthly" type="number" value="16500"></label>
+<label>活動月数<input id="c-months" type="number" value="12"></label>
+<label>お見合い料／回（円）<input id="c-omiai" type="number" value="11000"></label>
+<label>お見合い回数<input id="c-omiai-n" type="number" value="6"></label>
+<label><input id="c-seikon" type="checkbox" checked style="width:auto"> 成婚料220,000円（目安）を含める</label>
+<p><button onclick="calc()">計算する</button> 総額：<strong id="c-result">649,000円</strong></p></details>
+<p class="note">相談先の例として、IBJ加盟の相談所やオンライン型相談所などがあります。申し込み前に各社の公式サイトで最新の料金・解約条件を確認してください（このページにアフィリエイトリンクはありません）。</p>
+</main><footer><p>運営：レイクラム合同会社</p><p><a href="../about/">運営者情報・PR表記</a> ｜ <a href="../privacy/">プライバシー</a> ｜ <a href="../">トップ</a> ｜ <a href="../tool/">総額計算ツール</a></p><p>料金は相場の目安（出典なし・要確認）です。契約前に各相談所の公式料金と契約書を必ず確認してください。</p></footer><script>
+const S={
+ A:{label:"大手・活動12か月で成婚",join:110000,init:55000,monthly:16500,months:12,omiai:11000,omiaiN:6,seikon:220000,verdict:"大手・仲人型の典型です。成婚料まで含めた総額で判断してください。"},
+ B:{label:"オンライン型・活動6か月で成婚",join:19800,init:9800,monthly:9900,months:6,omiai:0,omiaiN:0,seikon:0,verdict:"オンライン型は成婚料なしのプランも多く、総額は大きく下がります。サポートの手厚さとの trade-off で選んでください。"},
+ C:{label:"大手・活動6か月で成婚",join:110000,init:55000,monthly:16500,months:6,omiai:11000,omiaiN:3,seikon:220000,verdict:"早く成婚しても成婚料は同じです。期間が短いほど月会費は減りますが、総額の中心は初期費用と成婚料です。"},
+ D:{label:"地域型・活動9か月で成婚せず退会",join:66000,init:33000,monthly:13200,months:9,omiai:5500,omiaiN:5,seikon:0,verdict:"成婚しなければ成婚料は発生しません。払ったのは初期費用・月会費・お見合い料までです。"},
+ E:{label:"アプリで十分・まだ相談所は早い",join:0,init:0,monthly:4900,months:6,omiai:0,omiaiN:0,seikon:0,app:true,verdict:"結論：まだ相談所は早い、で大丈夫なケースです。アプリ有料プラン6か月で29,400円。自分で動ける・期限を急がないなら、まずアプリで十分です。"}
+};
+function fmt(n){return n.toLocaleString('ja-JP')+"円";}
+function show(k){
+ document.querySelectorAll('.scenarios button').forEach(b=>b.classList.toggle('active',b.dataset.k===k));
+ const s=S[k]; const monthlyTotal=s.monthly*s.months; const omiaiTotal=s.omiai*s.omiaiN; const total=s.join+s.init+monthlyTotal+omiaiTotal+s.seikon;
+ document.getElementById('r-label').textContent=s.label;
+ document.getElementById('r-total').textContent=fmt(total);
+ document.getElementById('r-join').textContent=fmt(s.join); document.getElementById('r-init').textContent=fmt(s.init);
+ document.getElementById('r-monthly').textContent=fmt(s.monthly)+" × "+s.months+"か月 ＝ "+fmt(monthlyTotal);
+ document.getElementById('r-omiai').textContent=s.omiaiN===0?"0円":fmt(s.omiai)+" × "+s.omiaiN+"回 ＝ "+fmt(omiaiTotal);
+ document.getElementById('r-seikon').textContent=fmt(s.seikon); document.getElementById('r-verdict').textContent=s.verdict;
+}
+function calc(){const j=+document.getElementById('c-join').value||0,i=+document.getElementById('c-init').value||0,m=+document.getElementById('c-monthly').value||0,mo=+document.getElementById('c-months').value||0,o=+document.getElementById('c-omiai').value||0,on=+document.getElementById('c-omiai-n').value||0,se=document.getElementById('c-seikon').checked?220000:0;document.getElementById('c-result').textContent=fmt(j+i+m*mo+o*on+se);}
+document.addEventListener('DOMContentLoaded',()=>show('A'));
+</script></body></html>

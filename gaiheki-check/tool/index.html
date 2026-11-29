@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>判定ツール｜外壁塗装の見積もり判定室</title><meta name="description" content="延べ面積と塗料グレードから適正価格帯を計算し、劣化症状から今塗る／まだ大丈夫／一旦断るを判定。シナリオボタンで即表示。">
+<link rel="canonical" href="https://reiclam.github.io/factory-4/gaiheki-check/tool/">
+<meta property="og:title" content="判定ツール｜外壁塗装の見積もり判定室"><meta property="og:description" content="延べ面積と塗料グレードから適正価格帯を計算し、劣化症状から今塗る／まだ大丈夫／一旦断るを判定。シナリオボタンで即表示。"><meta property="og:type" content="website"><meta property="og:url" content="https://reiclam.github.io/factory-4/gaiheki-check/tool/">
+<link rel="stylesheet" href="../style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "外壁塗装の見積もり判定ツール", "url": "https://reiclam.github.io/factory-4/gaiheki-check/tool/", "applicationCategory": "UtilitiesApplication"}</script></head><body><div class="wrap">
+<header class="site"><a href="../">外壁塗装の見積もり判定室</a><nav class="top"><a href="../tool/">判定ツール</a><a href="../q1/">訪問販売に言われたら</a><a href="../about/">運営者情報</a></nav></header>
+<h1>見積もり判定ツール</h1>
+<p class="lead">ボタンを押すだけで、計算済みの答えが出ます。初期表示は一番多い相談「30坪・シリコン・見積もり120万円」です。</p>
+<div class="btns" id="btns">
+<button data-s="0" class="active">30坪・シリコン／見積もり120万円</button>
+<button data-s="1">訪問販売・30坪フッ素／180万円・即決を迫られている</button>
+<button data-s="2">築8年・劣化なし／30坪シリコン90万円の提案</button>
+<button data-s="3">築14年・チョーキング＋目地ひび／30坪シリコン85万円</button>
+<button data-s="4">40坪・シリコン／見積もり105万円</button>
+</div>
+<div class="answer" id="out"></div>
+<h2>計算の前提（全て公開）</h2>
+<div class="scroll"><table>
+<tr><th>項目</th><th>前提</th></tr>
+<tr><td>塗装面積</td><td>延べ面積（坪×3.3㎡）×係数1.2。30坪なら118.8㎡、40坪なら158.4㎡</td></tr>
+<tr><td>塗装単価（3回塗り）</td><td>ウレタン2,200円/㎡／シリコン2,900円/㎡／ラジカル制御3,300円/㎡／フッ素4,300円/㎡／無機5,000円/㎡</td></tr>
+<tr><td>その他費用</td><td>塗装面積×3,700円/㎡（足場1,300＋洗浄・養生500＋コーキング850＋付帯部650＋諸経費400）</td></tr>
+<tr><td>適正帯</td><td>適正中心×0.9〜1.15。中心より安すぎる見積もりは、工程省略の可能性も含めて明細確認が必要</td></tr>
+<tr><td>耐用年数の目安</td><td>ウレタン7〜10年／シリコン10〜15年／ラジカル12〜15年／フッ素15〜20年／無機18〜25年</td></tr>
+</table></div>
+<p class="meyasu">※ 価格・単価・耐用年数は「相場の目安（出典なし・要確認）」です。公的な統一単価はなく、建物の形・劣化状態・地域で変わります。計算前提はツールページに全て明記しています。</p>
+<h2>30坪・シリコンの内訳（適正中心784,080円）</h2>
+<div class="scroll"><table>
+<tr><th>内訳</th><th>計算</th><th>金額</th></tr>
+<tr><td>塗装工事</td><td>118.8㎡×2,900円</td><td>344,520円</td></tr>
+<tr><td>足場</td><td>118.8㎡×1,300円</td><td>154,440円</td></tr>
+<tr><td>洗浄・養生</td><td>118.8㎡×500円</td><td>59,400円</td></tr>
+<tr><td>コーキング</td><td>118.8㎡×850円</td><td>100,980円</td></tr>
+<tr><td>付帯部</td><td>118.8㎡×650円</td><td>77,220円</td></tr>
+<tr><td>諸経費</td><td>118.8㎡×400円</td><td>47,520円</td></tr>
+<tr><th>合計（適正中心）</th><th></th><th>784,080円</th></tr>
+</table></div>
+<h2>劣化症状チェック（時期の判定）</h2>
+<div class="scroll"><table>
+<tr><th>症状</th><th>見方</th><th>判定の目安</th></tr>
+<tr><td>チョーキング</td><td>壁を手で触ると白い粉がつく</td><td>塗膜の寿命が近いサイン。出始めたら1〜2年以内の検討</td></tr>
+<tr><td>ひび割れ</td><td>髪の毛程度は経過観察、幅が広い・雨染みがある場合は注意</td><td>幅広いひび＋雨染みは早めに相談</td></tr>
+<tr><td>コーキング（目地）</td><td>ひび割れ・肉やせ・剥がれ</td><td>目地の劣化は雨水の入口。塗装と同時の打ち替えが基本</td></tr>
+<tr><td>症状なし</td><td>築年数が耐用目安未満で目立つ劣化なし</td><td>まだ大丈夫。急ぐ理由はない</td></tr>
+</table></div>
+<details><summary>自分の条件で計算する（任意）</summary>
+<label>延べ面積（坪）</label><input id="tsubo" type="number" value="30" min="10" max="100">
+<label>塗料グレード</label><select id="grade"><option value="2200">ウレタン（2,200円/㎡）</option><option value="2900" selected>シリコン（2,900円/㎡）</option><option value="3300">ラジカル制御（3,300円/㎡）</option><option value="4300">フッ素（4,300円/㎡）</option><option value="5000">無機（5,000円/㎡）</option></select>
+<label>手元の見積もり金額（円）</label><input id="quote" type="number" value="1200000" step="10000">
+<button id="calc" style="border:1px solid var(--accent);background:var(--accent);color:#fff;padding:10px 18px;font-weight:700;cursor:pointer">計算する</button>
+<p id="calcOut"></p></details>
+<script>
+const S=[
+{t:"30坪・シリコン／見積もり120万円",area:118.8,unit:2900,quote:1200000,v:"高い",d:"適正帯（約71万〜90万円）の上限より約30万円高い。金額の根拠（面積・単価・工程）を明細で確かめ、別の見積もりと比べてから決めてください。"},
+{t:"訪問販売・30坪フッ素／180万円",area:118.8,unit:4300,quote:1800000,v:"その場で契約しない",d:"フッ素でも適正帯は約86万〜109万円。180万円は上限より約71万円高い。訪問販売で即決を迫られたら一旦断るのが結論です。契約してしまっても、書面を受け取って8日以内ならクーリング・オフできる場合があります。"},
+{t:"築8年・劣化なし／30坪シリコン90万円",area:118.8,unit:2900,quote:900000,v:"まだ早い",d:"金額は適正帯の上限付近（約71万〜90万円）で金額自体は異常ではありません。ただし築8年・目立つ劣化なしなら、シリコンの耐用目安10〜15年まで待てます。今塗る理由はありません。"},
+{t:"築14年・チョーキング＋目地ひび／30坪シリコン85万円",area:118.8,unit:2900,quote:850000,v:"今が検討時期・金額は妥当",d:"85万円は適正帯（約71万〜90万円）の中。築14年でチョーキングと目地のひび割れがあるなら時期も合っています。明細（3回塗りか、コーキング打ち替え込みか）を確かめて進めてよいケースです。"},
+{t:"40坪・シリコン／見積もり105万円",area:158.4,unit:2900,quote:1050000,v:"妥当",d:"40坪の適正中心は1,045,440円（約105万円）、適正帯は約94万〜120万円。105万円はほぼ中心で妥当です。"}
+];
+function yen(n){return Math.round(n).toLocaleString('ja-JP')+'円';}
+function show(i){const s=S[i];const center=s.area*(s.unit+3700);const lo=center*0.9,hi=center*1.15;
+document.getElementById('out').innerHTML='<p>'+s.t+'</p><p class="big">判定：'+s.v+'</p><p>適正中心 '+yen(center)+'／適正帯 '+yen(lo)+' 〜 '+yen(hi)+'（塗装面積'+s.area+'㎡×（単価'+s.unit.toLocaleString()+'円＋その他3,700円））</p><p>'+s.d+'</p>';
+document.querySelectorAll('#btns button').forEach((b,j)=>b.classList.toggle('active',j===i));}
+document.querySelectorAll('#btns button').forEach(b=>b.addEventListener('click',()=>show(+b.dataset.s)));
+show(0);
+document.getElementById('calc').addEventListener('click',()=>{const t=+document.getElementById('tsubo').value,u=+document.getElementById('grade').value,q=+document.getElementById('quote').value;const area=t*3.3*1.2;const center=area*(u+3700);const lo=center*0.9,hi=center*1.15;let v=q>hi?'適正帯より高い':(q<lo?'適正帯より安い（工程省略がないか明細確認）':'適正帯の中');document.getElementById('calcOut').textContent='塗装面積 '+area.toFixed(1)+'㎡／適正中心 '+yen(center)+'／適正帯 '+yen(lo)+'〜'+yen(hi)+'／判定：'+v;});
+</script>
+<p class="src">出典：国民生活センター「訪問販売によるリフォーム工事・点検商法」PIO-NET集計（2025年5月31日までの登録分）— 点検商法の相談 2024年度 19,215件／訪問販売によるリフォーム工事の相談 2024年度 9,820件。URL: <a href="https://www.kokusen.go.jp/soudan_topics/data/reformtenken.html">https://www.kokusen.go.jp/soudan_topics/data/reformtenken.html</a>（確認日：2026-11-29）。なお登録が後から加わるため、最新集計では件数が増える場合があります。</p><footer>運営：レイクラム合同会社<br><a href="../about/">運営者情報・PR表記</a><a href="../privacy/">プライバシーポリシー</a><a href="../tool/">判定ツール</a></footer></div></body></html>

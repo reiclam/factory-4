@@ -1,0 +1,13 @@
+# 買取の売り方振り分け室
+URL: https://reiclam.github.io/factory-4/kaitori-furiwake/
+運営: レイクラム合同会社
+概要: ブランドバッグ・着物・貴金属・大量の実家じまい品について、出張買取/宅配買取/店舗買取/フリマアプリの向き不向きと注意点を品目別に振り分けるサイト。モノの売り方に限定し、片付け作業は扱わない。
+看板の結論: ブランドバッグは宅配と店舗の相見積もり。着物は値段がつかないこともあるのが前提。貴金属は当日の金価格が基準（例: 田中貴金属 2026-11-27公表 店頭買取19,956円/g、K18 10gの素材価値目安149,670円）。大量の品は出張が楽でもその場で全部売らない。訪問購入は書面受領から8日間クーリング・オフ可能（対象外品目あり）。
+主要ページ:
+- トップ https://reiclam.github.io/factory-4/kaitori-furiwake/
+- 振り分け https://reiclam.github.io/factory-4/kaitori-furiwake/tool/
+- 出張買取で買い叩かれないためには https://reiclam.github.io/factory-4/kaitori-furiwake/q1/
+- 着物は値段がつくのか https://reiclam.github.io/factory-4/kaitori-furiwake/q2/
+- フリマアプリと買取店の比較 https://reiclam.github.io/factory-4/kaitori-furiwake/q3/
+- 金のネックレスの目安 https://reiclam.github.io/factory-4/kaitori-furiwake/q4/
+- 売ったあと返してほしいとき https://reiclam.github.io/factory-4/kaitori-furiwake/q5/

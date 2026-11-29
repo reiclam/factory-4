@@ -1,0 +1,22 @@
+# 注文住宅の総額計算室
+
+注文住宅の「本体価格」に、付帯工事・諸費用・外構・地盤改良・ローン諸費用まで通算した総額を、計算済みの答えで先に置くサイト。運営はレイクラム合同会社。
+
+## 看板の結論
+- 「本体価格」は、総額ではありません。
+- 本体2,500万円・土地なし（土地は所有）の代表シナリオでは、総額は3,276万円。本体価格との差は+776万円（付帯工事375万円、外構150万円、地盤改良60万円、諸費用125万円、ローン諸費用66万円）。
+- 本体3,000万円＋土地2,000万円では、総額6,090万円。
+- 予算オーバー時は「中古＋リノベの方が総額が安い」結論を出す：新築（本体3,000万円）総額3,876万円に対し、中古戸建1,800万円＋リノベ800万円は総額2,786万円で、差は1,090万円。
+- 住宅金融支援機構「2025年度フラット35利用者調査」では、注文住宅の建設費の平均は4,259.8万円、土地付注文住宅の所要資金は5,312.9万円。
+- 諸費用の目安は住宅購入価格の3％～7％（みずほ銀行の解説）。付帯工事15％などの個別目安は「相場の目安（出典なし・要確認）」と明記。
+
+## 主要ページ
+- トップ: https://reiclam.github.io/factory-4/chumon-total/
+- 総額計算（シナリオ切替）: https://reiclam.github.io/factory-4/chumon-total/tool/
+- 本体価格に含まれない費用は何？: https://reiclam.github.io/factory-4/chumon-total/q1/
+- 注文住宅の諸費用はいくらかかる？: https://reiclam.github.io/factory-4/chumon-total/q2/
+- 年収から逆算すると総額いくらまで大丈夫？: https://reiclam.github.io/factory-4/chumon-total/q3/
+- 契約後・引き渡し後にもかかる費用は？: https://reiclam.github.io/factory-4/chumon-total/q4/
+- 注文住宅をやめて中古＋リノベにした方がいいのはどんな人？: https://reiclam.github.io/factory-4/chumon-total/q5/
+- 運営者情報・PR表記: https://reiclam.github.io/factory-4/chumon-total/about/
+- プライバシーポリシー: https://reiclam.github.io/factory-4/chumon-total/privacy/

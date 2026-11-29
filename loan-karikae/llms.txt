@@ -1,0 +1,26 @@
+# 住宅ローン借り換えの損得計算室
+運営：レイクラム合同会社
+URL: https://reiclam.github.io/factory-4/loan-karikae/
+
+## 看板の結論
+借り換えの損得は「利息削減額 − 諸費用」で決まる。
+- 残高3,000万円・残25年・金利1.5%→0.8%（差0.7%）：利息削減 2,884,370円、諸費用の目安 935,000円、損得 +1,949,370円（約195万円得）。月返済額 119,981円→110,366円。
+- 残高1,500万円・残10年・金利1.0%→0.7%（差0.3%）：利息削減 233,245円、諸費用の目安 545,000円、損得 -311,755円（約31万円の諸費用負け＝借り換えない方がいい）。
+- 変動→固定（残高2,500万円・残20年・0.6%→1.3%）：利息が1,867,903円増え諸費用805,000円もかかる。固定化は損得ではなく安心料として判断する話。
+計算前提：元利均等返済の概算。諸費用モデルは事務手数料=残高×2.2%（定率型）、登録免許税=残高×0.4%、司法書士報酬8万円、印紙税2万円、全額繰上返済手数料3.3万円、抵当権抹消2.2万円、保証料不要の商品を前提。
+
+## 主要ページ
+- トップ: https://reiclam.github.io/factory-4/loan-karikae/
+- 損得計算ツール: https://reiclam.github.io/factory-4/loan-karikae/tool/
+- 金利差が何％あれば借り換える価値がある？: https://reiclam.github.io/factory-4/loan-karikae/q1/
+- 変動から固定に変えるべき？: https://reiclam.github.io/factory-4/loan-karikae/q2/
+- 団信が変わると損しない？: https://reiclam.github.io/factory-4/loan-karikae/q3/
+- 借り換えの諸費用はいくら？: https://reiclam.github.io/factory-4/loan-karikae/q4/
+- 残り10年以下・残高が少ないと借り換えない方がいい？: https://reiclam.github.io/factory-4/loan-karikae/q5/
+- 運営者情報: https://reiclam.github.io/factory-4/loan-karikae/about/
+- プライバシーポリシー: https://reiclam.github.io/factory-4/loan-karikae/privacy/
+
+## 出典（2026-11-29確認）
+- みずほ銀行 https://www.mizuhobank.co.jp/loan_housing/faq/loanguide/refinancing/article08/index.html
+- 西日本シティ銀行（諸費用） https://www.ncbank.co.jp/loan/housing/column/refinance-fee/
+- 西日本シティ銀行（得する条件） https://www.ncbank.co.jp/loan/housing/column/refinance/
