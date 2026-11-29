@@ -1,0 +1,16 @@
+# AI特別児童扶養手当の相談室
+
+> 障害のある子どもを育てる家庭への特別児童扶養手当は、障害の程度で1級と2級に分かれ、所得制限があります。障害者手帳の等級とそのまま一致しない点が混乱のもとです。この相談室は金額の目安を前提つきで比べ、認定請求の進め方と、障害児福祉手当との違いも含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/tokubetsu-fuyo/
+- https://reiclam.github.io/factory-4/tokubetsu-fuyo/tool/
+- https://reiclam.github.io/factory-4/tokubetsu-fuyo/guide1/
+- https://reiclam.github.io/factory-4/tokubetsu-fuyo/guide2/
+- https://reiclam.github.io/factory-4/tokubetsu-fuyo/plans/
+- https://reiclam.github.io/factory-4/tokubetsu-fuyo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

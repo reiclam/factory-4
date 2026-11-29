@@ -1,0 +1,16 @@
+# AI月極駐車場の相談室
+
+> AI月極駐車場の相談室は、月極駐車場を探す人に向けて、探し方の順番と契約時にかかる初期費用の総額を比べる専門メディアです。空きの探し方から、契約書で確認すべき条件までを示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/monthly-parking/
+- https://reiclam.github.io/factory-4/monthly-parking/tool/
+- https://reiclam.github.io/factory-4/monthly-parking/guide1/
+- https://reiclam.github.io/factory-4/monthly-parking/guide2/
+- https://reiclam.github.io/factory-4/monthly-parking/plans/
+- https://reiclam.github.io/factory-4/monthly-parking/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

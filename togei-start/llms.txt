@@ -1,0 +1,16 @@
+# AI陶芸の始め方相談室
+
+> AI陶芸の始め方相談室は、自分で作った器で食事をしたい大人のために、陶芸教室の月謝と粘土代、焼成費、道具代をまとめて計算する専門メディアです。作る量に比例して費用が増える構造を知らずに始めると、月謝以外の出費に驚きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/togei-start/
+- https://reiclam.github.io/factory-4/togei-start/tool/
+- https://reiclam.github.io/factory-4/togei-start/guide1/
+- https://reiclam.github.io/factory-4/togei-start/guide2/
+- https://reiclam.github.io/factory-4/togei-start/plans/
+- https://reiclam.github.io/factory-4/togei-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

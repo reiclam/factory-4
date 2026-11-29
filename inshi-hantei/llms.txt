@@ -1,0 +1,16 @@
+# AI収入印紙の相談室
+
+> 契約書の収入印紙は、文書の種類と記載金額で税額が決まり、電子契約では不要になるなど、知らないと損をする分岐が多い分野です。貼りすぎも貼り忘れもどちらも起こります。この相談室は契約書ごとの印紙税額の目安を前提つきで比べ、そもそも紙の契約書を作らなくていい場面も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/inshi-hantei/
+- https://reiclam.github.io/factory-4/inshi-hantei/tool/
+- https://reiclam.github.io/factory-4/inshi-hantei/guide1/
+- https://reiclam.github.io/factory-4/inshi-hantei/guide2/
+- https://reiclam.github.io/factory-4/inshi-hantei/plans/
+- https://reiclam.github.io/factory-4/inshi-hantei/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

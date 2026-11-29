@@ -1,0 +1,16 @@
+# AI相続税の課税判定室
+
+> 相続税は、遺産の総額が基礎控除を超えた場合にだけかかる税金で、多くの家庭では課税されません。ただし不動産の評価や生命保険の非課税枠の扱いで判定が変わります。この相談室は、遺産総額と相続人の前提を明示して課税の目安を判定し、かからない見通しなら申告の心配をしなくていい、と正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/souzokuzei-calc/
+- https://reiclam.github.io/factory-4/souzokuzei-calc/tool/
+- https://reiclam.github.io/factory-4/souzokuzei-calc/guide1/
+- https://reiclam.github.io/factory-4/souzokuzei-calc/guide2/
+- https://reiclam.github.io/factory-4/souzokuzei-calc/plans/
+- https://reiclam.github.io/factory-4/souzokuzei-calc/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

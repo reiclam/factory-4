@@ -1,0 +1,16 @@
+# AI埋葬料・葬祭費の相談室
+
+> 家族が亡くなったとき、加入していた健康保険から埋葬料、国民健康保険からは葬祭費という給付を受けられます。金額は一律の定額で、請求には期限があります。葬儀の慌ただしさで請求を忘れる人が多い給付です。この相談室は給付額と手続きの進め方を整理し、葬儀費用そのものの節約とは分けて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/maisou-kyufu/
+- https://reiclam.github.io/factory-4/maisou-kyufu/tool/
+- https://reiclam.github.io/factory-4/maisou-kyufu/guide1/
+- https://reiclam.github.io/factory-4/maisou-kyufu/guide2/
+- https://reiclam.github.io/factory-4/maisou-kyufu/plans/
+- https://reiclam.github.io/factory-4/maisou-kyufu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

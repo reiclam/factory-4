@@ -1,0 +1,16 @@
+# AI大学出願料の計算室
+
+> AI大学出願料の計算室は、大学ごとの検定料は分かるが、共通テストの検定料と合わせ、併願を増やすと合計がいくらになるのか、割引制度があるのかが分からないと感じる人のために、大学受験の出願料と検定料を併願校ごとに積み上げた総額を条件別に計算する専門メディアです。「国公立中心の基本形」「私立併願を足した標準形」「入学金まで見込む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/shutsuganryo-daigaku-cost/
+- https://reiclam.github.io/factory-4/shutsuganryo-daigaku-cost/tool/
+- https://reiclam.github.io/factory-4/shutsuganryo-daigaku-cost/guide1/
+- https://reiclam.github.io/factory-4/shutsuganryo-daigaku-cost/guide2/
+- https://reiclam.github.io/factory-4/shutsuganryo-daigaku-cost/plans/
+- https://reiclam.github.io/factory-4/shutsuganryo-daigaku-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

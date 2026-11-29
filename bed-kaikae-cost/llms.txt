@@ -1,0 +1,16 @@
+# AIベッド買い替えの相談室
+
+> AIベッド買い替えの相談室は、ベッドフレームの買い替えについて、本体に配送組立費と古いフレームの解体処分を加えた総額を計算する専門メディアです。きしみの原因の見分け方と、収納付きなどの機能の選び方も説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/bed-kaikae-cost/
+- https://reiclam.github.io/factory-4/bed-kaikae-cost/tool/
+- https://reiclam.github.io/factory-4/bed-kaikae-cost/guide1/
+- https://reiclam.github.io/factory-4/bed-kaikae-cost/guide2/
+- https://reiclam.github.io/factory-4/bed-kaikae-cost/plans/
+- https://reiclam.github.io/factory-4/bed-kaikae-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

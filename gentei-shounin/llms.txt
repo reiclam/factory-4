@@ -1,0 +1,16 @@
+# AI限定承認の相談室
+
+> 限定承認は、プラスの財産の範囲内でだけ借金を引き継ぐ相続の方法です。相続放棄と違い財産を受け取れますが、相続人全員で申し立てる必要があり、手続きは重くなります。この相談室は費用の総額の目安と進め方を整理し、財産がはっきりしているなら通常の相続や放棄で足りる、という判断も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/gentei-shounin/
+- https://reiclam.github.io/factory-4/gentei-shounin/tool/
+- https://reiclam.github.io/factory-4/gentei-shounin/guide1/
+- https://reiclam.github.io/factory-4/gentei-shounin/guide2/
+- https://reiclam.github.io/factory-4/gentei-shounin/plans/
+- https://reiclam.github.io/factory-4/gentei-shounin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

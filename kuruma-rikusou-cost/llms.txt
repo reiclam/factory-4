@@ -1,0 +1,16 @@
+# AI車の陸送の相談室
+
+> AI車の陸送の相談室は、長距離の引っ越しで車を自分で運転せずに運ぶ場合の総額を、陸送の方式別に計算する専門メディアです。自走回送と積載車の違いや、自分で運転する場合の費用との比べ方も説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kuruma-rikusou-cost/
+- https://reiclam.github.io/factory-4/kuruma-rikusou-cost/tool/
+- https://reiclam.github.io/factory-4/kuruma-rikusou-cost/guide1/
+- https://reiclam.github.io/factory-4/kuruma-rikusou-cost/guide2/
+- https://reiclam.github.io/factory-4/kuruma-rikusou-cost/plans/
+- https://reiclam.github.io/factory-4/kuruma-rikusou-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

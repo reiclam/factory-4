@@ -1,0 +1,16 @@
+# AI大人の書道相談室
+
+> AI大人の書道相談室は、子どもの頃以来ひさしぶりに筆を持ちたい大人のために、書道教室の月謝と道具代、展覧会や昇段にかかる費用までをまとめて計算する専門メディアです。月謝の安さだけで決めると、道具と行事費で後から驚くことがあります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/shodo-adult/
+- https://reiclam.github.io/factory-4/shodo-adult/tool/
+- https://reiclam.github.io/factory-4/shodo-adult/guide1/
+- https://reiclam.github.io/factory-4/shodo-adult/guide2/
+- https://reiclam.github.io/factory-4/shodo-adult/plans/
+- https://reiclam.github.io/factory-4/shodo-adult/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI雑損控除の相談室
+
+> 台風で屋根が壊れた、車上荒らしで盗まれた——その損害が確定申告で控除できるかは、原因と保険金の有無で決まります。この相談室は、雑損控除の対象判定と控除額の目安を、所得と損害額の前提を明示して計算します。対象外なら申告しなくていい、と正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/zasson-koujo/
+- https://reiclam.github.io/factory-4/zasson-koujo/tool/
+- https://reiclam.github.io/factory-4/zasson-koujo/guide1/
+- https://reiclam.github.io/factory-4/zasson-koujo/guide2/
+- https://reiclam.github.io/factory-4/zasson-koujo/plans/
+- https://reiclam.github.io/factory-4/zasson-koujo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

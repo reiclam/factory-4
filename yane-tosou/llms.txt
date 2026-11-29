@@ -1,0 +1,16 @@
+# AI屋根塗装の相談室
+
+> AI屋根塗装の相談室は、屋根塗装（スレート・金属）の範囲と総額について、本体や作業の費用だけでなく現地確認や処分まで含めた総額を、状態から計算する専門メディアです。塗装で済む劣化か、板金の交換が要る劣化かを見分けられないことという悩みに、範囲を分けて答えます。状態によっては今すぐ頼まなくてよい結論も、そのまま出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/yane-tosou/
+- https://reiclam.github.io/factory-4/yane-tosou/tool/
+- https://reiclam.github.io/factory-4/yane-tosou/guide1/
+- https://reiclam.github.io/factory-4/yane-tosou/guide2/
+- https://reiclam.github.io/factory-4/yane-tosou/plans/
+- https://reiclam.github.io/factory-4/yane-tosou/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

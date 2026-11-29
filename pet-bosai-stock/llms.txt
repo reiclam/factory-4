@@ -1,0 +1,16 @@
+# AIペット防災の相談室
+
+> AIペット防災の相談室は、災害時にペットと避難するための備蓄について、フード・水・トイレ用品・キャリーまで含めた総額を計算する専門メディアです。同行避難の考え方と、普段のフードを回す備え方も説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/pet-bosai-stock/
+- https://reiclam.github.io/factory-4/pet-bosai-stock/tool/
+- https://reiclam.github.io/factory-4/pet-bosai-stock/guide1/
+- https://reiclam.github.io/factory-4/pet-bosai-stock/guide2/
+- https://reiclam.github.io/factory-4/pet-bosai-stock/plans/
+- https://reiclam.github.io/factory-4/pet-bosai-stock/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

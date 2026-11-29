@@ -1,0 +1,16 @@
+# AIペットドアの相談室
+
+> AIペットドアの相談室は、ペットドア・ペット用出入口の設置と総額について、本体や作業の費用だけでなく現地確認や処分まで含めた総額を、状態から計算する専門メディアです。ドアに穴を開けるタイプと、パネルタイプで総額と元に戻しやすさがどう違うか分からないことという悩みに、範囲を分けて答えます。状態によっては今すぐ頼まなくてよい結論も、そのまま出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/pet-door/
+- https://reiclam.github.io/factory-4/pet-door/tool/
+- https://reiclam.github.io/factory-4/pet-door/guide1/
+- https://reiclam.github.io/factory-4/pet-door/guide2/
+- https://reiclam.github.io/factory-4/pet-door/plans/
+- https://reiclam.github.io/factory-4/pet-door/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

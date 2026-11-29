@@ -1,0 +1,16 @@
+# AI子ども博物館パスの相談室
+
+> AI子ども博物館パスの相談室は、年間パスが何回で元が取れるのかに加え、特別展やワークショップは別料金が多く、年間の合計が見えないと感じる人のために、科学館・博物館の年間パスとワークショップ参加費の総額を条件別に計算する専門メディアです。「パスだけの基本形」「特別展まで楽しむ標準形」「プログラムまで楽しむ形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-museum-cost/
+- https://reiclam.github.io/factory-4/kids-museum-cost/tool/
+- https://reiclam.github.io/factory-4/kids-museum-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-museum-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-museum-cost/plans/
+- https://reiclam.github.io/factory-4/kids-museum-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

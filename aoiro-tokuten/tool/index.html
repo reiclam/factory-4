@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>青色申告の節税目安計算｜AI青色申告の相談室</title><meta name="description" content="帳簿と申告方法の前提を選ぶと、特別控除の差による節税の目安を表示します。前提の税率は所得税と住民税を合わせた目安です。"><link rel="canonical" href="https://reiclam.github.io/factory-4/aoiro-tokuten/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI青色申告の相談室"><meta property="og:title" content="青色申告の節税目安計算｜AI青色申告の相談室"><meta property="og:description" content="帳簿と申告方法の前提を選ぶと、特別控除の差による節税の目安を表示します。前提の税率は所得税と住民税を合わせた目安です。"><meta property="og:url" content="https://reiclam.github.io/factory-4/aoiro-tokuten/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI青色申告の相談室", "url": "https://reiclam.github.io/factory-4/aoiro-tokuten/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'aoiro-tokuten'});
+function helped(a,e){try{var p={site:'aoiro-tokuten',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'aoiro-tokuten'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI青色申告の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">控除の段階</a><a href="../guide2/index.html">特典の全体像</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>青色申告の節税目安計算</h1>
+<p>帳簿と申告方法の前提を選ぶと、特別控除の差による節税の目安を表示します。前提の税率は所得税と住民税を合わせた目安です。</p>
+<div class="answer"><div>まず答え（65万円控除を使える前提の場合）</div><div class="big" id="total">総額の目安 130,000円</div><div id="detail">節税の目安・65万円控除（前提：白色との差65万円・税率の目安20%） 130,000円</div><div id="snote" style="margin-top:8px">複式簿記＋電子申告の前提です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="a" data-note="複式簿記＋電子申告の前提です。">65万円控除を使える前提</button><button class="scn" data-tags="b" data-note="複式簿記のみの前提です。">55万円控除の前提</button><button class="scn" data-tags="c" data-note="簡易な帳簿の前提です。">10万円控除の前提</button><button class="scn" data-tags="d" data-note="控除の差が小さい年の目安です。">利益が小さい年の前提</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>節税の目安・65万円控除（前提：白色との差65万円・税率の目安20%）</td><td>130,000円</td><td>最大控除を使えた場合の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>節税の目安・55万円控除（前提：白色との差55万円・税率の目安20%）</td><td>110,000円</td><td>複式簿記のみの場合の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>節税の目安・10万円控除（前提：白色との差10万円・税率の目安20%）</td><td>20,000円</td><td>簡易な帳簿の場合の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>節税の目安・利益が小さい年（前提：控除の差が税金に表れにくい）</td><td>5,000円</td><td>利益が小さい年の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "節税の目安・65万円控除（前提：白色との差65万円・税率の目安20%）", "price": 130000, "tags": ["a"]}, {"name": "節税の目安・55万円控除（前提：白色との差55万円・税率の目安20%）", "price": 110000, "tags": ["b"]}, {"name": "節税の目安・10万円控除（前提：白色との差10万円・税率の目安20%）", "price": 20000, "tags": ["c"]}, {"name": "節税の目安・利益が小さい年（前提：控除の差が税金に表れにくい）", "price": 5000, "tags": ["d"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI青色申告の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

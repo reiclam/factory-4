@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reiclam.github.io/factory-4/stick-sojiki-total/sitemap.xml

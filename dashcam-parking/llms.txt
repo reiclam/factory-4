@@ -1,0 +1,16 @@
+# AI駐車監視ドラレコの相談室
+
+> AI駐車監視ドラレコの相談室は、既にドライブレコーダーを持つ人が、駐車中の当て逃げ対策として駐車監視を追加する場合の総額を比べる専門メディアです。本体の選び方ではなく、監視の仕組みと電気の対策に絞って示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/dashcam-parking/
+- https://reiclam.github.io/factory-4/dashcam-parking/tool/
+- https://reiclam.github.io/factory-4/dashcam-parking/guide1/
+- https://reiclam.github.io/factory-4/dashcam-parking/guide2/
+- https://reiclam.github.io/factory-4/dashcam-parking/plans/
+- https://reiclam.github.io/factory-4/dashcam-parking/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

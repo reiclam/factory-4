@@ -1,0 +1,16 @@
+# AIPTA・学年費の計算室
+
+> AIPTA・学年費の計算室は、PTA会費と学年費、教材の実費徴収が別々に来るため、1年と卒業までの合計が見えず、任意加入のはずのPTAの扱いも分かりにくいと感じる人のために、PTA会費と学年費・教材費の徴収を小中学校で積み上げた総額を条件別に計算する専門メディアです。「小学校分だけの基本形」「中学校まで通した標準形」「卒業対策ときょうだい分まで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/pta-gakunenhi-cost/
+- https://reiclam.github.io/factory-4/pta-gakunenhi-cost/tool/
+- https://reiclam.github.io/factory-4/pta-gakunenhi-cost/guide1/
+- https://reiclam.github.io/factory-4/pta-gakunenhi-cost/guide2/
+- https://reiclam.github.io/factory-4/pta-gakunenhi-cost/plans/
+- https://reiclam.github.io/factory-4/pta-gakunenhi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

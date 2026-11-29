@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>スマートキーの総額計算｜AIスマートキーの相談室</title><meta name="description" content="キーの状況に近い構成を選ぶと、追加から全紛失の復旧までの総額の目安が切り替わります。"><link rel="canonical" href="https://reiclam.github.io/factory-4/car-smartkey/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AIスマートキーの相談室"><meta property="og:title" content="スマートキーの総額計算｜AIスマートキーの相談室"><meta property="og:description" content="キーの状況に近い構成を選ぶと、追加から全紛失の復旧までの総額の目安が切り替わります。"><meta property="og:url" content="https://reiclam.github.io/factory-4/car-smartkey/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AIスマートキーの相談室", "url": "https://reiclam.github.io/factory-4/car-smartkey/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'car-smartkey'});
+function helped(a,e){try{var p={site:'car-smartkey',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'car-smartkey'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AIスマートキーの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">キーの仕組み</a><a href="../guide2/index.html">紛失時の手順</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>スマートキーの総額計算</h1>
+<p>キーの状況に近い構成を選ぶと、追加から全紛失の復旧までの総額の目安が切り替わります。</p>
+<div class="answer"><div>まず答え（汎用キーで1つ追加の場合）</div><div class="big" id="total">総額の目安 30,000円</div><div id="detail">スマートキー追加（汎用・登録込み） 25,000円 ＋ 金属キーのみの合鍵 5,000円</div><div id="snote" style="margin-top:8px">今あるうちに作る最小構成です</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="min" data-note="今あるうちに作る最小構成です">汎用キーで1つ追加</button><button class="scn" data-tags="std" data-note="機能をそろえたい場合の構成です">純正キーで1つ追加</button><button class="scn" data-tags="full" data-note="レッカーまで含む最も重い構成です">全紛失からの復旧</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>スマートキー追加（汎用・登録込み）</td><td>25,000円</td><td>今あるキーから追加登録する場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>スマートキー追加（純正・登録込み）</td><td>40,000円</td><td>純正部品での追加。取り寄せ日数あり</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>金属キーのみの合鍵</td><td>5,000円</td><td>ドア開閉用。エンジンはかからない</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>全紛失からの復旧（登録初期化込み）</td><td>80,000円</td><td>キーが1つもない場合の復旧作業</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>レッカー移動（近距離）</td><td>15,000円</td><td>動かせない車を工場へ運ぶ場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>キー電池交換と点検</td><td>2,000円</td><td>反応が悪いときの電池交換</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "スマートキー追加（汎用・登録込み）", "price": 25000, "tags": ["min"]}, {"name": "スマートキー追加（純正・登録込み）", "price": 40000, "tags": ["std"]}, {"name": "金属キーのみの合鍵", "price": 5000, "tags": ["min"]}, {"name": "全紛失からの復旧（登録初期化込み）", "price": 80000, "tags": ["full"]}, {"name": "レッカー移動（近距離）", "price": 15000, "tags": ["full"]}, {"name": "キー電池交換と点検", "price": 2000, "tags": ["std"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AIスマートキーの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

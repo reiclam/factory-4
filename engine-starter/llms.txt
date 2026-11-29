@@ -1,0 +1,16 @@
+# AIエンジンスターターの相談室
+
+> AIエンジンスターターの相談室は、寒冷地や猛暑地で出発前に車内を快適にするリモコンエンジンスターターについて、本体と工事の総額、使えない車種の条件を比べる専門メディアです。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/engine-starter/
+- https://reiclam.github.io/factory-4/engine-starter/tool/
+- https://reiclam.github.io/factory-4/engine-starter/guide1/
+- https://reiclam.github.io/factory-4/engine-starter/guide2/
+- https://reiclam.github.io/factory-4/engine-starter/plans/
+- https://reiclam.github.io/factory-4/engine-starter/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

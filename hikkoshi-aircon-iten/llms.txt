@@ -1,0 +1,16 @@
+# AIエアコン移設の相談室
+
+> AIエアコン移設の相談室は、引っ越し先に今のエアコンを持っていく場合の総額を、取り外し・運搬・取り付け・配管延長の内訳で計算する専門メディアです。新品を買う場合との損得の分かれ目も説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/hikkoshi-aircon-iten/
+- https://reiclam.github.io/factory-4/hikkoshi-aircon-iten/tool/
+- https://reiclam.github.io/factory-4/hikkoshi-aircon-iten/guide1/
+- https://reiclam.github.io/factory-4/hikkoshi-aircon-iten/guide2/
+- https://reiclam.github.io/factory-4/hikkoshi-aircon-iten/plans/
+- https://reiclam.github.io/factory-4/hikkoshi-aircon-iten/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

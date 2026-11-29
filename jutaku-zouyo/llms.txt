@@ -1,0 +1,16 @@
+# AI住宅資金贈与の相談室
+
+> 親や祖父母から住宅の購入資金の援助を受ける場合、金額と住宅の性能によって非課税の枠が変わる制度があります。贈与を受けた翌年の申告が必須で、申告を忘れると非課税が使えません。この相談室は枠の条件と申告の進め方を整理し、援助額が枠に収まるなら通常の贈与と比べる判断も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/jutaku-zouyo/
+- https://reiclam.github.io/factory-4/jutaku-zouyo/tool/
+- https://reiclam.github.io/factory-4/jutaku-zouyo/guide1/
+- https://reiclam.github.io/factory-4/jutaku-zouyo/guide2/
+- https://reiclam.github.io/factory-4/jutaku-zouyo/plans/
+- https://reiclam.github.io/factory-4/jutaku-zouyo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

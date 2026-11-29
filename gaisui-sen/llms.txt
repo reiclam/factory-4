@@ -1,0 +1,16 @@
+# AI散水栓の相談室
+
+> AI散水栓の相談室は、屋外の散水栓・立水栓の設置と総額について、本体や作業の費用だけでなく現地確認や処分まで含めた総額を、状態から計算する専門メディアです。地面の中の配管から分ける工事になるのか、簡単な分岐で済むのか分からないことという悩みに、範囲を分けて答えます。状態によっては今すぐ頼まなくてよい結論も、そのまま出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/gaisui-sen/
+- https://reiclam.github.io/factory-4/gaisui-sen/tool/
+- https://reiclam.github.io/factory-4/gaisui-sen/guide1/
+- https://reiclam.github.io/factory-4/gaisui-sen/guide2/
+- https://reiclam.github.io/factory-4/gaisui-sen/plans/
+- https://reiclam.github.io/factory-4/gaisui-sen/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

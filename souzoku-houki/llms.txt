@@ -1,0 +1,16 @@
+# AI相続放棄の費用相談室
+
+> 親に借金があった場合など、相続放棄は家庭裁判所への申述で手続きします。費用は自分で進める場合と専門家に頼む場合で大きく変わり、期限は相続を知ってから3か月です。この相談室は費用の総額を前提つきで比べ、借金がないなら放棄しなくていいという判断も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/souzoku-houki/
+- https://reiclam.github.io/factory-4/souzoku-houki/tool/
+- https://reiclam.github.io/factory-4/souzoku-houki/guide1/
+- https://reiclam.github.io/factory-4/souzoku-houki/guide2/
+- https://reiclam.github.io/factory-4/souzoku-houki/plans/
+- https://reiclam.github.io/factory-4/souzoku-houki/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

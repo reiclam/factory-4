@@ -1,0 +1,16 @@
+# AI家電リサイクルの相談室
+
+> AI家電リサイクルの相談室は、買い替えや引っ越しで不要になった家電4品目の処分について、リサイクル料金と収集運搬料金を合わせた総額を計算する専門メディアです。粗大ごみに出せない理由と、購入店に頼む場合と自分で持ち込む場合の違いを説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kaden-recycle-cost/
+- https://reiclam.github.io/factory-4/kaden-recycle-cost/tool/
+- https://reiclam.github.io/factory-4/kaden-recycle-cost/guide1/
+- https://reiclam.github.io/factory-4/kaden-recycle-cost/guide2/
+- https://reiclam.github.io/factory-4/kaden-recycle-cost/plans/
+- https://reiclam.github.io/factory-4/kaden-recycle-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

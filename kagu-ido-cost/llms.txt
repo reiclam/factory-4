@@ -1,0 +1,16 @@
+# AI家具移動の相談室
+
+> AI家具移動の相談室は、模様替えや介護などで大型家具を家の中で動かす家具移動サービスについて、点数と作業の難しさに応じた総額を計算する専門メディアです。自分で動かす場合のリスクと、頼む場合の境目も説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kagu-ido-cost/
+- https://reiclam.github.io/factory-4/kagu-ido-cost/tool/
+- https://reiclam.github.io/factory-4/kagu-ido-cost/guide1/
+- https://reiclam.github.io/factory-4/kagu-ido-cost/guide2/
+- https://reiclam.github.io/factory-4/kagu-ido-cost/plans/
+- https://reiclam.github.io/factory-4/kagu-ido-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

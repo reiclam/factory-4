@@ -1,0 +1,16 @@
+# AI暦年贈与の管理室
+
+> 暦年贈与は、1年間に受け取った財産のうち基礎控除の範囲内なら贈与税がかからない仕組みです。ただし相続の直前の贈与は相続財産に足し戻されるルールが広がり、記録の残し方が重要になっています。この相談室は枠の管理と申告の目安を整理し、急いで贈与しなくていい場面も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/rekinen-zouyo/
+- https://reiclam.github.io/factory-4/rekinen-zouyo/tool/
+- https://reiclam.github.io/factory-4/rekinen-zouyo/guide1/
+- https://reiclam.github.io/factory-4/rekinen-zouyo/guide2/
+- https://reiclam.github.io/factory-4/rekinen-zouyo/plans/
+- https://reiclam.github.io/factory-4/rekinen-zouyo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

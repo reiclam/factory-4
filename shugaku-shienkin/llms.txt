@@ -1,0 +1,16 @@
+# AI就学支援金の相談室
+
+> 高校の授業料を支援する就学支援金は、世帯所得の判定で金額が変わり、私立では加算があります。判定は保護者の課税情報を使うため、離婚や再婚、収入の変化で結果が動きます。この相談室は支給額の目安を前提つきで比べ、学校への申請の流れと、特待生制度など他の支援との関係も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/shugaku-shienkin/
+- https://reiclam.github.io/factory-4/shugaku-shienkin/tool/
+- https://reiclam.github.io/factory-4/shugaku-shienkin/guide1/
+- https://reiclam.github.io/factory-4/shugaku-shienkin/guide2/
+- https://reiclam.github.io/factory-4/shugaku-shienkin/plans/
+- https://reiclam.github.io/factory-4/shugaku-shienkin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

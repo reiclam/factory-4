@@ -1,0 +1,16 @@
+# AIドアミラー修理の相談室
+
+> AIドアミラー修理の相談室は、ドアミラーが動かない・割れた・外れたというときに、部位ごとの修理と交換の総額を比べる専門メディアです。ミラー全体の交換を勧める前に、鏡面やカバーだけの交換で済むかを切り分けます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/door-mirror-repair/
+- https://reiclam.github.io/factory-4/door-mirror-repair/tool/
+- https://reiclam.github.io/factory-4/door-mirror-repair/guide1/
+- https://reiclam.github.io/factory-4/door-mirror-repair/guide2/
+- https://reiclam.github.io/factory-4/door-mirror-repair/plans/
+- https://reiclam.github.io/factory-4/door-mirror-repair/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

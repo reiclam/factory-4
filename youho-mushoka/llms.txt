@@ -1,0 +1,16 @@
+# AI幼保無償化の相談室
+
+> 3歳以降の幼児教育・保育の無償化は、保育料の全部または上限までの支援ですが、給食費や行事費などの実費は残ります。認可外や預かり保育は上限額と認定の条件が別です。この相談室は無償化後の実質負担の目安を前提つきで比べ、園選びで総額を見誤らないための観点を整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/youho-mushoka/
+- https://reiclam.github.io/factory-4/youho-mushoka/tool/
+- https://reiclam.github.io/factory-4/youho-mushoka/guide1/
+- https://reiclam.github.io/factory-4/youho-mushoka/guide2/
+- https://reiclam.github.io/factory-4/youho-mushoka/plans/
+- https://reiclam.github.io/factory-4/youho-mushoka/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIバッテリー上がり対策の相談室
+
+> AIバッテリー上がり対策の相談室は、車のバッテリー上がりに備える方法を、ロードサービスの利用、ジャンプスターターの購入、予防点検の3方向から総額で比べる専門メディアです。バッテリー交換そのものの話とは別に、上がったときと上がる前の対策に絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/jump-starter/
+- https://reiclam.github.io/factory-4/jump-starter/tool/
+- https://reiclam.github.io/factory-4/jump-starter/guide1/
+- https://reiclam.github.io/factory-4/jump-starter/guide2/
+- https://reiclam.github.io/factory-4/jump-starter/plans/
+- https://reiclam.github.io/factory-4/jump-starter/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

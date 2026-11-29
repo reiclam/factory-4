@@ -1,0 +1,16 @@
+# AI加給年金の相談室
+
+> 厚生年金を長くかけた人には、条件を満たす配偶者や子がいる場合に加給年金が上乗せされます。配偶者が65歳になると振替加算へ移るなど、年齢で姿が変わる制度です。この相談室は対象の判定と金額の目安を前提つきで比べ、繰下げ受給との関係も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kakyu-nenkin/
+- https://reiclam.github.io/factory-4/kakyu-nenkin/tool/
+- https://reiclam.github.io/factory-4/kakyu-nenkin/guide1/
+- https://reiclam.github.io/factory-4/kakyu-nenkin/guide2/
+- https://reiclam.github.io/factory-4/kakyu-nenkin/plans/
+- https://reiclam.github.io/factory-4/kakyu-nenkin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

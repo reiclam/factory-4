@@ -1,0 +1,16 @@
+# AI子どもGPSの相談室
+
+> AI子どもGPSの相談室は、GPS端末は本体価格の安さが目立つが、月額料金と充電の手間、スマホを持たせる時期との兼ね合いまで含めた判断ができないと感じる人のために、子どもの見守りGPS端末の本体価格と月額料金の総額を条件別に計算する専門メディアです。「1台だけの基本形」「用品までそろえる標準形」「きょうだい分まで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-gps-cost/
+- https://reiclam.github.io/factory-4/kids-gps-cost/tool/
+- https://reiclam.github.io/factory-4/kids-gps-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-gps-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-gps-cost/plans/
+- https://reiclam.github.io/factory-4/kids-gps-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>子ども医療費の負担の目安計算｜AI子ども医療費助成の相談室</title><meta name="description" content="自治体タイプの前提を選ぶと、1か月の窓口負担の目安を表示します。前提は受診回数を含めて明示しています。"><link rel="canonical" href="https://reiclam.github.io/factory-4/nyuyoji-iryo/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI子ども医療費助成の相談室"><meta property="og:title" content="子ども医療費の負担の目安計算｜AI子ども医療費助成の相談室"><meta property="og:description" content="自治体タイプの前提を選ぶと、1か月の窓口負担の目安を表示します。前提は受診回数を含めて明示しています。"><meta property="og:url" content="https://reiclam.github.io/factory-4/nyuyoji-iryo/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI子ども医療費助成の相談室", "url": "https://reiclam.github.io/factory-4/nyuyoji-iryo/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'nyuyoji-iryo'});
+function helped(a,e){try{var p={site:'nyuyoji-iryo',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'nyuyoji-iryo'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI子ども医療費助成の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">助成の仕組み</a><a href="../guide2/index.html">手続きの注意</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>子ども医療費の負担の目安計算</h1>
+<p>自治体タイプの前提を選ぶと、1か月の窓口負担の目安を表示します。前提は受診回数を含めて明示しています。</p>
+<div class="answer"><div>まず答え（自己負担なしの自治体の前提の場合）</div><div class="big" id="total">総額の目安 0円</div><div id="detail">負担の目安・月額（前提：自己負担なしの自治体・受診4回） 0円</div><div id="snote" style="margin-top:8px">窓口負担ゼロのケースです。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="a" data-note="窓口負担ゼロのケースです。">自己負担なしの自治体の前提</button><button class="scn" data-tags="b" data-note="受診4回のケースです。">定額タイプの前提</button><button class="scn" data-tags="c" data-note="月8回程度のケースです。">定額タイプで受診が多い前提</button><button class="scn" data-tags="d" data-note="保険負担のみのケースです。">助成対象外の年齢の前提</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>負担の目安・月額（前提：自己負担なしの自治体・受診4回）</td><td>0円</td><td>無料タイプのケース</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>負担の目安・月額（前提：1回500円の定額タイプ・受診4回）</td><td>2,000円</td><td>定額タイプのケース</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>負担の目安・月額（前提：定額タイプ・受診8回と調剤）</td><td>4,500円</td><td>受診が多いケース</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>負担の目安・月額（前提：助成対象外の年齢・保険の自己負担のみ）</td><td>6,000円</td><td>対象外のケースの目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "負担の目安・月額（前提：自己負担なしの自治体・受診4回）", "price": 0, "tags": ["a"]}, {"name": "負担の目安・月額（前提：1回500円の定額タイプ・受診4回）", "price": 2000, "tags": ["b"]}, {"name": "負担の目安・月額（前提：定額タイプ・受診8回と調剤）", "price": 4500, "tags": ["c"]}, {"name": "負担の目安・月額（前提：助成対象外の年齢・保険の自己負担のみ）", "price": 6000, "tags": ["d"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI子ども医療費助成の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

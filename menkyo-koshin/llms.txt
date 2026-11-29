@@ -1,0 +1,16 @@
+# AI免許更新の相談室
+
+> AI免許更新の相談室は、運転免許の更新について、優良・一般・違反・初回の区分ごとの手数料と講習、そして70歳以上で必要になる高齢者講習と認知機能検査の費用を比べる専門メディアです。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/menkyo-koshin/
+- https://reiclam.github.io/factory-4/menkyo-koshin/tool/
+- https://reiclam.github.io/factory-4/menkyo-koshin/guide1/
+- https://reiclam.github.io/factory-4/menkyo-koshin/guide2/
+- https://reiclam.github.io/factory-4/menkyo-koshin/plans/
+- https://reiclam.github.io/factory-4/menkyo-koshin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

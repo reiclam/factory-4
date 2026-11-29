@@ -1,0 +1,16 @@
+# AIタイヤ保管の相談室
+
+> AIタイヤ保管の相談室は、スタッドレスタイヤの保管サービスについて、保管料・履き替え工賃・自宅保管の手間を合わせて総額で比べる専門メディアです。タイヤ交換そのものの時期判断とは別に、置き場所と履き替えの仕組みに絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/tire-storage/
+- https://reiclam.github.io/factory-4/tire-storage/tool/
+- https://reiclam.github.io/factory-4/tire-storage/guide1/
+- https://reiclam.github.io/factory-4/tire-storage/guide2/
+- https://reiclam.github.io/factory-4/tire-storage/plans/
+- https://reiclam.github.io/factory-4/tire-storage/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

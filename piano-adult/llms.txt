@@ -1,0 +1,16 @@
+# AI大人のピアノ相談室
+
+> AI大人のピアノ相談室は、子どもの頃に習ったピアノを再開したい、または初めて触れる大人のために、ピアノ教室の月謝と楽譜代、楽器の維持費をまとめて計算する専門メディアです。子どもの習い事とは違い、大人は目的が演奏したい曲に直結するため、費用のかけ方が変わります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/piano-adult/
+- https://reiclam.github.io/factory-4/piano-adult/tool/
+- https://reiclam.github.io/factory-4/piano-adult/guide1/
+- https://reiclam.github.io/factory-4/piano-adult/guide2/
+- https://reiclam.github.io/factory-4/piano-adult/plans/
+- https://reiclam.github.io/factory-4/piano-adult/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

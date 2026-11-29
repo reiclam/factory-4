@@ -1,0 +1,16 @@
+# AI子どもの任意接種の費用室
+
+> AI子どもの任意接種の費用室は、任意接種は種類ごとに価格と回数が違い、自治体の助成がある場合とない場合で自己負担が大きく変わることが分かりにくいと感じる人のために、子どもの任意予防接種の種類ごとの費用と接種時期の総額を条件別に計算する専門メディアです。「基本の任意接種分」「渡航分まで含む標準形」「きょうだい分まで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-vaccine-nini-cost/
+- https://reiclam.github.io/factory-4/kids-vaccine-nini-cost/tool/
+- https://reiclam.github.io/factory-4/kids-vaccine-nini-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-vaccine-nini-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-vaccine-nini-cost/plans/
+- https://reiclam.github.io/factory-4/kids-vaccine-nini-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

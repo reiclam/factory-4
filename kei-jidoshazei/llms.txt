@@ -1,0 +1,16 @@
+# AI軽自動車税の相談室
+
+> 軽自動車税は、毎年かかる種別割と、購入時にかかる環境性能割の2階建てです。自家用乗用は初度登録からの年数で税額が上がる重課があり、中古で買うときの見落としになります。この相談室は年額と購入時の税金の目安を前提つきで比べ、古い軽を安く買っても税金で差が出る点も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kei-jidoshazei/
+- https://reiclam.github.io/factory-4/kei-jidoshazei/tool/
+- https://reiclam.github.io/factory-4/kei-jidoshazei/guide1/
+- https://reiclam.github.io/factory-4/kei-jidoshazei/guide2/
+- https://reiclam.github.io/factory-4/kei-jidoshazei/plans/
+- https://reiclam.github.io/factory-4/kei-jidoshazei/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI宅配収納の相談室
+
+> AI宅配収納の相談室は、衣類や本を段ボール単位で預ける宅配型の収納サービスについて、初期費用・月額・取り出し送料を合わせた1年分の総額を計算する専門メディアです。部屋に置く収納家具を買う場合や、借りるタイプの収納と比べる材料にしてください。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/takuhai-shuno/
+- https://reiclam.github.io/factory-4/takuhai-shuno/tool/
+- https://reiclam.github.io/factory-4/takuhai-shuno/guide1/
+- https://reiclam.github.io/factory-4/takuhai-shuno/guide2/
+- https://reiclam.github.io/factory-4/takuhai-shuno/plans/
+- https://reiclam.github.io/factory-4/takuhai-shuno/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

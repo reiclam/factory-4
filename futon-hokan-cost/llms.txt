@@ -1,0 +1,16 @@
+# AI布団保管の相談室
+
+> AI布団保管の相談室は、季節外の布団をクリーニング付きで預ける保管サービスについて、布団の枚数に応じた総額を計算する専門メディアです。自宅の押入れに置く場合や宅配収納と比べる材料として、預けられる期間と返却のタイミングも説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/futon-hokan-cost/
+- https://reiclam.github.io/factory-4/futon-hokan-cost/tool/
+- https://reiclam.github.io/factory-4/futon-hokan-cost/guide1/
+- https://reiclam.github.io/factory-4/futon-hokan-cost/guide2/
+- https://reiclam.github.io/factory-4/futon-hokan-cost/plans/
+- https://reiclam.github.io/factory-4/futon-hokan-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI登録免許税の相談室
+
+> 不動産の登記には登録免許税がかかり、評価額と税率、住宅の軽減措置で金額が決まります。司法書士の見積もりの中で大きな部分を占めるのに、内訳が見えにくい費用です。この相談室は登記の種類ごとの税額の目安を前提つきで比べ、軽減の条件を満たすかの確認も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/touroku-menkyozei/
+- https://reiclam.github.io/factory-4/touroku-menkyozei/tool/
+- https://reiclam.github.io/factory-4/touroku-menkyozei/guide1/
+- https://reiclam.github.io/factory-4/touroku-menkyozei/guide2/
+- https://reiclam.github.io/factory-4/touroku-menkyozei/plans/
+- https://reiclam.github.io/factory-4/touroku-menkyozei/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

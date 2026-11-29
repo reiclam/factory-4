@@ -1,0 +1,16 @@
+# AI衣替え収納の相談室
+
+> AI衣替え収納の相談室は、季節の衣替えで衣類の収納を見直す費用について、ケース・圧縮袋・保管付きクリーニングを合わせた総額を計算する専門メディアです。衣類を減らすことが先か、収納を足すことが先かの判断も説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/koromogae-shuno-cost/
+- https://reiclam.github.io/factory-4/koromogae-shuno-cost/tool/
+- https://reiclam.github.io/factory-4/koromogae-shuno-cost/guide1/
+- https://reiclam.github.io/factory-4/koromogae-shuno-cost/guide2/
+- https://reiclam.github.io/factory-4/koromogae-shuno-cost/plans/
+- https://reiclam.github.io/factory-4/koromogae-shuno-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI防錆コートの相談室
+
+> AI防錆コートの相談室は、車の下回りに防錆塗装をするかどうかを、住む地域と乗り方、車の年数から判断し、施工の総額を比べる専門メディアです。全員に必要な施工ではないため、不要な地域と乗り方では不要と正直に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/undercoat-bousei/
+- https://reiclam.github.io/factory-4/undercoat-bousei/tool/
+- https://reiclam.github.io/factory-4/undercoat-bousei/guide1/
+- https://reiclam.github.io/factory-4/undercoat-bousei/guide2/
+- https://reiclam.github.io/factory-4/undercoat-bousei/plans/
+- https://reiclam.github.io/factory-4/undercoat-bousei/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

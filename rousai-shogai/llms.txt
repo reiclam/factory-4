@@ -1,0 +1,16 @@
+# AI労災・障害補償の相談室
+
+> 労災の治療後に症状が固定し、障害が残った場合は障害補償給付の対象になります。等級が重い区分は年金、軽い区分は一時金という分かれ方で、金額は給付基礎日額に日数をかけます。この相談室は等級と金額の目安を前提つきで比べ、症状固定の時期の判断も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/rousai-shogai/
+- https://reiclam.github.io/factory-4/rousai-shogai/tool/
+- https://reiclam.github.io/factory-4/rousai-shogai/guide1/
+- https://reiclam.github.io/factory-4/rousai-shogai/guide2/
+- https://reiclam.github.io/factory-4/rousai-shogai/plans/
+- https://reiclam.github.io/factory-4/rousai-shogai/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

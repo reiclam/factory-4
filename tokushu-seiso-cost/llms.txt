@@ -1,0 +1,16 @@
+# AI特殊清掃の相談室
+
+> AI特殊清掃の相談室は、孤独死や事故のあった部屋の特殊清掃について、汚染物の撤去・除菌消臭・原状回復の手前までの総額を計算する専門メディアです。発見からの時間で費用が変わる理由と、保険や相続との関係も落ち着いて説明します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/tokushu-seiso-cost/
+- https://reiclam.github.io/factory-4/tokushu-seiso-cost/tool/
+- https://reiclam.github.io/factory-4/tokushu-seiso-cost/guide1/
+- https://reiclam.github.io/factory-4/tokushu-seiso-cost/guide2/
+- https://reiclam.github.io/factory-4/tokushu-seiso-cost/plans/
+- https://reiclam.github.io/factory-4/tokushu-seiso-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

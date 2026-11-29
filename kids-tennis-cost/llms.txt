@@ -1,0 +1,16 @@
+# AI子どもテニスの費用室
+
+> AI子どもテニスの費用室は、月謝は分かるが、ジュニア用ラケットの買い替えやシューズ、大会に出る場合の費用まで含めた1年の合計が見えないと感じる人のために、子どものテニススクールの月謝・ラケット・シューズの年間総額を条件別に計算する専門メディアです。「週1回の基本形」「ウェアと追加レッスンの標準形」「大会まで出る形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-tennis-cost/
+- https://reiclam.github.io/factory-4/kids-tennis-cost/tool/
+- https://reiclam.github.io/factory-4/kids-tennis-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-tennis-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-tennis-cost/plans/
+- https://reiclam.github.io/factory-4/kids-tennis-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

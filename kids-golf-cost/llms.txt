@@ -1,0 +1,16 @@
+# AIジュニアゴルフの費用室
+
+> AIジュニアゴルフの費用室は、打ちっぱなしの月謝制スクールとコースレッスンで費用の組み立てが違い、クラブセットの買い替え頻度も分からないと感じる人のために、ジュニアゴルフスクールの月謝・クラブセット・ラウンド費用の総額を条件別に計算する専門メディアです。「練習場だけの基本形」「自主練習までする標準形」「コースと大会まで行く形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-golf-cost/
+- https://reiclam.github.io/factory-4/kids-golf-cost/tool/
+- https://reiclam.github.io/factory-4/kids-golf-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-golf-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-golf-cost/plans/
+- https://reiclam.github.io/factory-4/kids-golf-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

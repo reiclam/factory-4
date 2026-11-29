@@ -1,0 +1,16 @@
+# AI子ども劇団の費用室
+
+> AI子ども劇団の費用室は、レッスン料は分かるが、公演ごとに参加費や衣装代が発生し、チケットの買い取りがある劇団もあるなど、年間の合計が見えないと感じる人のために、児童劇団・ミュージカル教室のレッスン料・公演費・衣装代の総額を条件別に計算する専門メディアです。「レッスンと公演の基本形」「衣装までそろえる標準形」「チケットと合宿まで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-theater-cost/
+- https://reiclam.github.io/factory-4/kids-theater-cost/tool/
+- https://reiclam.github.io/factory-4/kids-theater-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-theater-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-theater-cost/plans/
+- https://reiclam.github.io/factory-4/kids-theater-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

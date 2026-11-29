@@ -1,0 +1,16 @@
+# AI自分で引っ越しの相談室
+
+> AI自分で引っ越しの相談室は、単身の引っ越しを業者に頼まずレンタカーで運ぶ場合の総額を、車両代・資材・ガソリン・謝礼まで含めて計算する専門メディアです。業者の半額に見えても、往復の回数と人手の確保で差が縮まる点まで含めて比べます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/hikkoshi-jibun/
+- https://reiclam.github.io/factory-4/hikkoshi-jibun/tool/
+- https://reiclam.github.io/factory-4/hikkoshi-jibun/guide1/
+- https://reiclam.github.io/factory-4/hikkoshi-jibun/guide2/
+- https://reiclam.github.io/factory-4/hikkoshi-jibun/plans/
+- https://reiclam.github.io/factory-4/hikkoshi-jibun/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

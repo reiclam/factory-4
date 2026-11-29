@@ -1,0 +1,16 @@
+# AI子ども眼鏡の相談室
+
+> AI子ども眼鏡の相談室は、子ども用眼鏡の価格帯が分からず、弱視等の治療用眼鏡には助成があると聞くが、申請の流れと自己負担の見込みが見えないと感じる人のために、子どもの眼鏡と弱視等の治療用眼鏡の費用と助成の扱いを条件別に計算する専門メディアです。「眼鏡1本の基本形」「レンズ交換と修理まで見る標準形」「予備と運動用まで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-megane-cost/
+- https://reiclam.github.io/factory-4/kids-megane-cost/tool/
+- https://reiclam.github.io/factory-4/kids-megane-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-megane-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-megane-cost/plans/
+- https://reiclam.github.io/factory-4/kids-megane-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

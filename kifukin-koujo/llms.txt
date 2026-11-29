@@ -1,0 +1,16 @@
+# AI寄附金控除の相談室
+
+> 被災地への寄付や認定NPOへの寄付は、ふるさと納税と仕組みが違います。寄附金控除は所得控除が基本ですが、団体によっては税額控除を選べる場合があります。この相談室は、前提を明示して控除額の目安を比べ、寄付額が小さいときは「控除のために寄付しない」という判断も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kifukin-koujo/
+- https://reiclam.github.io/factory-4/kifukin-koujo/tool/
+- https://reiclam.github.io/factory-4/kifukin-koujo/guide1/
+- https://reiclam.github.io/factory-4/kifukin-koujo/guide2/
+- https://reiclam.github.io/factory-4/kifukin-koujo/plans/
+- https://reiclam.github.io/factory-4/kifukin-koujo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

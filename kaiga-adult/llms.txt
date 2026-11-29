@@ -1,0 +1,16 @@
+# AI大人の絵画相談室
+
+> AI大人の絵画相談室は、水彩や油絵を大人になってから始めたい人のために、絵画教室の月謝と画材代、額装や展覧会の費用をまとめて計算する専門メディアです。画材は少しずつ買い足すため、一年の総額を意識しにくい習い事です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kaiga-adult/
+- https://reiclam.github.io/factory-4/kaiga-adult/tool/
+- https://reiclam.github.io/factory-4/kaiga-adult/guide1/
+- https://reiclam.github.io/factory-4/kaiga-adult/guide2/
+- https://reiclam.github.io/factory-4/kaiga-adult/plans/
+- https://reiclam.github.io/factory-4/kaiga-adult/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

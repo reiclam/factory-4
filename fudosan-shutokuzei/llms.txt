@@ -1,0 +1,16 @@
+# AI不動産取得税の相談室
+
+> 家や土地を買うとかかる不動産取得税は、購入の数か月後に通知が届くため忘れられがちな税金です。住宅には土地と建物の両方に軽減措置があり、条件を満たせば負担が大きく下がります。この相談室は軽減前後の納税額の目安を前提つきで比べ、軽減の申請が要る自治体の進め方も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/fudosan-shutokuzei/
+- https://reiclam.github.io/factory-4/fudosan-shutokuzei/tool/
+- https://reiclam.github.io/factory-4/fudosan-shutokuzei/guide1/
+- https://reiclam.github.io/factory-4/fudosan-shutokuzei/guide2/
+- https://reiclam.github.io/factory-4/fudosan-shutokuzei/plans/
+- https://reiclam.github.io/factory-4/fudosan-shutokuzei/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

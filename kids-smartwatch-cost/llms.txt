@@ -1,0 +1,16 @@
+# AIキッズスマートウォッチの相談室
+
+> AIキッズスマートウォッチの相談室は、スマートフォンはまだ早いと感じる一方、通話つきウォッチの通信費や、学校への持ち込みの可否まで含めた判断材料がないと感じる人のために、子ども用スマートウォッチの本体・通信費・通話機能の総額を条件別に計算する専門メディアです。「本体と通信費の基本形」「用品までそろえる標準形」「買い替えまで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-smartwatch-cost/
+- https://reiclam.github.io/factory-4/kids-smartwatch-cost/tool/
+- https://reiclam.github.io/factory-4/kids-smartwatch-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-smartwatch-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-smartwatch-cost/plans/
+- https://reiclam.github.io/factory-4/kids-smartwatch-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

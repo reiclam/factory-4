@@ -1,0 +1,16 @@
+# AIナビ地図更新の相談室
+
+> AIナビ地図更新の相談室は、カーナビの地図が古くなったときに、データ更新・SDカード購入・本体買い替えのどれが割に合うかを総額で比べる専門メディアです。ナビ本体の選び方の話とは別に、地図だけを新しくする方法に絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/navi-koshin/
+- https://reiclam.github.io/factory-4/navi-koshin/tool/
+- https://reiclam.github.io/factory-4/navi-koshin/guide1/
+- https://reiclam.github.io/factory-4/navi-koshin/guide2/
+- https://reiclam.github.io/factory-4/navi-koshin/plans/
+- https://reiclam.github.io/factory-4/navi-koshin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

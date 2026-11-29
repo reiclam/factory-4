@@ -1,0 +1,16 @@
+# AIカースピーカーの相談室
+
+> AIカースピーカーの相談室は、車の音を良くしたい人に向けて、スピーカー交換の段階ごとの総額と、工賃や部品の内訳を比べる専門メディアです。ナビ本体の話とは別に、音の出口であるスピーカーと取り付けに絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/car-speaker/
+- https://reiclam.github.io/factory-4/car-speaker/tool/
+- https://reiclam.github.io/factory-4/car-speaker/guide1/
+- https://reiclam.github.io/factory-4/car-speaker/guide2/
+- https://reiclam.github.io/factory-4/car-speaker/plans/
+- https://reiclam.github.io/factory-4/car-speaker/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

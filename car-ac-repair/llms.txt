@@ -1,0 +1,16 @@
+# AIカーエアコン修理の相談室
+
+> AIカーエアコン修理の相談室は、車のエアコンが冷えない・異音がする・風が臭うというときに、原因ごとの点検と修理の総額を比べる専門メディアです。いきなり高額な部品交換を前提にせず、安い原因から切り分ける順番を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/car-ac-repair/
+- https://reiclam.github.io/factory-4/car-ac-repair/tool/
+- https://reiclam.github.io/factory-4/car-ac-repair/guide1/
+- https://reiclam.github.io/factory-4/car-ac-repair/guide2/
+- https://reiclam.github.io/factory-4/car-ac-repair/plans/
+- https://reiclam.github.io/factory-4/car-ac-repair/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

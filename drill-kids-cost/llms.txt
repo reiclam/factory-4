@@ -1,0 +1,16 @@
+# AI市販ドリルの費用室
+
+> AI市販ドリルの費用室は、1冊ごとの金額は小さいが、教科ごとに買い足すと年間の合計が見えず、通信教材と比べてどちらが合うのかも判断できないと感じる人のために、塾なし家庭の市販ドリル・ワークと問題集にかかる年間の総額を条件別に計算する専門メディアです。「基本教科だけの基本形」「英語と応用まで足した標準形」「図鑑と印刷まで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/drill-kids-cost/
+- https://reiclam.github.io/factory-4/drill-kids-cost/tool/
+- https://reiclam.github.io/factory-4/drill-kids-cost/guide1/
+- https://reiclam.github.io/factory-4/drill-kids-cost/guide2/
+- https://reiclam.github.io/factory-4/drill-kids-cost/plans/
+- https://reiclam.github.io/factory-4/drill-kids-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

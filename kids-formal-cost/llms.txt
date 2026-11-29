@@ -1,0 +1,16 @@
+# AI子どもフォーマル服の相談室
+
+> AI子どもフォーマル服の相談室は、着る機会が数回しかないフォーマル服を買うべきか借りるべきか分からず、靴や小物まで含めた総額も見えないと感じる人のために、卒園・入学式の子ども用フォーマル服の購入とレンタルの総額を条件別に計算する専門メディアです。「レンタルで済ませる基本形」「小物までそろえる標準形」「着回しと調整まで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kids-formal-cost/
+- https://reiclam.github.io/factory-4/kids-formal-cost/tool/
+- https://reiclam.github.io/factory-4/kids-formal-cost/guide1/
+- https://reiclam.github.io/factory-4/kids-formal-cost/guide2/
+- https://reiclam.github.io/factory-4/kids-formal-cost/plans/
+- https://reiclam.github.io/factory-4/kids-formal-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

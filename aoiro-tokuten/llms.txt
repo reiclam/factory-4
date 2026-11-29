@@ -1,0 +1,16 @@
+# AI青色申告の相談室
+
+> 個人事業主の青色申告は、帳簿の付け方と申告方法で特別控除の金額が変わります。最大の控除には複式簿記と電子申告などが条件で、届出の期限も決まっています。この相談室は、控除額の目安と節税の目安を前提つきで比べ、売上が小さいうちは白色のままでいいという判断も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/aoiro-tokuten/
+- https://reiclam.github.io/factory-4/aoiro-tokuten/tool/
+- https://reiclam.github.io/factory-4/aoiro-tokuten/guide1/
+- https://reiclam.github.io/factory-4/aoiro-tokuten/guide2/
+- https://reiclam.github.io/factory-4/aoiro-tokuten/plans/
+- https://reiclam.github.io/factory-4/aoiro-tokuten/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

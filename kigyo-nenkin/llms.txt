@@ -1,0 +1,16 @@
+# AI企業年金の相談室
+
+> 転職や退職のとき、確定給付企業年金や企業型DCの資産をどうするかは期限付きの選択です。脱退一時金で受け取る、iDeCoへ移換する、年金として残すで税金と将来の受取が変わります。この相談室は選択肢ごとの観点と手続きの費用感を整理し、放置すると自動で移換されて手数料がかかる落とし穴も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/kigyo-nenkin/
+- https://reiclam.github.io/factory-4/kigyo-nenkin/tool/
+- https://reiclam.github.io/factory-4/kigyo-nenkin/guide1/
+- https://reiclam.github.io/factory-4/kigyo-nenkin/guide2/
+- https://reiclam.github.io/factory-4/kigyo-nenkin/plans/
+- https://reiclam.github.io/factory-4/kigyo-nenkin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

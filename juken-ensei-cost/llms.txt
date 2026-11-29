@@ -1,0 +1,16 @@
+# AI受験遠征の費用室
+
+> AI受験遠征の費用室は、受験料とは別に、前泊の宿代や新幹線代、保護者が付き添う場合の費用がどれだけかかるのかが分からず、出願校を決めきれないと感じる人のために、遠方の大学や高校を受験する際の交通・宿泊・付き添いの総額を条件別に計算する専門メディアです。「受験生だけ前泊の基本形」「保護者付き添いの標準形」「2校受験と下見まで含む形」の3つの構成で比べられるようにしています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/juken-ensei-cost/
+- https://reiclam.github.io/factory-4/juken-ensei-cost/tool/
+- https://reiclam.github.io/factory-4/juken-ensei-cost/guide1/
+- https://reiclam.github.io/factory-4/juken-ensei-cost/guide2/
+- https://reiclam.github.io/factory-4/juken-ensei-cost/plans/
+- https://reiclam.github.io/factory-4/juken-ensei-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

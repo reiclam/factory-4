@@ -1,0 +1,16 @@
+# AIアプローチ舗装の相談室
+
+> AIアプローチ舗装の相談室は、玄関アプローチの舗装・段差解消と総額について、本体や作業の費用だけでなく現地確認や処分まで含めた総額を、状態から計算する専門メディアです。石貼りとコンクリートとレンガ調で、総額と滑りにくさがどう違うか分からないことという悩みに、範囲を分けて答えます。状態によっては今すぐ頼まなくてよい結論も、そのまま出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/approach-hoso/
+- https://reiclam.github.io/factory-4/approach-hoso/tool/
+- https://reiclam.github.io/factory-4/approach-hoso/guide1/
+- https://reiclam.github.io/factory-4/approach-hoso/guide2/
+- https://reiclam.github.io/factory-4/approach-hoso/plans/
+- https://reiclam.github.io/factory-4/approach-hoso/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

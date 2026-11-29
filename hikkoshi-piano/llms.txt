@@ -1,0 +1,16 @@
+# AIピアノ引っ越しの相談室
+
+> AIピアノ引っ越しの相談室は、ピアノがある家庭の引っ越しについて、通常の運搬費にピアノ専門運搬・クレーン作業・調律を加えた総額を計算する専門メディアです。ピアノは一般の家具と扱いが違い、見積もりに入っているかどうかで当日の金額が大きく変わります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/hikkoshi-piano/
+- https://reiclam.github.io/factory-4/hikkoshi-piano/tool/
+- https://reiclam.github.io/factory-4/hikkoshi-piano/guide1/
+- https://reiclam.github.io/factory-4/hikkoshi-piano/guide2/
+- https://reiclam.github.io/factory-4/hikkoshi-piano/plans/
+- https://reiclam.github.io/factory-4/hikkoshi-piano/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

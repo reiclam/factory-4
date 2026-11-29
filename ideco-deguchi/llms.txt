@@ -1,0 +1,16 @@
+# AIiDeCo出口の相談室
+
+> iDeCoは掛金の控除だけでなく、受け取り方で税金が大きく変わります。一時金なら退職所得控除、年金なら公的年金等控除が関係し、会社の退職金との受け取り時期の重なりが最大の論点です。この相談室は税金の目安を前提つきで比べ、受取開始を急がなくていい年齢の幅も含めて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-4/ideco-deguchi/
+- https://reiclam.github.io/factory-4/ideco-deguchi/tool/
+- https://reiclam.github.io/factory-4/ideco-deguchi/guide1/
+- https://reiclam.github.io/factory-4/ideco-deguchi/guide2/
+- https://reiclam.github.io/factory-4/ideco-deguchi/plans/
+- https://reiclam.github.io/factory-4/ideco-deguchi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
