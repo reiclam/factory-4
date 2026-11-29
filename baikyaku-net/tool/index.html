@@ -10,8 +10,9 @@
 <meta property="og:url" content="https://reiclam.github.io/factory-4/baikyaku-net/tool/">
 <link rel="stylesheet" href="https://reiclam.github.io/factory-4/baikyaku-net/style.css">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'baikyaku-net'});
+function helped(a,e){try{var p={site:'baikyaku-net',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'baikyaku-net'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "不動産売却の手取り計算", "url": "https://reiclam.github.io/factory-4/baikyaku-net/tool/", "applicationCategory": "FinanceApplication", "operatingSystem": "Web"}</script>
 <meta property="og:image" content="https://reiclam.github.io/factory-4/baikyaku-net/ogp.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.github.io/factory-4/baikyaku-net/ogp.jpg"></head><body>
 <header class="site"><a href="https://reiclam.github.io/factory-4/baikyaku-net/">不動産売却の手取り計算室</a><nav><a href="https://reiclam.github.io/factory-4/baikyaku-net/tool/">手取り計算</a><a href="https://reiclam.github.io/factory-4/baikyaku-net/q1/">よくある質問</a><a href="https://reiclam.github.io/factory-4/baikyaku-net/about/">運営者情報</a></nav></header>
@@ -78,7 +79,7 @@ c:{label:"相続した実家 800万円",price:8000000,acq:400000,ded:0,rate:0.20
 d:{label:"マンション 2,000万円・買った値段より下がった",price:20000000,acq:26000000,ded:30000000,rate:0.20315,rateName:"長期 20.315%",stamp:10000,reg:30000,moving:200000,verdict:"売却損が出るので税金は0円ですが、費用96万6,000円を払って手放すことになります。住み替え先の価格も上がっている時期は、住み続ける方がいい場面です。急いで売る理由があるかから考えてください。"}
 };
 function yen(n){return n.toLocaleString("ja-JP")+"円";}
-function show(k){
+function show(k){try{helped('calc_completed',{tool:'baikyaku-net'});}catch(x){}
  var s=S[k];
  var br=Math.floor((s.price*0.03+60000)*1.1);
  var profit=s.price-s.acq-br;
@@ -99,7 +100,7 @@ function show(k){
  for(var i=0;i<btns.length;i++){btns[i].classList.toggle("on",btns[i].dataset.k===k);}
 }
 document.addEventListener("DOMContentLoaded",function(){show("a");});
-function customCalc(){
+function customCalc(){try{helped('calc_completed',{tool:'baikyaku-net'});}catch(x){}
  var p=parseFloat(document.getElementById("c-price").value)||0;
  var a=parseFloat(document.getElementById("c-acq").value)||0;
  var ded=document.getElementById("c-ded").checked?30000000:0;

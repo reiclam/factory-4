@@ -13,8 +13,9 @@
 <meta property="og:site_name" content="相続の手続きと費用の相談室">
 <link rel="stylesheet" href="../style.css">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'souzoku-cost'});
+function helped(a,e){try{var p={site:'souzoku-cost',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'souzoku-cost'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"相続の手続きと費用の振り分け","url":"https://reiclam.github.io/factory-4/souzoku-cost/tool/","applicationCategory":"FinanceApplication","operatingSystem":"Web","publisher":{"@type":"Organization","name":"レイクラム合同会社"}}
 </script>
@@ -100,7 +101,7 @@ judge:"結論：弁護士の出番です。登記や税金の手続きより先�
 body:"<p>遺産分割の話し合いがまとまらないままでは、相続登記も預貯金の解約も進みません。話し合いで折り合えなければ、家庭裁判所の遺産分割調停を使う道もあります。なお相続登記の期限（3年）は進み続けるので、争いが長引く場合は「相続人申告登記」で義務を果たしておく方法もあります（法務省の案内をご確認ください）。</p><p><span class='tag'>自分で</span>財産の目録づくり／戸籍の収集</p><p><span class='tag'>頼む</span>弁護士（交渉・調停の代理）</p>",
 total:"費用総額の目安：相談料は1時間あたり約5,000円〜1万円、着手金・報酬金は案件の内容と金額によって大きく変わります（いずれも相場の目安（出典なし・要確認））。最初に見積もりと費用の説明を受けてから依頼してください。"}
 };
-function show(key){
+function show(key){try{helped('calc_completed',{tool:'souzoku-cost'});}catch(x){}
   var s=scenarios[key];
   document.getElementById('result').innerHTML='<h3>'+s.title+'</h3><p><strong>'+s.judge+'</strong></p>'+s.body+'<p class="total">'+s.total+'</p>';
   var btns=document.querySelectorAll('.scenario-btns button');

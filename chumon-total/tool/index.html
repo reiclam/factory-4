@@ -11,8 +11,9 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://reiclam.github.io/factory-4/chumon-total/tool/">
 <link rel="stylesheet" href="../style.css">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'chumon-total'});
+function helped(a,e){try{var p={site:'chumon-total',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'chumon-total'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"注文住宅の総額計算","url":"https://reiclam.github.io/factory-4/chumon-total/tool/","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}
 </script>
@@ -150,7 +151,7 @@ btn.classList.add('active');
 ['a','b','c'].forEach(function(k){document.getElementById('panel-'+k).hidden = (k!==btn.getAttribute('data-s'));});
 });
 });
-document.getElementById('calc').addEventListener('click',function(){
+document.getElementById('calc').addEventListener('click',function(){try{helped('calc_completed',{tool:'chumon-total'});}catch(x){}
 var h=parseFloat(document.getElementById('in-hontai').value)||0;
 var land=parseFloat(document.getElementById('in-land').value)||0;
 var atama=parseFloat(document.getElementById('in-atama').value)||0;

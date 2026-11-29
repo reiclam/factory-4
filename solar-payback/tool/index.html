@@ -11,8 +11,9 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://reiclam.github.io/factory-4/solar-payback/tool/">
 <link rel="stylesheet" href="../style.css">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'solar-payback'});
+function helped(a,e){try{var p={site:'solar-payback',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'solar-payback'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"太陽光・蓄電池 回収計算ツール","url":"https://reiclam.github.io/factory-4/solar-payback/tool/","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}
 </script>
@@ -129,7 +130,7 @@ function calc(s){
 }
 function fmtPay(p){return p?("約"+p.toFixed(1)+"年"):("30年でも回収できない");}
 function fmt15(v){return (v>=0?"+":"−")+yen(Math.abs(v));}
-function show(k){
+function show(k){try{helped('calc_completed',{tool:'solar-payback'});}catch(x){}
  var s=SC[k],r=calc(s);
  document.getElementById("rCost").textContent=yen(s.cost);
  document.getElementById("rSub").textContent="−"+yen(s.sub);

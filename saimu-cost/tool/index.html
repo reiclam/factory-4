@@ -11,8 +11,9 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://reiclam.github.io/factory-4/saimu-cost/tool/">
 <link rel="stylesheet" href="../style.css">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'saimu-cost'});
+function helped(a,e){try{var p={site:'saimu-cost',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'saimu-cost'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "債務整理の費用と振り分け（状況チェック）", "url": "https://reiclam.github.io/factory-4/saimu-cost/tool/", "applicationCategory": "FinanceApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
 <meta property="og:image" content="https://reiclam.github.io/factory-4/saimu-cost/ogp.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://reiclam.github.io/factory-4/saimu-cost/ogp.jpg"></head>
 <body>
@@ -56,12 +57,12 @@ b:{t:"個人再生を検討する目安です",body:"借入600万円・持ち家
 c:{t:"自己破産が選択肢になる目安です",body:"収入がなく、返済に回せるお金がない場合、無理に分割返済の手続きを選んでも続きません。裁判所に申し立てて返済義務の免除（免責）を目指す自己破産が選択肢になる目安です。下記は同時廃止の場合の目安で、管財事件では予納金20万円以上が加わることがあります。",rows:[["相談料","0円（目安）"],["着手金","275,000円"],["報酬金","0円想定"],["減額報酬","なし"],["実費・裁判所費用","約30,000円"]],total:"約305,000円",next:"費用が用意できない場合は、先に法テラスの立替制度（無利息・分割、資力基準と審査あり）を検討してください。"},
 d:{t:"手続きをしない、が総額では安い目安です",body:"借入80万円で月3万円返せるなら、80万円÷3万円で約27か月の自力返済が視野に入ります。任意整理を専門家に頼むと債権者3社で約170,000円の費用がかかるため、手続き費用を払うより自力返済の総額が安くなることがあります。",rows:[["専門家費用","0円（依頼しない場合）"],["返す元本","800,000円を約27か月で返済"],["利息","返済が進むほど減ります。現在の金利と残高は各社明細で確認を"]],total:"0円（手続き費用）",next:"判断に迷う場合は、費用のかからない法テラス・財務局の無料窓口で「整理すべきか」を先に聞くのが確実です。"}
 };
-function show(k){document.querySelectorAll('.scn button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+function show(k){try{helped('calc_completed',{tool:'saimu-cost'});}catch(x){}document.querySelectorAll('.scn button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
 const s=S[k];let h='<h3>'+s.t+'</h3><p>'+s.body+'</p><div class="tblwrap"><table><tr><th>内訳</th><th>金額（相場の目安・出典なし・要確認）</th></tr>';
 s.rows.forEach(r=>{h+='<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'});
 h+='</table></div><p>費用の総額（目安）：<strong class="total">'+s.total+'</strong></p><p>'+s.next+'</p>';
 document.getElementById('res').innerHTML=h;}
-function calc(){const n=Math.max(1,parseInt(document.getElementById('cr').value)||1);const p=document.getElementById('pr').value;let total,txt;
+function calc(){try{helped('calc_completed',{tool:'saimu-cost'});}catch(x){}const n=Math.max(1,parseInt(document.getElementById('cr').value)||1);const p=document.getElementById('pr').value;let total,txt;
 if(p==='nin'){total=33000*n+22000*n+5000;txt='任意整理：着手金33,000円×'+n+'社＋報酬金22,000円×'+n+'社＋実費5,000円';}
 else if(p==='sai'){total=620000;txt='個人再生：着手金440,000円＋実費・裁判所費用 約180,000円（債権者数では大きく変わりません）';}
 else{total=305000;txt='自己破産（同時廃止）：着手金275,000円＋裁判所費用 約30,000円（管財事件では予納金20万円以上が加わる場合あり）';}
