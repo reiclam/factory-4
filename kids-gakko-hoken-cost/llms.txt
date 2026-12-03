@@ -11,6 +11,35 @@
 - https://reiclam.github.io/factory-4/kids-gakko-hoken-cost/guide2/
 - https://reiclam.github.io/factory-4/kids-gakko-hoken-cost/plans/
 - https://reiclam.github.io/factory-4/kids-gakko-hoken-cost/about/
+- https://reiclam.github.io/factory-4/kids-gakko-hoken-cost/kega/
+- https://reiclam.github.io/factory-4/kids-gakko-hoken-cost/narai/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
+
+## この相談室の約束
+学校の災害共済給付は、年920円の掛金で、学校管理下のケガの医療費総額の4割が戻る国の仕組みです。範囲は学校管理下だけ——休日・習い事のケガと、他人への賠償は範囲外です。民間の保険を足す前に、その境目と家族の特約の重なりを確かめる順番を示します。
+- 金額の根拠は公式数字だけを使います。掛金と給付額は日本スポーツ振興センターの公式ガイドブックの値です
+- 出典を示せない民間の掛金相場は置きません。このサイトに以前あった、出典のない子ども総合保険などの年額と総額の目安は外しました
+- 足す順番を先に示します。学校分で足りる範囲を確かめ、足りないのは休日・習い事のケガと賠償だけに絞ってから、家族の個人賠償特約と重なっていないかを見ます
+- 申し込みの案内は置きません。学校でケガをしたときに請求し忘れないことと、要らない契約を足さないことが、このサイトの仕事です
+入学の案内が重なった状態のまま来てください。学校分・習い事分・家庭分の3つに分けて、境目から一緒に決めます。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-4/kids-gakko-hoken-cost/kega/｜学校でケガをしたら、請求は学校経由。期限は療養の月ごとに2年：災害共済給付の請求は、保護者が窓口へ出向く形ではなく学校を通して行います（日本スポーツ振興センター）。医療費の総額が5,000円以上の災害が対象で、給付は総額の4割です。
+- https://reiclam.github.io/factory-4/kids-gakko-hoken-cost/narai/｜少年団や習い事の活動は、学校の災害共済の範囲外。団体のスポーツ安全保険を確かめる：学校管理下ではない地域のスポーツ少年団や習い事の活動は、学校の災害共済給付の対象になりません。受け皿は団体で加入するスポーツ安全保険（スポーツ安全協会）で、子どものA1区分は年800円です。
+
+## 証拠データ（出典つき一次情報）
+学校分の掛金と給付額は日本スポーツ振興センターの公式ガイドブック（令和8年9月発行）だけを、習い事分はスポーツ安全協会の2026年度の加入案内だけを使います。民間の掛金相場は置きません。
+機械可読版（CSV）：https://reiclam.github.io/factory-4/kids-gakko-hoken-cost/evidence.csv
+- 災害共済給付の共済掛金（小学校・中学校）：1人 年920円（沖縄県は460円）（義務教育諸学校の一般児童生徒の額です。保護者の負担は4割から6割で、残りを学校の設置者が負担します（日本スポーツ振興センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 医療費の給付の対象：医療費の総額が5,000円以上の災害（1つの災害につき、保険診療の医療費総額が500点（5,000円）以上のものが対象です。保険外診療分と交通費は対象になりません（同センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 医療費の給付額：医療費総額の4割（3割＋1割）（窓口で払う3割に、療養に伴って要する費用として総額の1割を加えた額です。子ども医療費助成で窓口負担が0円の場合は、総額の1割が給付されます（同センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 医療費の給付例：総額10,000円の治療で給付4,000円（窓口の支払い3,000円と、療養に伴う費用1,000円の合計です（同センターの計算例））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 障害見舞金：88万円〜4,000万円（通学中は44万円〜2,000万円）（治った後に障害が残った場合に、程度（第1級〜第14級）に応じて支給されます（同センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 死亡見舞金：3,000万円（通学中は1,500万円）（運動などの行為と関連のない突然死は1,500万円です（同センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 歯牙欠損見舞金：永久歯1歯につき8万円（永久歯が根から全部取れてなくなった場合です。歯が折れただけの場合は入りません（同センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 請求の期限：給付事由が生じた日から2年（医療費は療養の月ごとに、翌月11日から2年以内に請求しないと時効で消滅します（同センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 医療費の支給期間：診療開始日から最長10年（同一の負傷・疾病に関する支給期間です（同センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- 学校管理下の範囲：授業・部活動・休憩時間・通常の経路での通学（下校後に学校へ遊びに来た場合は含まれません。寄り道など通常と違う経路の扱いは学校へ確認が必要です（同センター））出典：https://www.jpnsport.go.jp/anzen/mutual_aid/m7rhmn000000738e-att/06_R8_seikyugaido_hogosya2.pdf（確認日：2026-12-04）
+- スポーツ安全保険 A1区分（中学生以下・団体活動）：掛金 年800円／入院1日4,000円・通院1日1,500円・賠償責任は対人・対物合算で1事故5億円（少年団など団体で加入する仕組みです。学校管理下ではない活動のケガと賠償が対象になります（スポーツ安全協会・2026年度））出典：https://www.sportsanzen.org/hoken/（確認日：2026-12-04）
