@@ -31,3 +31,5 @@ footer.site{border-top:1px solid #ddd;margin-top:48px;padding-top:16px;font-size
 footer.site a{margin-right:14px}
 ul{padding-left:22px}
 .faq-q{font-weight:800;margin-top:20px}
+
+.promise{border:2px solid #20509e;padding:18px 20px;margin:16px 0}.promise .big{font-size:25px;font-weight:900;line-height:1.45}

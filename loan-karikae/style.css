@@ -32,3 +32,5 @@ footer a{margin-right:14px}
 .faq-q{font-weight:800;font-size:18px;margin-top:28px}
 .cta{border:1px solid #1f3a5f;padding:18px;margin:28px 0}
 @media(max-width:480px){h1{font-size:27px}.verdict .big{font-size:22px}}
+
+.promise{border:2px solid #1a1a1a;padding:18px 20px;margin:16px 0}.promise .big{font-size:25px;font-weight:900;line-height:1.45}

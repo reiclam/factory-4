@@ -34,3 +34,5 @@ footer.site a{color:var(--accent);margin-right:16px}
 .src a{color:var(--accent)}
 ul.tight li{margin-bottom:6px}
 @media(max-width:480px){h1{font-size:27px}.scn button{flex:1 1 100%}}
+
+.promise{border:2px solid #20509e;padding:18px 20px;margin:16px 0}.promise .big{font-size:25px;font-weight:900;line-height:1.45}

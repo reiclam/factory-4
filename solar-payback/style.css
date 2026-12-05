@@ -46,3 +46,5 @@ footer.site a{color:#0f5132}
 .warn{border:1px solid #7a1f2b;padding:16px 20px;margin:20px 0}
 .warn strong{color:#7a1f2b}
 @media(max-width:600px){h1{font-size:28px}.verdict .v-main{font-size:24px}.calc-form{grid-template-columns:1fr}nav.main a{margin-left:12px}}
+
+.promise{border:2px solid #0f5132;padding:18px 20px;margin:16px 0}.promise .big{font-size:25px;font-weight:900;line-height:1.45}

@@ -29,3 +29,5 @@ footer a{color:var(--accent);margin-right:14px}
 .verdict{font-size:20px;font-weight:800;color:var(--accent)}
 a{color:var(--accent)}
 @media(max-width:480px){h1{font-size:27px}.answer .big{font-size:21px}}
+
+.promise{border:2px solid #20509e;padding:18px 20px;margin:16px 0}.promise .big{font-size:25px;font-weight:900;line-height:1.45}

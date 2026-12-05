@@ -26,3 +26,5 @@ a.cta{display:inline-block;background:#1f3a5f;color:#fff;padding:12px 24px;text-
 footer{border-top:1px solid #ddd;max-width:880px;margin:0 auto;padding:20px;font-size:13px;color:#444}
 footer a{color:#1f3a5f}
 @media (max-width:600px){h1{font-size:28px}.result .net strong{font-size:26px}header.site{flex-direction:column;align-items:flex-start}}
+
+.promise{border:2px solid #20509e;padding:18px 20px;margin:16px 0}.promise .big{font-size:25px;font-weight:900;line-height:1.45}
