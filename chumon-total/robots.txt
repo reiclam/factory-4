@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://reiclam.github.io/factory-4/chumon-total/sitemap.xml

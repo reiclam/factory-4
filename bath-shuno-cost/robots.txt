@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://reiclam.github.io/factory-4/bath-shuno-cost/sitemap.xml
